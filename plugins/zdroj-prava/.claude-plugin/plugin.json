@@ -1,0 +1,28 @@
+{
+  "name": "zdroj-prava",
+  "version": "5.0.0",
+  "description": "Právní a daňové rešerše a odpovědi na běžné právní i daňové dotazy ze schválených šablon, s kontrolou eskalace, nad vlastní právní databází přes konektor Zdroj práva: předpisy ČR a EU, judikatura ÚS, NS, NSS a SDEU, důvodové zprávy, metodika GFŘ, ÚOOÚ a ERÚ, rozhodnutí a věstníky regulátorů (ÚOHS, ČNB, finanční arbitr, MF, ČTÚ, ÚPV a další) a vyhlášky a nařízení obcí a krajů.",
+  "homepage": "https://github.com/PCMidware/zdroj-prava",
+  "author": {
+    "name": "Midware a.s."
+  },
+  "keywords": [
+    "právo",
+    "právní rešerše",
+    "judikatura",
+    "šablony",
+    "GDPR",
+    "NDA",
+    "litigation hold",
+    "daně",
+    "DPH",
+    "metodika",
+    "regulátoři",
+    "energetika",
+    "vyhlášky obcí",
+    "veřejné zakázky",
+    "platební styk"
+  ],
+  "license": "LicenseRef-Midware-pouziti",
+  "repository": "https://github.com/PCMidware/zdroj-prava"
+}

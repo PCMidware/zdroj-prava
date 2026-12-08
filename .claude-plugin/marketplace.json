@@ -1,0 +1,18 @@
+{
+  "name": "zdroj-prava",
+  "owner": {
+    "name": "Midware a.s."
+  },
+  "metadata": {
+    "description": "Zdroj práva – plugin pro Clauda (claude.ai, Cowork, Claude Code): česká právní a daňová rešerše s ověřenými citacemi.",
+    "version": "1.0.0"
+  },
+  "plugins": [
+    {
+      "name": "zdroj-prava",
+      "source": "./plugins/zdroj-prava",
+      "description": "Právní a daňové rešerše a odpovědi na běžné právní i daňové dotazy ze schválených šablon, s kontrolou eskalace, nad vlastní právní databází přes konektor Zdroj práva: předpisy ČR a EU, judikatura ÚS, NS, NSS a SDEU, důvodové zprávy, metodika GFŘ, ÚOOÚ a ERÚ, rozhodnutí a věstníky regulátorů (ÚOHS, ČNB, finanční arbitr, MF, ČTÚ, ÚPV a další) a vyhlášky a nařízení obcí a krajů.",
+      "version": "5.0.0"
+    }
+  ]
+}
