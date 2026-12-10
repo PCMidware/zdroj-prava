@@ -26,14 +26,21 @@ Pravidla:
   Rozhodnutí, které odstavec necituje, najdeš jen podle názvu (`reserse_ifrs` s `query`, frází z názvu v uvozovkách,
   `zdroj: "ifrs"`) nebo v seznamu ke standardu (`druh: "agendove_rozhodnuti"`).
 - Aktualizace starších rozhodnutí pro IFRS 18 jsou u původních standardů (IFRS 8, IAS 7, IAS 41, IFRS 9, IAS 1), ne u IFRS 18.
-- **Databáze nemá IASB Update ani pracovní plán IASB.** Osud rozhodnutí předaného IASB (`adiasb-`, `dupd-`) po datu předání
-  nezná. U takového rozhodnutí vždy napiš, že konečný stav databáze nezná, a „stav ověřte na ifrs.org (IASB Update,
-  pracovní plán)“. Závěr o tom, co platí, na něm nestav.
+- **Rozhodnutí předaná IASB (`adiasb-`) mají výsledek z IASB Update** (databáze má IASB Update leden 2025 – listopad 2026
+  po položkách jednání a pracovní plán IASB k 10. 12. 2026). Pod stupni rozhodnutí je řádek „IASB <datum>: <výsledek> –
+  „<věta z IASB Update>“ (documentId `ifrs:IASB-Update-…`)“: nevznesla námitku (potvrzeno, rozhodnutí se zveřejní), vznesla
+  námitku, odložila, zvažuje či navrhuje novelu standardu, projednala stažení; pod tím stav z pracovního plánu („další krok
+  „Agenda Decision“, očekáváno December 2026“). Totéž `reserse_dokument` s `ifrs:adiasb-…` („Co o rozhodnutí rozhodla IASB“).
+  Výsledek cituj s datem jednání a odkazem na položku IASB Update; kde je jen plán (předáno 11/2026, prosincové jednání
+  v databázi není) nebo výstup hlásí „bez výsledku v IASB Update“, napiš, že konečný stav databáze nezná, a „stav ověřte na
+  ifrs.org (IASB Update, pracovní plán)“ – závěr na něm nestav. Klasifikace výsledku je strojová podle věty z IASB Update:
+  u nejasných případů si položku přečti (`reserse_dokument`).
 - Příklad: **Presentation of Taxes or Other Charges that Are Not Tax Expense or Tax Income Applying IAS 12** (IFRS 18):
-  předběžné `tad-2025-11`, předáno IASB `adiasb-2026-03`. Podle stavu k 23. 10. 2026 IASB rozhodnutí
-  v květnu 2026 odložila a v červenci 2026 se rozhodla navrhnout novelu IFRS 18 (návrh plánovaný na prosinec 2026). Totéž
-  čeká dvě aktualizace k daním (`dupd-2025-11` Classification of tonnage taxes, Presentation of payments on non-income taxes).
-  Prezentace penále a úroků k daním od roku 2027 je proto otevřená otázka, ne pravidlo.
+  předběžné `tad-2025-11`, předáno IASB `adiasb-2026-03`; IASB Update: 19. 5. 2026 rozhodnutí odloženo a IASB zvažuje novelu
+  IFRS 18 (spolu s aktualizacemi `adiasb-2026-03-updates…` – Presentation of payments on non-income taxes, Classification of
+  tonnage taxes), 21. 7. 2026 navrhuje novelu IFRS 18 (daně jako přímá náhrada daně z příjmů), 23. 9. 2026 návrh novely
+  připraven k hlasování; plán k 10. 12. 2026: další krok Exposure Draft (prosinec 2026). Prezentace takových daní od roku 2027
+  je proto otevřená otázka, ne pravidlo.
 - Pokrytí: databáze má agendová rozhodnutí z anotací edice 2026 a z vydání IFRIC Update **do listopadu 2026** (konečná,
   předběžná, předaná IASB, aktualizace a „IFRIC Update – ostatní“). V Rozsahu a omezeních uveď „IFRIC Update září <rok před
   obdobím> až listopad 2026 (databáze)“; novější vydání databáze nemá.
@@ -50,9 +57,17 @@ a `standard`, `zdroj: "ifrs"`, např. `"post-implementation review"`, `"feedback
 | PIR (poimplementační přezkum) | IFRS 3 (2014–2015), IFRS 8 (2012–2013), IFRS 9 klasifikace a oceňování (zpráva 12/2022), IFRS 9 znehodnocení (žádost 2023, zpráva 2024), IFRS 12 (2020–2022), IFRS 13 (2017–2018), IFRS 15 (žádost 2023, zpráva 9/2024), IFRS 16 (žádost 2025, **zpráva 11/2026**: k době trvání leasingu IASB nic dalšího dělat nebude), IFRS 7 zajišťovací účetnictví (žádost 2026) |
 | TRG | IFRS 15 (shrnutí zasedání 7/2014–11/2015, přehled podání), IFRS 17 (přehled podkladů) |
 | Návrhy novel a projekty | návrhy (ED) a shrnutí projektů, např. IAS 37 Provisions—Targeted Improvements (ED 11/2024), Koncepční rámec, IFRS 18, IFRS 19 |
+| IASB Update | leden 2025 – listopad 2026 po položkách jednání (162; `ifrs:IASB-Update-RRRR-MM-NN-…`, datum jednání), jen výňatky |
+| Pracovní plán IASB | stav k 10. 12. 2026 (36 projektů: typ, další krok, očekávané datum, připomínky, související standardy; `ifrs:IASB-Work-plan-2026-12-10`) |
+| Stránky projektů IASB | k 10. 12. 2026: Equity Method, PIR IFRS 15, PIR IFRS 16, Rate-regulated Activities (`ifrs:IASB-Project-…`) |
 
-Nemá: IASB Update, pracovní plán, stránky probíhajících projektů. Stav probíhajícího projektu proto vždy uveď
-s omezením „stav ověřte na ifrs.org“. PIR uzavřený zprávou (feedback statement) cituj jako uzavřený.
+Seznam materiálů ke standardu (`druh: "materialy"`) začíná projekty pracovního plánu k tomu standardu („Pracovní plán IASB
+(stav k 10. 12. 2026) – projekty k IFRS 16: Leases—Targeted Improvements … další krok Review Research (očekáváno Q2 2027)“);
+v seznamu jsou i stránky projektů a položky IASB Update ke standardu. Stav probíhajícího projektu cituj s datem plánu
+(„podle pracovního plánu IASB k 10. 12. 2026“) a s omezením, že novější stav databáze nemá (IASB Update po listopadu 2026,
+plán po 10. 12. 2026). PIR uzavřený zprávou (feedback statement) cituj jako uzavřený. Zápisy TRG k IFRS 15 jsou navázané
+i na odstavce uvedené v hranatých závorkách za odstavci US GAAP („606-10-25-14(b) [22(b)]“) a podle tématu (stand-ready →
+odst. 26 písm. e); výstup „k odst. 26 podle tématu“).
 
 ## 3. Rozdíly českého a anglického znění
 

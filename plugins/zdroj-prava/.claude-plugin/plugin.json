@@ -1,7 +1,7 @@
 {
   "name": "zdroj-prava",
-  "version": "5.1.0",
-  "description": "Právní a daňové rešerše a odpovědi na běžné právní i daňové dotazy ze schválených šablon, s kontrolou eskalace, nad vlastní právní databází přes konektor Zdroj práva: předpisy ČR a EU, judikatura ÚS, NS, NSS a SDEU, důvodové zprávy, metodika GFŘ, ÚOOÚ, ERÚ a orgánů EU, rozhodnutí a věstníky regulátorů, vyhlášky obcí a krajů a metodické dotazy k IFRS přijatým EU.",
+  "version": "5.2.0",
+  "description": "Právní a daňové rešerše a odpovědi na běžné právní i daňové dotazy ze schválených šablon, s kontrolou eskalace, nad vlastní právní databází přes konektor Zdroj práva: předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika GFŘ, ÚOOÚ, ERÚ a orgánů EU, rozhodnutí a věstníky regulátorů včetně EBA, ESMA a Komise, vyhlášky obcí a krajů a metodické dotazy k IFRS přijatým EU.",
   "homepage": "https://github.com/PCMidware/zdroj-prava",
   "author": {
     "name": "Midware a.s."
