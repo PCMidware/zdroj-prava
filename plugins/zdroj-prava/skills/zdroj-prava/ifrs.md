@@ -1,9 +1,127 @@
 # IFRS: podklady ke kategorii 12 (`ifrs`)
 
-Podklad k postupu v `SKILL.md`, kategorie 12. Obsah vychází z metodiky IFRS správce právních rešerší (témata, terminologie, české
+Postup u typu `ifrs` (oddíl 0, přesunutý ze `SKILL.md`: výchozí ustanovení, spouštěče eskalace, údaje, kategorie 12 a Formát výstupu pro `ifrs`) a podklady k němu (oddíly 1–6). Obsah vychází z metodiky IFRS autora skillu (témata, terminologie, české
 právo) a je doplněný podle zkušebních rešerší z 9. 12. 2026. Jde o snímek
 k 9. 12. 2026 a vstupní bod, ne o hotovou odpověď: každý odstavec, předpis a rozhodnutí před použitím ověř nástroji
 pro dané účetní období. Když nástroj vrátí něco jiného, řiď se nástrojem a rozdíl uveď v Rozsahu a omezeních.
+
+## 0. Postup u typu `ifrs` (přesunuto ze `SKILL.md`)
+
+### Výchozí ustanovení a zdroje
+
+**Ustanovení:** Text standardu podle tématu (`reserse_ifrs` se `standard`, `odstavec` a `obdobi`; vstupní odstavce podle tematické mapy v `ifrs.md`, oddíl 5). **IAS 8 odst. 10–12** jen když žádný IFRS situaci výslovně neupravuje (pak i spouštěč eskalace); **IAS 8 odst. 30–31** jen u novely přijaté, ale pro období dosud neúčinné; **odst. 41 a násl.** jen u opravy chyby; nařízení (ES) č. 1606/2002 a zákon o účetnictví **§ 19a**, **§ 23a** jen u otázky, kdo musí nebo smí IFRS použít (jinak stačí předpoklad v hlavičce odpovědi)
+
+**Další opora:** Basis for Conclusions, příklady a pokyny ([Refer]), agendová rozhodnutí IFRS IC (poslední stupeň se stavem), TRG a PIR ke standardu, rozhodnutí ESMA (EECS) a ECEP letošní i loňský, stav přijetí v EU (EFRAG)
+
+**Poznámka:** Znění vybírá nástroj podle **začátku účetního období** a účinnosti novel; obsah IFRS Foundation jen jako výňatek (3 000 znaků), parafrázovat; rozdíly CS × EN, české právo a tematická mapa v `ifrs.md`
+
+**Ověřeno:** 9. 12. 2026 (IAS 8 odst. 10–12, 30, 41 ve zněních 2025-07-30 a 2026-03-08)
+
+### Spouštěče eskalace (Krok 3)
+
+
+Spouštěč posuzuj podle fakt dotazu, ne podle tématu: nastává, jen když na takovém úsudku závěr skutečně stojí.
+
+- Významný úsudek s materiálním dopadem (očekávané úvěrové ztráty, ocenění v úrovni 3, alokace kupní ceny, test znehodnocení, IFRS 17, zajišťovací účetnictví, doba trvání významných leasingů)
+- Standard situaci výslovně neupravuje a závěr stojí na hierarchii IAS 8 odst. 10–12
+- Zdroje si odporují (agendové rozhodnutí × rozšířená praxe, české × anglické znění, ESMA × praxe) nebo závěr stojí na rozhodnutí předaném IASB či probíhajícím projektu, jehož stav databáze nezná
+- Specifika EU: standard nebo novela v EU nepřijatá, předčasná aplikace, výjimka pro roční kohorty IFRS 17 (čl. 2 nařízení), evropská výjimka (carve-out) v IAS 39
+- Vykazující jednotka je regulovaná instituce (banka, pojišťovna, fond) – platí i předpisy ČNB
+- Oprava chyby minulých období (IAS 8 odst. 41 a násl.) s možnými právními důsledky
+- Závěr závisí na výkladu českého práva (vymahatelnost smlouvy a sankce podle IFRS 16 B34, právo na započtení podle IAS 32 odst. 42)
+- Dotaz je mimo rozsah (výrok auditora, nezávislost, daňová optimalizace, čistě české účetnictví): neanalyzuj, odpověz oznámením „Mimo rozsah“
+
+U `ifrs` se postup „Když je detekován spouštěč eskalace“ (`SKILL.md`, Krok 3) uplatní takto: analýzu dej celou (je to metodický podklad, ne šablonová odpověď), nad ni nadpis „NÁVRH – K POSOUZENÍ SPECIALISTOU NA IFRS NEBO AUDITOREM“ a v Kontrole eskalace uveď, co a proč má kdo posoudit. Když spouštěč nenastal, napiš do Kontroly eskalace jednu větu bez obecných doporučení konzultace. Výslovný dotaz na české právo sám spouštěčem není; je jím, jen když na výkladu českého práva stojí závěr.
+
+
+### Údaje k doplnění (Krok 4)
+
+**IFRS (`ifrs`):**
+
+- Účetní období a jeho **začátek** (rozhoduje o znění EU; u hospodářského roku i novely účinné mezi 1. lednem a začátkem období); chybí-li, předpokládej období od 1. 1. letošního roku a předpoklad uveď
+- Účetní jednotka: emitent s cennými papíry na **regulovaném trhu** (povinně IFRS; na BCPP Prime a Standard Market, ne START a Free Market), nebo dobrovolně; dceřiná společnost v konsolidaci podle IFRS; regulovaná instituce (banka, pojišťovna, fond)
+- **Samostatná (individuální), nebo konsolidovaná závěrka**; roční, nebo mezitímní (IAS 34)
+- Fakta podle tématu, na kterých závěr stojí (seznam v `ifrs.md`, oddíl 6), např. u softwaru licence on-premise × SaaS, rozsah úprav na míru a kdo jiný je umí; u leasingu výpovědní práva obou stran a **ekonomická sankce** (investice do předmětu nájmu, odnímatelnost, náklady stěhování); u nejistého daňového postupu rozdělení pravděpodobností výsledků, ne jedno číslo
+- Co uživatel myslí slovem „komentář“: v českém znění IFRS je to příloha účetní závěrky (notes), ne zpráva vedení (`ifrs.md`, oddíl 3)
+- Předčasné použití novely nebo nového standardu (IFRS 18) a záměr ho použít
+
+Na chybějící fakta se zeptej jednou souhrnně; když uživatel neodpoví nebo nemůže, odpověz ve variantách „pokud…, pak…“.
+
+### 12. IFRS – metodický dotaz k aplikaci mezinárodních účetních standardů (`ifrs`)
+
+Prameny k IFRS (text EU, výklad IASB, agendová rozhodnutí, ESMA) ber jen z `reserse_ifrs` a souvisejících nástrojů, ne z webu. Odpověď je **metodický podklad, ne výrok auditora** ani závazné stanovisko; u oblastí s významným úsudkem ji má posoudit specialista na IFRS nebo auditor. Podklady (stupně agendových rozhodnutí, PIR a TRG, rozdíly CS × EN, české právo, tematická mapa, fakta podle tématu) jsou v `ifrs.md`. Výstup má **jen** osnovu Formátu výstupu pro `ifrs` (na konci tohoto oddílu 0); obecný formát s oddíly Komu, Předmět, Právní opora, judikatura, metodika a komentáře se u `ifrs` nepoužije.
+
+**Úrovně u `ifrs`** (mají přednost před obecným oddílem Úroveň rešerše a Povinnou vyčerpávající kontrolou):
+- **1 – text:** znění pro období (bod 2) a text odstavců (bod 3); jen u dohledání textu odstavce, bez výkladu.
+- **2 – výchozí:** body 1–11; agendová rozhodnutí k odstavcům, na kterých stojí závěr (u variant každá varianta), Basis for Conclusions k nim, ESMA fulltextem a ECEP letošní i loňský.
+- **3 – úplná pro IFRS** (významný úsudek, spouštěč eskalace, revize): navíc povinně **všechna agendová rozhodnutí** k dotčeným odstavcům i ke standardu (u IFRIC a SIC i k podkladovému standardu), Basis for Conclusions, příklady a pokyny k dotčeným odstavcům, **všechna rozhodnutí ESMA (EECS)** ke standardu a **ECEP letošní i loňský**, **TRG a PIR** ke standardu a návrhy novel. Vyčerpávající judikatura k IFRS nepatří; české právo jen podle bodu 10.
+
+Otázku na úroveň (Krok 4) formuluj u `ifrs` podle tohoto vymezení: „1 – text odstavce ve znění pro období; 2 – text, výklad IASB, agendová rozhodnutí a ESMA (doporučeno); 3 – navíc všechna agendová rozhodnutí a rozhodnutí ESMA ke standardu, TRG, PIR a návrhy (bez judikatury)“.
+
+1. **Rozbor dotazu.** Zařaď otázku a podle ní rozsah i délku: mimo rozsah (čistě české účetnictví, daně bez vazby na IFRS, výrok auditora, nezávislost – jen oznámení „Mimo rozsah“, asi 400 slov), jednoduchá (jedno pravidlo bez úsudku, asi 1 500 slov), standardní (1 500–2 500), úsudková nebo vícedílná (nejvýš 3 000). Urči druh otázky (uznání, oceňování, prezentace, zveřejnění, přechod, hierarchie IAS 8, přijetí v EU), standardy (tematická mapa v `ifrs.md`, oddíl 5), začátek účetního období, účetní jednotku a fakta (Krok 4). Pojmy převeď na termíny českého znění EU i anglické termíny IFRS (`ifrs.md`, oddíl 3: „doba trvání leasingu“, „vynětí“, „mimosmluvní závazek“). „Komentář“ v českém znění IFRS = příloha (notes): u dotazu „co uvést v komentáři“ si ujasni, zda jde o přílohu, nebo o zprávu vedení.
+2. **Znění pro období (vždy).** `reserse_ifrs` bez `standard` s `obdobi` → znění EU pro období, novely s účinností a stav přijetí v EU podle EFRAG (nepřijaté standardy nelze v závěrce podle IFRS přijatých EU použít; nanejvýš jako vodítko podle IAS 8). `obdobi` zadávej vždy, i u `reserse_souvisejici` (bez něj oba nástroje berou začátek letošního roku a hlavička to uvede); text odstavců ber z `reserse_ifrs`. Hlášky výstupu se `standard`: **„⚠ MIMO KONSOLIDACI“** = povinná novela je jen v pozměňujícím nařízení (nástroj připojí jeho text k odstavci); **„Znění obsahuje novelu, která pro toto období ještě není povinná“** = bez předčasné aplikace cituj text před novelou (`obdobi` dřívější); **„Přijato v EU, účinné až později“** = zvaž předčasnou aplikaci a zveřejnění podle IAS 8 odst. 30–31; **„ve znění … není“** = standard pro období zrušen (IAS 1 od 2027) nebo dosud neúčinný (IFRS 18 pro 2026). Hlášku „Přijato v EU, účinné až později“ vydává i přehled bez `standard` (řádek u každé přijaté, dosud neúčinné novely: vkládá, ruší, mění – „celkem N standardů“ = měněné standardy bez vloženého a zrušeného, v přehledu i v seznamu novel stejně); výstup se `standard` ji upřesní na požadované odstavce. Údaje o znění a novelách uveď v hlavičce odpovědi.
+   **Výčet měněných standardů ověř, když na něm závěr stojí.** Než napíšeš, že novela mění standard nebo odstavec, ověř **čl. 1 pozměňujícího nařízení** a nadpisy přílohy („Mění se odstavce …“): `reserse_dokument` s `ifrs:eu/<CELEX>/cs/NARIZENI` a `hledat: "Článek 1"`, příloha s `hledat` čísla standardu. Výčet podle čl. 1 už nástroj bere sám (např. nařízení (EU) 2026/2694 o IFRS 19 vkládá IFRS 19 a mění IFRS 1, 5, 13, 17, 18, IAS 32, 34 a IFRIC 14 – ne IFRS 16 – a u IFRS 18 pro období 2027 vrátí k odst. C2 „⚠ MIMO KONSOLIDACI – novela 2026/2694 mění odst. C2, C5“ s textem z pozměňujícího nařízení); ověření v čl. 1 a v nadpisech přílohy je pojistka, když na tom závěr stojí.
+3. **Text standardu (váha 1, závazný).** `reserse_ifrs` se `standard`, `odstavec` (rozsahy, výčty) a `obdobi`; čti i okolní odstavce, aplikační pokyny (příloha B), definice (příloha A) a přechodná ustanovení; hledání pojmu `query` se `standard` a `zdroj: "eu"`. Cituj z textu EU, ne z ifrs.org (edice IASB obsahují i změny, které EU nepřijala). Česky i anglicky cituj tam, kde závěr závisí na formulaci, a **vždy u odstavců se známým rozdílem CS × EN** (`ifrs.md`, oddíl 3: např. IFRS 16 B34, IFRS 15 odst. 26 písm. e), IAS 12 odst. 35, 47, IAS 32 odst. 42, IFRS 18 odst. 24, 41, 53, C4, IAS 8 odst. 30, IAS 34 odst. 10): čti `jazyk: "obe"` a rozdíl uveď. Nástroj u odstavců z tabulky přidá řádek „⚠ České znění se liší od anglického (…)“ – u jiných odstavců ne, jejich rozdíly hledej porovnáním obou znění sám. Definice (příloha A): `odstavec: "A"` (celá příloha) nebo `"definice: doba trvání leasingu"` (jedna definice, pojem v jazyce znění). U každé citace ověř, že číslo odstavce odpovídá tématu. Nadpis u odstavce je nejbližší předchozí nadpis, ne nutně téma odstavce.
+4. **Hierarchie IAS 8 (váha 2)** – odst. 10–12 čti a cituj **jen** když žádný IFRS situaci výslovně neupravuje; pak jde i o spouštěč eskalace. Jinak je nevolej.
+5. **Výklad IASB (váha 3)** – Basis for Conclusions, Illustrative Examples, Implementation Guidance nejsou součástí standardu: z oddílu „Související“ výstupu vezmi odkazy [Refer] a výňatek načti `reserse_ifrs` s `druh: "zaver"` (`"priklady"`, `"pokyny"`) a `odstavec` (např. `"BC152–BC159"`), nebo `reserse_dokument` s `ifrs:<klíč>#BC156` či s `hledat`. Edice se vybírá podle období (Required = účinné pro rok 2026, od období 2027 Issued). Příklad zadej číslem: `odstavec: "příklad 13"`, `"IE13"` (v dokumentu bez odstavce IE13 vrátí příklad 13) nebo kotvou `#Example-13`; u IFRS 18 příklady s římskou částí `"příklad II-1"` (`#Example-II-1`) a vzorové body přílohy `"Note 2"` (`#Note-2`). Odstavce v oddílech s blokem odkazů pod nadpisem (IFRS 18 C1–C7, 117–125) mají [Refer] z bloku oddílu; chybí-li [Refer] (např. IFRS 18 C8) nebo u výčtu příkladů documentId s kotvou, hledej v dokumentu příkladů či BC `hledat` číslem příkladu („Example 11“) nebo pojmem. TRG (IFRS 15, IFRS 17) a zprávy PIR jsou nezávazný výklad a signál praxe (`ifrs.md`, oddíl 2).
+6. **Agendová rozhodnutí IFRS IC (váha 4) – povinně.** `reserse_souvisejici` s `query: "<standard> odst. <odstavec>"` a `druh: "agendove_rozhodnuti"` u odstavců, na kterých stojí závěr – u variant **u každé varianty** (např. IFRS 15 odst. 35 písm. c) a 37 → Right to payment 2018); `reserse_ifrs` s `druh: "agendove_rozhodnuti"` (všechna ke standardu); fulltext `reserse_ifrs` s `query` (anglické pojmy, název rozhodnutí jako frázi v uvozovkách – fulltext v názvech nemusí najít volná slova) a `zdroj: "ifrs"`. **U interpretací (IFRIC, SIC) hledej i rozhodnutí k podkladovému standardu** (IFRIC 23 → IAS 12 a IAS 37, IFRIC 21 → IAS 37). Rozlišuj zdroj vazby: „anotace IFRS Foundation“, „citace v textu rozhodnutí“, „odvozeno“. **Stav:** výstup stupně téhož rozhodnutí slučuje (předběžné `tad-`, ke schválení IASB `adiasb-`, konečné `ad-`, aktualizace `upd-` – `ifrs.md`, oddíl 1): nahoře poslední stupeň se stavem, pod ním řádek „stupně: …“; **cituj poslední stupeň se stavem**, dřívější nanejvýš jako historii. Fulltextem podle názvu doplň rozhodnutí, která odstavec necitují; aktualizace pro IFRS 18 jsou u původních standardů. Rozhodnutí přečti (výňatek s `hledat`) a uveď jeho datum; novější než období → zmiň „dostatečný čas“ na zapracování. Předběžná rozhodnutí a návrhy IASB uváděj jen jako signál. V Rozsahu uveď prověřená vydání IFRIC Update (databáze má vydání do listopadu 2026).
+7. **Projekty IASB a PIR.** Ke každému dotčenému standardu `reserse_ifrs` se `standard` a `druh: "materialy"` (seznam PIR, TRG, shrnutí projektů a návrhů novel; s `odstavec` jen materiály, které odstavec citují) a fulltext `query` `"post-implementation review"`, `"exposure draft"` (případně `"Transition Resource Group"`) se `standard` a `zdroj: "ifrs"`. Uzavřený PIR cituj podle zprávy (feedback statement) – např. PIR IFRS 16 uzavřen zprávou 11/2026. **IASB Update (leden 2025 – listopad 2026) a pracovní plán IASB (k 10. 12. 2026) jsou v databázi:** u rozhodnutí předaných IASB (`adiasb-`) výstup uvádí, co IASB rozhodla (datum jednání, potvrzení / odklad / novela, odkaz na položku IASB Update), a stav z plánu; seznam `druh: "materialy"` začíná projekty plánu ke standardu. Cituj s datem; kde výsledek chybí („bez výsledku v IASB Update“, jen plán) a u stavu po těchto datech napiš, že konečný stav databáze nezná, a „stav ověřte na ifrs.org (IASB Update, pracovní plán)“; závěr o tom, co platí, na nich nestav. Příklad: Presentation of Taxes or Other Charges … Applying IAS 12 (IFRS 18) – IASB 19. 5. 2026 rozhodnutí odložila, 7/2026 navrhuje novelu IFRS 18, plán: Exposure Draft 12/2026 – otevřená otázka (`ifrs.md`, oddíl 1).
+8. **ESMA (váha 5) – povinně u emitentů.** `reserse_souvisejici` s `druh: "esma"` k odstavci, `reserse_ifrs` s `druh: "esma"` ke standardu (rozhodnutí EECS, ECEP, prohlášení) a **vždy i fulltext** `zdroj: "esma"` s věcnými anglickými pojmy – seznam ke standardu uvádí dokumenty, které standard citují, a aktuální ECEP, ale vazby na odstavce jsou strojové z citací (dokument, který odstavec necituje číslem – např. ECEP k IAS 8 odst. 30 –, v seznamu k odstavci chybí). **ECEP letošní a loňský čti vždy** (`reserse_dokument` s `hledat` pojmy dotazu; ECEP 2026 `ifrs:esma/ecep/2026-ESMA32-2064178921-9738`, ECEP 2025 `ifrs:esma/ecep/2025-ESMA32-2064178921-9254`; pozdější ročníky najdi `druh: "esma"`). U alternativních ukazatelů a měřítek výkonnosti definovaných vedením (IFRS 18 odst. 117–125) i Pokyny ESMA k APM (česky i anglicky) a Q&A ESMA k APM (2775 k IFRS 18 a MPM, 1884): fulltext `zdroj: "esma"` s `"alternativní ukazatele výkonnosti"` nebo `"alternative performance measures"`, text `reserse_dokument`. Texty ESMA jsou bez omezení (`reserse_dokument` s `ifrs:eecs/…`).
+9. **Praxe (váha 6)** – EY International GAAP ani publikace Big 4 databáze nemá. Uveď to v Rozsahu; u otázek „kde vykázat“ nebo „jakou metodu zvolit“ i v Závěru. Když standard otázku výslovně neřeší a zdroje ukazují rozdílnou praxi (agendové rozhodnutí bez řešení, předání IASB, projekt IASB), neprohlašuj jednu variantu za jedinou správnou: uveď varianty, z čeho každá vychází, že zvolenou je třeba používat konzistentně jako účetní pravidlo (IAS 8 odst. 13) a že volbu posoudí auditor. Jako náhradu praxe použij rozhodnutí ESMA a dozorců (např. horizont prognózy u odložené daňové pohledávky).
+10. **České právo** jen když na něm závěr stojí nebo se na ně uživatel ptá; kontrolní seznam v `ifrs.md`, oddíl 4 (B34 – OZ § 2220 odst. 1 a 2, § 2225 odst. 2, § 2231 × § 2312, 2314, 2315; IAS 32 odst. 42 – započtení a insolvence; IAS 12 – § 21 a § 34 ZDP; IFRIC 23 – § 251, 251a, 252 daňového řádu, NSS 4 Afs 210/2014-57). **Hloubka (na úrovni 2 i 3):** platné znění dotčených ustanovení k rozhodnému dni, budoucí znění a Legislativní proces (`reserse_paragraf`, `reserse_souvisejici`); judikatura **jen vrcholná** (ÚS, NS, NSS, přednostně publikovaná – `jen_publikovana`) a jen tehdy, když je výklad argumentem úsudku podle IFRS. Úplný průchod judikatury podle Povinné vyčerpávající kontroly se nedělá; v Rozsahu uveď počet rozhodnutí k ustanovení a že prošlo jen cílené hledání. Stojí-li na výkladu českého práva závěr podle IFRS, je to spouštěč eskalace: výklad označ k ověření právníkem nebo daňovým poradcem a doporuč samostatnou rešerši typu `vendor`, `tax` nebo `custom`.
+11. **Odpověď** podle Formátu výstupu pro `ifrs`. Limity: celkem **nejvýš asi 3 000 slov** bez oddílu Citace (u jednoduché otázky asi 1 500, u standardní 1 500–2 500), **Závěr nejvýš 5 vět nebo číslované body po jedné podotázce (1–2 věty), do asi 150 slov**, **Rozsah a omezení do asi 150 slov** (seznam prověřených zdrojů, ne postup), **6–8 citovaných položek** (ostatní ověřené odstavce jen vyjmenuj čísly). Oddíly bez podstatného nálezu zkrať na 1–2 věty; agendové rozhodnutí rozeber jednou (v Odůvodnění). Odpověď nezmiňuje kroky skillu, nástroje ani `documentId` v textu (documentId patří jen do Rozsahu, je-li potřeba). Citace: česky *„IFRS 16 odst. B34“*, anglicky *„IFRS 16.B34“* (para. B34); znění a odkaz na EUR-Lex jednou na začátku oddílu Citace: *„nařízení (EU) 2023/1803, konsolidované znění ke dni 30. 7. 2025; období od 1. 1. 2026“*; odrážka citace má tvar `- **IFRS 16 odst. B34** (IFRS 16.B34) – CS: „…“ (EN: „…“)`. **Obsah IFRS Foundation (BC, příklady, agendová rozhodnutí, TRG, PIR) parafrázuj** a odkazuj na odstavec a edici (*„IFRS 16 BC156 (Basis for Conclusions, edice 2026 Required)“*); doslovně nanejvýš jednu krátkou frázi (do ~15 slov) v celé odpovědi. Agendové rozhodnutí: *„IFRIC Update, listopad 2019, agendové rozhodnutí ‚Lease Term and Useful Life of Leasehold Improvements‘ (IFRS 16 a IAS 16)“*, u nekonečného stupně se stavem (*„předáno IASB 3/2026, konečný stav neověřen“*). ESMA: *„ESMA, rozhodnutí EECS/0121-03 (výtah ze dne …)“*, doslovně jen krátký úryvek. Text EU smíš citovat doslovně (reprodukce v rámci EHP povolena). Parafrázi požadavku drž blízko textu; nezaměňuj možnost za povinnost. **Kontrola citací před odesláním:** každý doslovný citát (CS i EN) zkopíruj z výstupu nástroje získaného v této rešerši, **nikdy z paměti**, a před odesláním ho znovu porovnej se zdrojovým výstupem (číslo odstavce, písmeno, znění pro období, jazyk); citát, který ve výstupu nenajdeš, znovu načti `reserse_ifrs`, nebo ho nahraď parafrází s odkazem.
+
+### Formát výstupu pro `ifrs`
+
+Jediný formát odpovědi u `ifrs` (kategorie 12). Žádné oddíly Komu, Předmět, Právní opora, Přehled judikatury, Metodika správních orgánů, Přehled odborných komentářů ani Navazující kroky. Limity délky a formát citací: kategorie 12, bod 11. Oddíl České právo jen tehdy, je-li relevantní (při souběhu s daňovou nebo právní otázkou se přidává jen on).
+
+```
+[Při spouštěči eskalace: „NÁVRH – K POSOUZENÍ SPECIALISTOU NA IFRS NEBO AUDITOREM“ a jednou větou zjištěný spouštěč]
+
+## Metodická odpověď: [stručný název otázky]
+
+**Účetní období a znění:** období od [datum]; EU znění nařízení 2023/1803 ke dni [verze] [novely účinné pro období; ⚠ mimo konsolidaci; přijaté, ale dosud neúčinné]; [u dosud neúčinného standardu, ze kterého cituješ: jeho znění a pozměňující nařízení]; IFRS Foundation edice [rok Required / Issued]; stav přijetí podle zprávy EFRAG z [datum]; úroveň rešerše [1–3]
+**Předpoklady:** [účetní jednotka (emitent na regulovaném trhu / dobrovolně; samostatná, nebo konsolidovaná závěrka), IFRS přijaté EU, fakta z dotazu, doplněné předpoklady]
+
+### Závěr
+[nejvýš 5 vět, nebo číslované body po jednom na podotázku (1–2 věty); do ~150 slov. Závisí-li na neznámé skutečnosti: varianty „pokud…, pak…“. Nezná-li databáze praxi u otázky „kde vykázat“ nebo „jakou metodu zvolit“, řekni to tady]
+
+### Odůvodnění
+[postup podle požadavků standardu s odkazy na odstavce; agendové rozhodnutí rozebrané jednou; rozdíl CS × EN, na kterém závěr stojí]
+
+### Citace standardu (EU znění)
+Znění: [verze, období]; CS: [odkaz EUR-Lex] · EN: [odkaz EUR-Lex]
+[další použité texty na vlastním řádku: novější znění, pozměňující nařízení]
+- **IFRS 16 odst. B34** (IFRS 16.B34) – CS: „…“ (EN: „…“ jen u odstavců, na jejichž formulaci závěr stojí, nebo se známým rozdílem CS × EN)
+- [6–8 položek]
+- Ověřeno, necitováno: [čísla odstavců]
+
+### Výklad IASB a agendová rozhodnutí
+- [BC/IE/IG odstavec, edice]: [parafráze]
+- [IFRIC Update, měsíc rok, název, stav (konečné / předběžné / předáno IASB – konečný stav neověřen)]: [jedna věta a vztah k dotazu]
+- [TRG, PIR: jen je-li relevantní]
+
+### Dozor (ESMA) a praxe
+- [EECS, ECEP letošní a loňský, prohlášení; nic relevantního → jedna věta]
+- [Praxe (EY International GAAP, Big 4): v databázi není – co z toho plyne]
+
+### České právo (jen je-li relevantní)
+- [ustanovení, znění k rozhodnému dni, zdroj] – výklad k ověření právníkem nebo daňovým poradcem
+
+### Novely, projekty IASB a výhled
+- [co se mění a od kdy, stav přijetí v EU, co zveřejnit podle IAS 8 odst. 30–31; PIR a návrhy ke standardu; u rozhodnutí předaných IASB a probíhajících projektů „stav ověřte na ifrs.org“]
+
+### Doporučené podklady (volitelné, nejvýš asi 6 bodů)
+- [co zdokumentovat nebo ověřit]
+
+### Rozsah a omezení rešerše
+- [do ~150 slov: prověřené zdroje s edicí, zněním a obdobím (IFRIC Update září … až listopad 2026), co databáze nemá (praxe, IASB Update po listopadu 2026 a pracovní plán po 10. 12. 2026) a co se nepodařilo; u české podotázky počet rozhodnutí a cílené hledání]
+
+### Kontrola eskalace
+[jedna věta, že spouštěč nenastal, NEBO spouštěče podle fakt dotazu s doporučením, co má kdo posoudit]
+```
+
+U dotazu mimo rozsah jen oznámení „## Mimo rozsah: [název]“: 1–2 věty, proč (skill připravuje metodické odpovědi jen k IFRS přijatým EU), **Kam se obrátit** (předpisy a odborníci názvem, bez výkladu) a **S čím skill pomůže** (jedna věta).
 
 ## 1. Stupně agendových rozhodnutí IFRS IC
 
@@ -113,7 +231,7 @@ Další pojmy:
 
 ## 4. České právo k IFRS: kontrolní seznam
 
-České právo jen tam, kde na něm závisí závěr podle IFRS, nebo se na ně uživatel ptá. Hloubka podle `SKILL.md`, kategorie 12
+České právo jen tam, kde na něm závisí závěr podle IFRS, nebo se na ně uživatel ptá. Hloubka podle kategorie 12 (oddíl 0)
 (předpis a vrcholná judikatura, je-li argumentem úsudku). Každé ustanovení ověř `reserse_paragraf` (i znění k rozhodnému
 dni a budoucí znění) a výklad označ k ověření právníkem nebo daňovým poradcem.
 

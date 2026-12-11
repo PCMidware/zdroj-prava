@@ -11,8 +11,8 @@
     {
       "name": "zdroj-prava",
       "source": "./plugins/zdroj-prava",
-      "description": "Právní a daňové rešerše a odpovědi na běžné právní i daňové dotazy ze schválených šablon, s kontrolou eskalace, nad vlastní právní databází přes konektor Zdroj práva: předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika GFŘ, ÚOOÚ, ERÚ a orgánů EU, rozhodnutí a věstníky regulátorů včetně EBA, ESMA a Komise, vyhlášky obcí a krajů a metodické dotazy k IFRS přijatým EU.",
-      "version": "5.2.0"
+      "description": "Právní a daňové rešerše a odpovědi na běžné právní i daňové dotazy s kontrolou eskalace nad vlastní právní databází přes konektor Zdroj práva: předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika úřadů a orgánů EU, Metodika NS k újmě na zdraví, metodika ÚOHS a soft law Komise, metodiky MMR ke stavebnímu řádu a SÚIP k pracovnímu právu, rozhodnutí a věstníky regulátorů, vyhlášky obcí a krajů a metodické dotazy k IFRS přijatým EU.",
+      "version": "5.4.0"
     }
   ]
 }
