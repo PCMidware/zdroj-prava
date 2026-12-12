@@ -68,9 +68,9 @@ V Claude Code pak příkazem `/mcp` vyberte `zdroj-prava` a přihlaste se (otev�
 
 ## Používání
 
-Stačí popsat dotaz, skill se spustí sám. Můžete ho vyvolat i výslovně: v nabídce „/“ je jako `zdroj-prava`,
-v Claude Code `/zdroj-prava:zdroj-prava`, případně s typem dotazu (`dsr`, `nda`, `tax`, `subpoena`,
-`mistni`, `vz`, `finance`, `ujma` …).
+Stačí popsat dotaz, skill se spustí sám. Můžete ho vyvolat i výslovně: v nabídce „/“ je jako `reserse`,
+v Claude Code `/zdroj-prava:reserse`, případně s typem dotazu a úrovní (`/zdroj-prava:reserse nda 2`; typy
+`dsr`, `nda`, `tax`, `subpoena`, `mistni`, `vz`, `finance`, `ujma`, `stavebni`, `pracovni` …).
 
 Příklady:
 

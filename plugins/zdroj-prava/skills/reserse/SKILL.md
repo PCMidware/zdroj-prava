@@ -1,9 +1,9 @@
 ---
-name: zdroj-prava
+name: reserse
 description: "Česká právní a daňová rešerše s ověřenými citacemi a odpovědi na běžné právní a daňové dotazy ze schválených šablon, s kontrolou eskalace: přes konektor Zdroj práva dohledá v právní databázi platné znění předpisů ČR a EU, judikaturu, důvodové zprávy a metodiku úřadů. Použijte u žádostí subjektů údajů, litigation hold, dotazů dodavatelů, NDA, předvolání a soudního doručení, pojistných událostí, daňových dotazů (daň z příjmů, DPH a její sazby, daňový řád, odpočty, lhůty, sankce), stavebního řízení a územního plánování, pracovního práva a BOZP, dotací, energetické regulace (ERÚ), praxe úřadů (ÚOHS, ČNB, finanční arbitr, MF, SÚIP), vyhlášek obcí a místních poplatků, veřejných zakázek, hospodářské soutěže (kartel, shovívavost, čl. 101 SFEU), sporů o domény .eu, finančních služeb (PSD2, kapitálové požadavky bank), úroku z prodlení, újmy na zdraví (bolestné) podle českého práva a účetních dotazů podle IFRS přijatých EU."
 ---
 
-# /zdroj-prava -- Zdroj práva: právní rešerše a odpověď ze šablony
+# /reserse -- Zdroj práva: právní rešerše a odpověď ze šablony
 
 > Verze 5.4 (11. 12. 2026), veřejná verze pro chat, Cowork i Claude Code, pro právní, daňové a účetní (IFRS) dotazy, s volbou hloubky rešerše. Pracuje nad vlastní právní databází přes konektor **Zdroj práva** (nástroje `reserse_*`): předpisy ČR a EU včetně primárního práva a zrušených předpisů EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika GFŘ, ÚOOÚ, ERÚ a orgánů EU, Metodika NS k náhradě nemajetkové újmy na zdraví s hodnotou bodu podle ČSÚ (`reserse_metodika`), Energetický regulační věstník a rozhodnutí ERÚ (`reserse_eru`), hodnoty pro výpočty (úrok z prodlení, inflace, indexy cen stavebních prací), stanoviska, metodiky, rozhodnutí a věstníky dalších úřadů včetně metodiky ÚOHS, MMR ke stavebnímu řádu, SÚIP, MF, NSZ, soft law Komise, opatření obecné povahy ČNB, EBA, ESMA a rozhodnutí Komise (`reserse_regulator`), vyhlášky a nařízení obcí a krajů (`reserse_usc`) a IFRS přijaté EU (`reserse_ifrs`). Komentáře ve zdroji zatím nejsou – úroveň 2 místo nich prochází metodiku a důvodové zprávy. Ke konektoru se uživatel přihlašuje e-mailem a heslem na přihlašovací stránce konektoru, nikdy v konverzaci – agent přihlašovací údaje nikdy nevidí. Co platí jen pro připojenou databázi (rozsah dat, documentId, adresy), je v souboru `zdroj.md`.
 
@@ -15,7 +15,7 @@ Vygeneruje odpověď na běžný právní nebo daňový dotaz pomocí nakonfigur
 
 ## Jak používat (pro uživatele)
 
-Vyvolej skill s typem dotazu (např. `dsr`, `nda`, `subpoena`, `tax`, `stavebni`, `pracovni`): v nabídce „/“ je pod názvem `zdroj-prava`, v Claude Code jako `/zdroj-prava:zdroj-prava`. Stačí ale i popsat dotaz, skill se spustí sám. AI provede:
+Vyvolej skill s typem dotazu (např. `dsr`, `nda`, `subpoena`, `tax`, `stavebni`, `pracovni`): v nabídce „/“ je pod názvem `reserse`, v Claude Code jako `/zdroj-prava:reserse`. Stačí ale i popsat dotaz, skill se spustí sám. AI provede:
 
 1. **Ověření připojení k právní databázi** přes konektor Zdroj práva (jednorázově na začátku konverzace) pro přístup k přesným zněním předpisů, judikatuře, důvodovým zprávám a metodice úřadů. Konektor musí být zapnutý: v chatu a v Cowork tlačítkem **+** → **Konektory**, v Claude Code se načte z účtu claude.ai a jeho stav ukáže příkaz `/mcp`. Nic dalšího se nezadává.
 2. **Načtení odpovídající šablony** ze složky `sablony/` tohoto skillu (veřejná verze vlastní šablony nemá; skill použije výchozí strukturu odpovědi a upozorní, že nejde o schválenou šablonu).
@@ -127,7 +127,7 @@ Když Krok 3 najde spouštěč eskalace, doporuč úroveň 3 a řekni proč. Už
 Odpověď „ano“, „ok“ nebo „pokračuj“ potvrzuje doporučenou úroveň.
 
 **Kdy se neptej:**
-- Úroveň je v zadání: číslem, nebo slovy „jen zákon“ či „jen předpis“ (1), „s komentáři“ (2), „vyčerpávající“, „důkladná“ nebo „včetně judikatury“ (3), případně v argumentu příkazu (`/zdroj-prava nda 2`).
+- Úroveň je v zadání: číslem, nebo slovy „jen zákon“ či „jen předpis“ (1), „s komentáři“ (2), „vyčerpávající“, „důkladná“ nebo „včetně judikatury“ (3), případně v argumentu příkazu (`/reserse nda 2`).
 - Jde jen o doslovné znění předpisu bez výkladu („Vypiš § 1729 OZ“): úroveň 1.
 - Jde o revizi hotového dokumentu („zreviduj“, „znovu ověř citace a závěry“): úroveň 3, pokud uživatel neuvede jinou.
 - Další dotaz stejného typu ve stejné konverzaci: platí dříve zvolená úroveň. Změní-li se typ dotazu nebo objeví-li se spouštěč eskalace, zeptej se znovu.
@@ -195,10 +195,10 @@ Doporučené zdroje k jednotlivým typům dotazů uvádí `zdroj.md` (oddíl „
 ## Vyvolání
 
 ```
-/zdroj-prava [typ-dotazu] [úroveň]
+/reserse [typ-dotazu] [úroveň]
 ```
 
-V Claude Code má příkaz předponu pluginu: `/zdroj-prava:zdroj-prava [typ-dotazu] [úroveň]`. Úroveň rešerše 1–3 (oddíl Úroveň rešerše) je nepovinná, např. `/zdroj-prava:zdroj-prava nda 2`; bez ní se skill zeptá.
+V Claude Code má příkaz předponu pluginu: `/zdroj-prava:reserse [typ-dotazu] [úroveň]`. Úroveň rešerše 1–3 (oddíl Úroveň rešerše) je nepovinná, např. `/zdroj-prava:reserse nda 2`; bez ní se skill zeptá.
 
 Běžné typy dotazů:
 
