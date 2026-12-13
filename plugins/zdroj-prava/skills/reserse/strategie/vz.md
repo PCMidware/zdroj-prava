@@ -1,6 +1,6 @@
 # Strategie `vz` – veřejné zakázky
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -18,9 +18,9 @@
 
 Přesunuto z tabulky v oddílu Rozhodný den a znění k datu (`SKILL.md`) – situace: Veřejné zakázky (`vz`). Rozhodný den: zahájení zadávacího řízení, u zakázky zadané mimo zadávací řízení její zadání – k tomuto okamžiku se stanoví předpokládaná hodnota (§ 16 odst. 5 ZZVZ) a použijí limity nařízení vlády č. 172/2016 Sb. (znění k témuž dni); u přestupku zadavatele den spáchání, tj. zadání zakázky = uzavření smlouvy (§ 2 odst. 1, § 268 odst. 1 písm. a) ZZVZ).
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Probíhá nebo hrozí šetření či řízení ÚOHS, podnět konkurenta, námitky nebo návrh na přezkoumání úkonů zadavatele
 - Smlouva už je uzavřená nebo se plní (riziko zákazu plnění a neplatnosti podle § 254 a § 264 ZZVZ, přestupku podle § 268)
@@ -29,7 +29,9 @@ Vedle univerzálních spouštěčů ze `SKILL.md`:
 - Jde o dělení zakázky nebo výjimku ze zákona, kterou ÚOHS v podobných věcech posoudil jako obcházení
 - Dotaz se týká změny uzavřené smlouvy na veřejnou zakázku
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
 **Veřejná zakázka:**
 
@@ -39,11 +41,3 @@ Vedle univerzálních spouštěčů ze `SKILL.md`:
 - Plánované zahájení zadávacího řízení nebo zadání (rozhodný den, § 16 odst. 5)
 - Zdroj financování (vlastní, dotace, fondy EU)
 - Už uzavřené smlouvy, probíhající řízení, námitky nebo podnět u ÚOHS
-
-## Kategorie odpovědi
-
-### 9. Veřejné zakázky
-
-**Podkategorie**: interní posouzení, zda a jak zakázku zadat (režim, dělení na části); odpověď dodavateli nebo útvaru k zadávání; podklad k vyjádření pro ÚOHS (vždy eskalace).
-
-**Klíčové prvky**: postavení zadavatele a předpoklady, ze kterých odpověď vychází; předpokládaná hodnota a režim k rozhodnému dni (limit podle nařízení vlády); závěr k dělení na části (§ 18 a § 35 ZZVZ) s praxí ÚOHS; rizika (přestupek, zákaz plnění, dotace); doporučený postup a dokumentace.

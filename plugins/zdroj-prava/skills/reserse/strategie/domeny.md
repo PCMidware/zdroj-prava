@@ -1,6 +1,6 @@
 # Strategie `domeny` – spory o doménová jména
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -14,28 +14,22 @@
 
 **Ověřeno:** 10. 12. 2026 (nařízení 2019/517 a 2020/857 v původním znění, 874/2004 ve znění 02004R0874-20150416, C‑569/08, 23 Cdo 3407/2010, uvedená rozhodnutí CAC a WIPO)
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Firma zvažuje podání návrhu ADR nebo žaloby, nebo je sama odpůrcem (návrh proti její doméně)
 - Na doméně běží obsah poškozující firmu (padělky, phishing, zaměnitelný web) – zároveň možný trestný čin
 - Držitel žádá za doménu peníze a firma zvažuje koupi (obchodní rozhodnutí s právními dopady: uznání práva držitele, důkazy zlé víry)
 - Doména je obecné slovo nebo známka mladší než registrace domény (vysoké riziko zamítnutí)
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
 **Spor o doménové jméno** (`domeny`):
 
 - Doména a koncovka (.eu, .cz, jiná), datum registrace a držitel (sídlo v EU, nebo mimo; WHOIS)
-- Právo firmy: ochranná známka (česká, EU, mezinárodní), její datum vzniku a znění, obchodní firma; shoda s doménou
-- Co je na doméně a co držitel dělá (nabídka k prodeji s cenou, parkovací stránka, konkurenční obsah) a doklady
-- Cíl: převod, nebo jen odebrání; dosavadní komunikace s držitelem; jazyk registrační smlouvy
-
-## Kategorie odpovědi
-
-### 14. Spory o doménová jména (`domeny`)
-
-**Podkategorie**: interní posouzení, jak doménu získat; výzva držiteli; podklad k návrhu ADR (CAC, WIPO) nebo k podnětu registru; odpověď na nabídku k prodeji.
-
-**Klíčové prvky**: způsobilost a právo firmy; podmínky čl. 4 odst. 4 nařízení 2019/517 (stačí jedna); důkazy; volba cesty (podnět EURid podle čl. 4 odst. 3, ADR, soud – převod soudem nelze podle 23 Cdo 3407/2010); rozhodovací praxe ADR převodů i zamítnutí a rizika (obecné slovo, mladší známka); lhůty a poplatky ADR „ověřit v pravidlech ADR“.
+- Jaké právo k označení uživatel má: ochranná známka (česká, EU, mezinárodní) a datum jejího vzniku, obchodní firma
+- Co je na doméně a co držitel dělá (nabídka k prodeji, parkovací stránka, konkurenční obsah)
+- Cíl: převod, nebo jen odebrání; jazyk registrační smlouvy (jazyk řízení)

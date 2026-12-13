@@ -1,6 +1,6 @@
 # Strategie `nda` – žádosti o podpis NDA
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -12,9 +12,9 @@
 
 **Ověřeno:** 30. 10. 2026; § 1999, § 2048, § 2051, § 2975, 31 Cdo 2273/2022 a I. ÚS 990/23 8. 12. 2026
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Protistranou je konkurent
 - NDA se týká utajovaných informací státního orgánu
@@ -23,32 +23,13 @@ Vedle univerzálních spouštěčů ze `SKILL.md`:
 - NDA obsahuje smluvní pokutu nebo omezuje náhradu škody (§ 2048, § 2050 a § 2898 OZ)
 - NDA obsahuje zákaz konkurence nebo přetahování zaměstnanců, rozhodné cizí právo nebo rozhodčí doložku, nebo mlčenlivost na dobu neurčitou bez možnosti ukončení
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
 
-**Žádost o podpis NDA:**
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
-- Žádající obchodní tým a kontakt
-- Název protistrany
+**Mlčenlivost (NDA):**
+
 - Účel NDA
 - Vzájemné nebo jednostranné
-- Jakékoliv zvláštní požadavky
-- Smluvní pokuta (výše, za každé porušení, nebo strop) a doba trvání mlčenlivosti
+- Zda je sjednána smluvní pokuta a jak (za každé porušení, strop) a doba trvání mlčenlivosti
 - U NDA protistrany: rozhodné právo a řešení sporů (soud, rozhodčí doložka), zákaz konkurence nebo přetahování zaměstnanců, možnost ukončení mlčenlivosti
-
-## Kategorie odpovědi
-
-### 5. Žádosti o podpis NDA
-
-**Podkategorie**:
-
-- Zaslání standardní NDA organizace
-- Akceptace NDA protistrany (s připomínkami)
-- Zamítnutí žádosti o NDA s odůvodněním
-- Obnovení nebo prodloužení NDA
-
-**Klíčové prvky šablony**:
-
-- Účel NDA
-- Shrnutí standardních podmínek
-- Pokyny pro podpis
-- Očekávaný časový rámec

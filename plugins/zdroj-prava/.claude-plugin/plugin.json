@@ -1,7 +1,7 @@
 {
   "name": "zdroj-prava",
-  "version": "5.4.0",
-  "description": "Právní a daňové rešerše a odpovědi na běžné právní i daňové dotazy s kontrolou eskalace nad vlastní právní databází přes konektor Zdroj práva: předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika úřadů a orgánů EU, Metodika NS k újmě na zdraví, metodika ÚOHS a soft law Komise, metodiky MMR ke stavebnímu řádu a SÚIP k pracovnímu právu, rozhodnutí a věstníky regulátorů, vyhlášky obcí a krajů a metodické dotazy k IFRS přijatým EU.",
+  "version": "5.5.0",
+  "description": "Návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny: platné znění předpisů ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU, s ověřením citací podle znění. Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci a není právní službou ani daňovým poradenstvím.",
   "homepage": "https://github.com/PCMidware/zdroj-prava",
   "author": {
     "name": "Midware a.s."
@@ -10,7 +10,6 @@
     "právo",
     "právní rešerše",
     "judikatura",
-    "šablony",
     "GDPR",
     "NDA",
     "litigation hold",

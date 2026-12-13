@@ -1,6 +1,6 @@
 # Strategie `stavebni` – stavební právo a územní plánování
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -18,9 +18,9 @@
 
 Rozhodný den je zpravidla den zahájení řízení (podání žádosti) – které znění se na zahájené řízení použije, určují přechodná ustanovení novel (u zák. č. 215/2026 Sb. čl. II), ověř je. Při kolaudaci se stavba posuzuje podle požadavků na výstavbu a norem platných v době podání žádosti o povolení záměru (§ 233). U přestupků den spáchání (pozdější zákon jen je-li příznivější, oddíl Rozhodný den ve `SKILL.md`).
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Probíhá nebo hrozí řízení o odstranění stavby, dodatečné povolení, přestupkové řízení nebo kontrolní prohlídka s nařízením opatření
 - Firma je účastníkem řízení proti záměru třetí osoby (odvolání, přezkum, správní žaloba), nebo jde o lhůtu k opravnému prostředku
@@ -28,19 +28,13 @@ Vedle univerzálních spouštěčů ze `SKILL.md`:
 - Záměr vyžaduje výjimku z požadavků na výstavbu, posouzení EIA nebo jednotné environmentální stanovisko, nebo zasahuje do zvláště chráněného území či Natury 2000
 - Stavba je financována z dotace (podmínky poskytovatele, finanční oprava) – i doplňková strategie `dotace`
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
 **Stavební záměr:**
 
 - Druh záměru a stavby (jednoduchá, drobná, ostatní; změna stavby, terénní úprava, změna užívání), místo a zda leží v zastavitelném území
-- Stav řízení: zda a kdy byla podána žádost, číslo jednací, stavební úřad, vydaná rozhodnutí a závazná stanoviska
-- Postavení firmy (stavebník, zhotovitel, soused – účastník řízení, vlastník infrastruktury)
+- Stav řízení: zda a kdy byla podána žádost, vydaná rozhodnutí a závazná stanoviska (určuje použitelné znění a přechodná ustanovení)
+- Postavení uživatele (stavebník, zhotovitel, soused – účastník řízení, vlastník infrastruktury)
 - U valorizace ceny díla: smluvní ujednání o změně ceny (index, období, výchozí měsíc)
-
-## Kategorie odpovědi
-
-### 15. Stavební právo a územní plánování
-
-**Podkategorie**: interní posouzení, zda záměr vyžaduje povolení a jaký postup zvolit; odpověď projektu nebo útvaru k řízení; vyjádření k záměru třetí osoby (účast v řízení); výpočet změny ceny díla podle indexu.
-
-**Klíčové prvky**: použitelný stavební zákon a znění k rozhodnému dni (přechodná ustanovení); zda záměr vyžaduje povolení a kolaudaci; podmínky povolení (§ 193, § 194) a co doložit; postup a lhůty; metodika MMR či ÚÚR s výhradou nezávaznosti a stavem (⚠ k zák. č. 183/2006 Sb.); rizika (odstranění, přestupek, dotace); navazující kroky.

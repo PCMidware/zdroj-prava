@@ -1,6 +1,6 @@
 # Strategie `mistni` – místní předpisy obcí a krajů
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -18,15 +18,17 @@
 
 Přesunuto z tabulky v oddílu Rozhodný den a znění k datu (`SKILL.md`) – situace: Místní předpis k budoucímu dni (akce, poplatek od 1. 1., výjimky z nočního klidu). Rozhodný den: den akce nebo počátek období v `platne_k` (`reserse_usc`); data jsou ke dni stažení Sbírky – předpisy vyhlášené později chybí: uveď stav dat a doporuč ověřit Sbírku před akcí.
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md` (doplněno 10. 12. 2026, audit A20):
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Ministerstvo vnitra pozastavilo účinnost vyhlášky nebo nařízení, nebo je zahájeno řízení o jejich souladu se zákonem (zveřejňované akty ve Sbírce ÚSC – `reserse_usc`, `druh: "akt"`); spor o zákonnost předpisu obce nebo kraje (návrh na zrušení u Ústavního soudu)
 - Obec nebo kraj vůči firmě zahájily řízení o přestupku nebo vyměřují místní poplatek, který firma zpochybňuje
 - Místní předpis zakazuje nebo omezuje podnikání firmy (provozní doba, reklama, tržní řád, zábor) a firma zvažuje postup proti němu
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
 **Místní předpisy:**
 

@@ -1,31 +1,31 @@
 ---
 name: reserse
-description: "Česká právní a daňová rešerše s ověřenými citacemi a odpovědi na běžné právní a daňové dotazy ze schválených šablon, s kontrolou eskalace: přes konektor Zdroj práva dohledá v právní databázi platné znění předpisů ČR a EU, judikaturu, důvodové zprávy a metodiku úřadů. Použijte u žádostí subjektů údajů, litigation hold, dotazů dodavatelů, NDA, předvolání a soudního doručení, pojistných událostí, daňových dotazů (daň z příjmů, DPH a její sazby, daňový řád, odpočty, lhůty, sankce), stavebního řízení a územního plánování, pracovního práva a BOZP, dotací, energetické regulace (ERÚ), praxe úřadů (ÚOHS, ČNB, finanční arbitr, MF, SÚIP), vyhlášek obcí a místních poplatků, veřejných zakázek, hospodářské soutěže (kartel, shovívavost, čl. 101 SFEU), sporů o domény .eu, finančních služeb (PSD2, kapitálové požadavky bank), úroku z prodlení, újmy na zdraví (bolestné) podle českého práva a účetních dotazů podle IFRS přijatých EU."
+description: "Rešerše a citace v právní databázi Zdroj práva: AI asistent v ní vyhledá a ocituje platné znění předpisů ČR a EU (i k rozhodnému dni), judikaturu, důvodové zprávy a metodiku úřadů, ověří citace podle znění a uvede odkaz na zdroj. Je to návod k vyhledávání, ne právní ani daňové poradenství: nepřipravuje odpovědi ani dokumenty pro konkrétní situaci. Použijte u rešerší k ochraně osobních údajů, litigation hold, smlouvám s dodavateli, NDA, předvolání a soudnímu doručení, pojištění, daním (daň z příjmů, DPH a její sazby, daňový řád), stavebnímu řízení a územnímu plánování, pracovnímu právu a BOZP, dotacím, energetické regulaci (ERÚ), praxi úřadů (ÚOHS, ČNB, finanční arbitr, MF, SÚIP), vyhláškám obcí a místním poplatkům, veřejným zakázkám, hospodářské soutěži (čl. 101 SFEU), sporům o domény .eu, finančním službám (PSD2, kapitálové požadavky bank), úroku z prodlení, újmě na zdraví (bolestné) a IFRS přijatým EU."
 ---
 
-# /reserse -- Zdroj práva: právní rešerše a odpověď ze šablony
+# /reserse -- Zdroj práva: rešerše a citace pramenů
 
 > Verze 5.4 (11. 12. 2026), veřejná verze pro chat, Cowork i Claude Code, pro právní, daňové a účetní (IFRS) dotazy, s volbou hloubky rešerše. Pracuje nad vlastní právní databází přes konektor **Zdroj práva** (nástroje `reserse_*`): předpisy ČR a EU včetně primárního práva a zrušených předpisů EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika GFŘ, ÚOOÚ, ERÚ a orgánů EU, Metodika NS k náhradě nemajetkové újmy na zdraví s hodnotou bodu podle ČSÚ (`reserse_metodika`), Energetický regulační věstník a rozhodnutí ERÚ (`reserse_eru`), hodnoty pro výpočty (úrok z prodlení, inflace, indexy cen stavebních prací), stanoviska, metodiky, rozhodnutí a věstníky dalších úřadů včetně metodiky ÚOHS, MMR ke stavebnímu řádu, SÚIP, MF, NSZ, soft law Komise, opatření obecné povahy ČNB, EBA, ESMA a rozhodnutí Komise (`reserse_regulator`), vyhlášky a nařízení obcí a krajů (`reserse_usc`) a IFRS přijaté EU (`reserse_ifrs`). Komentáře ve zdroji zatím nejsou – úroveň 2 místo nich prochází metodiku a důvodové zprávy. Ke konektoru se uživatel přihlašuje e-mailem a heslem na přihlašovací stránce konektoru, nikdy v konverzaci – agent přihlašovací údaje nikdy nevidí. Co platí jen pro připojenou databázi (rozsah dat, documentId, adresy), je v souboru `zdroj.md`.
 
-> **Soubory skillu** (čti jen ty, které rešerše potřebuje): `zdroj.md` (znalostní mapa, podrobný popis nástrojů), `strategie/<typ>.md` (ustanovení, spouštěče eskalace, údaje a kategorie odpovědi pro typ dotazu – po Kroku 1), `uroven-3.md` (vyčerpávající rešerše – na úrovni 3 a vždy u `subpoena`), `ifrs.md` (celý postup typu `ifrs`), `ulozeni-pramenu.md` (jen ve složce se systémem dokumentů), `tvorba-sablon.md` (správa a tvorba šablon), `sablony/` (šablony odpovědí).
+> **Soubory skillu** (čti jen ty, které rešerše potřebuje): `zdroj.md` (znalostní mapa, podrobný popis nástrojů), `strategie/<typ>.md` (ustanovení a zdroje k tématu, kdy doporučit advokáta, co upřesnit – po Kroku 1), `uroven-3.md` (vyčerpávající rešerše – na úrovni 3 a vždy u `subpoena`), `ifrs.md` (celý postup typu `ifrs`), `ulozeni-pramenu.md` (jen ve složce se systémem dokumentů).
 
-Vygeneruje odpověď na běžný právní nebo daňový dotaz pomocí nakonfigurovaných šablon. Odpověď přizpůsobí konkrétním detailům a zahrnuje spouštěče eskalace pro situace, ve kterých se šablonová odpověď používat nemá.
+Návod, jak AI asistent v databázi Zdroj práva vyhledává a cituje prameny: najde platné znění předpisů, judikaturu, metodiku úřadů a důvodové zprávy k tématu, ověří citace podle znění a uvede, co prohledal a co v databázi chybí. Výstupem je přehled pramenů s citacemi a odkazy, ne odpověď ani dokument pro konkrétní situaci uživatele.
 
-**Důležité**: Tento plugin pomáhá s právními a daňovými workflow, ale neposkytuje právní poradenství ve smyslu zákona č. 85/1996 Sb. o advokacii ani daňové poradenství ve smyslu zákona č. 523/1992 Sb., o daňovém poradenství a Komoře daňových poradců České republiky. Veškeré závěry ověřte u kvalifikovaného advokáta, u daňových otázek u daňového poradce. Generované odpovědi by měl před odesláním zkontrolovat kvalifikovaný právník (u daňových otázek právník nebo daňový poradce), zejména u regulované komunikace.
+**Důležité**: Zdroj práva je informační zdroj a softwarový nástroj, ne právní služba podle zákona č. 85/1996 Sb., o advokacii, ani daňové poradenství podle zákona č. 523/1992 Sb., o daňovém poradenství a Komoře daňových poradců České republiky. Skill neposuzuje konkrétní situaci uživatele a nepřipravuje pro ni odpovědi, podání ani jiné dokumenty. Výstup sestavuje AI asistent uživatele u svého poskytovatele a může obsahovat chyby. Před rozhodnutím nebo odesláním dokumentu se obraťte na advokáta, u daní na daňového poradce.
 
 ## Jak používat (pro uživatele)
 
-Vyvolej skill s typem dotazu (např. `dsr`, `nda`, `subpoena`, `tax`, `stavebni`, `pracovni`): v nabídce „/“ je pod názvem `reserse`, v Claude Code jako `/zdroj-prava:reserse`. Stačí ale i popsat dotaz, skill se spustí sám. AI provede:
+Vyvolej skill s tématem rešerše (např. `dsr`, `nda`, `subpoena`, `tax`, `stavebni`, `pracovni`): v nabídce „/“ je pod názvem `reserse`, v Claude Code jako `/zdroj-prava:reserse`. Stačí ale i popsat, co hledáš, skill se spustí sám. AI provede:
 
-1. **Ověření připojení k právní databázi** přes konektor Zdroj práva (jednorázově na začátku konverzace) pro přístup k přesným zněním předpisů, judikatuře, důvodovým zprávám a metodice úřadů. Konektor musí být zapnutý: v chatu a v Cowork tlačítkem **+** → **Konektory**, v Claude Code se načte z účtu claude.ai a jeho stav ukáže příkaz `/mcp`. Nic dalšího se nezadává.
-2. **Načtení odpovídající šablony** ze složky `sablony/` tohoto skillu (veřejná verze vlastní šablony nemá; skill použije výchozí strukturu odpovědi a upozorní, že nejde o schválenou šablonu).
-3. **Kontrolu eskalačních triggerů** — pokud má dotaz prvky, které vyžadují individuální posouzení (nestandardní žádost, vysoká expozice), skill **nepoužije šablonu** a doporučí předat seniornímu právníkovi.
-4. **Ověření právní opory v právní databázi v hloubce, kterou si zvolíte** — skill se zeptá na úroveň rešerše, pokud ji neuvedete v zadání: **1 – předpis** (přesná znění aplikovatelných paragrafů z platné Sbírky zákonů a chystané změny), **2 – předpis a výklad** (komentáře ve vlastní databázi zatím nejsou; místo nich metodika správních orgánů a důvodové zprávy), **3 – vyčerpávající** (navíc veškerá relevantní judikatura). U předvolání a soudního doručení je úroveň 3 povinná. Ověření citací podle znění a kontrola eskalace proběhnou vždy.
-5. **Personalizaci šablony** — doplnění jmen, dat, konkrétních detailů a ověřených paragrafových citací.
-6. **Návrh odpovědi připravený k revizi** kvalifikovaným právníkem před odesláním.
-7. **Uložení pramenů** — pracujete-li ve složce se systémem dokumentů (Claude Code, Cowork), uloží použitá rozhodnutí, znění paragrafů a výpisky z komentářů do systému a v odpovědi je cituje přes jejich ID, např. (D0123, bod 15). Jinde se nic neukládá.
+1. **Ověření připojení k databázi** přes konektor Zdroj práva (jednorázově na začátku konverzace). Konektor musí být zapnutý: v chatu a v Cowork tlačítkem **+** → **Konektory**, v Claude Code se načte z účtu claude.ai a jeho stav ukáže příkaz `/mcp`.
+2. **Upřesnění rešerše** – zeptá se na údaje, které mění, které prameny a které znění hledat (např. rozhodný den, druh plnění, typ subjektu, fáze řízení). Jména, částky ani doklady nepotřebuje.
+3. **Rešerši v hloubce, kterou si zvolíte** — skill se zeptá na úroveň rešerše, pokud ji neuvedete v zadání: **1 – předpis** (přesná znění ustanovení a chystané změny), **2 – předpis a výklad** (navíc metodika úřadů a důvodové zprávy; komentáře v databázi zatím nejsou), **3 – vyčerpávající** (navíc veškerá relevantní judikatura). U předvolání a soudního doručení je úroveň 3 povinná. Ověření citací podle znění proběhne vždy.
+4. **Výstup rešerše** – přehled nalezených pramenů s citacemi a odkazy na zdroj, obecné poznámky k výkladu, rozsah prohledávání a co v databázi chybí; je-li to na místě, doporučení obrátit se na advokáta nebo daňového poradce.
+5. **Uložení pramenů** — pracujete-li ve složce se systémem dokumentů (Claude Code, Cowork), uloží použitá rozhodnutí a znění paragrafů do systému a ve výstupu je cituje přes jejich ID, např. (D0123, bod 15). Jinde se nic neukládá.
 
-**Návod** (první nastavení, zadávání dotazů, ochrana údajů, řešení potíží): [README repozitáře pluginu](https://github.com/PCMidware/zdroj-prava#readme). Pro AI agenta: když se uživatel ptá, jak skill nastavit nebo používat nebo co umí, odpověz stručně a přidej tento odkaz. Do běžných odpovědí na právní a daňové dotazy ho nepřidávej.
+Skill nepřipravuje odpovědi, dopisy, podání ani výpočty daně pro vaši konkrétní situaci.
+
+**Návod** (první nastavení, zadávání rešerší, ochrana údajů, řešení potíží): [README repozitáře pluginu](https://github.com/PCMidware/zdroj-prava#readme). Pro AI agenta: když se uživatel ptá, jak skill nastavit nebo používat nebo co umí, odpověz stručně a přidej tento odkaz. Do běžných výstupů rešerše ho nepřidávej.
 
 > ⚙ Sekce s technickými detaily (nástroje konektoru, vyhledávací syntaxe) jsou ve zbytku skillu označené poznámkou „Pro AI agenta". Při čtení skillu jako uživatel je můžete přeskočit.
 
@@ -39,8 +39,8 @@ Vlastní právní databáze připojená přes konektor **Zdroj práva** je **jed
    - Nástroje nenajdeš ani vyhledáním → konektor není zapnutý. Požádej uživatele, ať ho zapne: v chatu a v Cowork tlačítkem **+** → **Konektory** → *Zdroj práva*, v Claude Code ať příkazem `/mcp` zkontroluje, že je konektor připojený. Pokud konektor v seznamu vůbec není, ať si ho přidá jako vlastní konektor (v claude.ai *Nastavení → Konektory → Přidat vlastní konektor*, název Zdroj práva, adresa `https://mcp.zdrojprava.cz/mcp`) a přihlásí se e-mailem a heslem, které dostal od provozovatele. Přidej odkaz na návod: [README repozitáře pluginu](https://github.com/PCMidware/zdroj-prava#readme).
    - Výstup `CHYBA: …` → zopakuj `reserse_stav` jednou. Když chyba trvá, sděl ji uživateli doslova a nabídni pokračování za chvíli (databáze se mohla zrovna aktualizovat).
 2. Tento krok přeskoč, pokud už `reserse_stav` v této konverzaci vrátil `OK`.
-3. **Přečti v `zdroj.md`** (znalostní mapa vlastní databáze) záhlaví a oddíly „Nástroje konektoru – podrobný popis“ a „Co databáze obsahuje“; další oddíly (documentId, formát citací, doporučené zdroje podle typu) čti, když je rešerše potřebuje. Mapu použij, jen když zdroj v jeho záhlaví odpovídá názvu zdroje z `reserse_stav`. Jinak ho nepoužívej, řiď se jen výstupy nástrojů a v odpovědi uveď, že znalostní mapa pro připojený zdroj chybí.
-4. Když připojení nefunguje, informuj uživatele hláškou: *„Nepodařilo se připojit k právní databázi. Mohu pokračovat, ale citace zákonných ustanovení nebudou nezávisle ověřeny — doporučuji kontrolu právníkem před odesláním."* Zeptej se, zda chce (a) zkusit to znovu později, (b) pokračovat bez ověřených citací s jasně označeným disclaimerem v návrhu, nebo (c) přerušit.
+3. **Přečti v `zdroj.md`** (znalostní mapa vlastní databáze) záhlaví a oddíly „Nástroje konektoru – podrobný popis“ a „Co databáze obsahuje“; další oddíly (documentId, formát citací, doporučené zdroje podle typu) čti, když je rešerše potřebuje. Mapu použij, jen když zdroj v jeho záhlaví odpovídá názvu zdroje z `reserse_stav`. Jinak ho nepoužívej, řiď se jen výstupy nástrojů a ve výstupu uveď, že znalostní mapa pro připojený zdroj chybí.
+4. Když připojení nefunguje, informuj uživatele hláškou: *„Nepodařilo se připojit k právní databázi. Mohu pokračovat, ale citace zákonných ustanovení nebudou nezávisle ověřeny — ověřte je u zdroje."* Zeptej se, zda chce (a) zkusit to znovu později, (b) pokračovat bez ověřených citací s jasným označením ve výstupu, nebo (c) přerušit.
 
 > ⚙ **Pro AI agenta — přihlašovací údaje**: o přihlašovací údaje k právní databázi **nikdy nežádej a nikdy je nepřijímej**. Pokud je uživatel sám nabídne nebo vloží do konverzace, nepoužívej je, upozorni ho, ať je nesdílí, a odkaž ho na provozovatele služby Zdroj práva. Právní databázi neotevírej v prohlížeči a nepřihlašuj se do ní – jedinou cestou je konektor.
 
@@ -67,7 +67,7 @@ Stručný přehled; **podrobný popis parametrů, chování a omezení každého
 
 **Zásady úsporné rešerše:**
 
-- Znáš-li přesný paragraf (viz strategie typu dotazu, `strategie/<typ>.md`), začni voláním `reserse_paragraf`, ne fulltextem. Čti ale všechny odstavce a u klíčových ustanovení i sousední paragrafy (viz Kontrola před odesláním).
+- Znáš-li přesný paragraf (viz strategie typu dotazu, `strategie/<typ>.md`), začni voláním `reserse_paragraf`, ne fulltextem. Čti ale všechny odstavce a u klíčových ustanovení i sousední paragrafy (viz Kontrola citací).
 - Výstupy jsou už čistý text; další zpracování HTML není potřeba.
 - Stejné dotazy server krátkodobě pamatuje – opakované volání je rychlé, ale zbytečně je neopakuj.
 - Každé volání stojí čas a kontext. Nerozkládej proto rešerši do zbytečných volání:
@@ -98,9 +98,9 @@ Hloubku rešerše volí uživatel. Rozsah podle tohoto oddílu má přednost př
 
 | Úroveň | Co prověříš | Kdy se hodí |
 |---|---|---|
-| **1 – Předpis** | Platné znění relevantních ustanovení podle Kontroly před odesláním (všechny odstavce, u klíčových ustanovení i sousední paragrafy), platnost předpisu a chystané změny (Legislativní proces); u předpisů EU článek přes `reserse_eu`. Komentáře ani judikaturu neprověřuješ. | Odpověď plyne přímo ze znění: potvrzení přijetí žádosti, oznámení prodloužení lhůty, zaslání standardní NDA, zákonná lhůta. |
-| **2 – Předpis a výklad** | Úroveň 1 a navíc dostupné komentáře k relevantním ustanovením. **Ve vlastní databázi komentáře zatím nejsou a odborné články jen z Časopisu pro právní vědu a praxi** (`druh: "clanky"`, CC BY 4.0): uveď to v Rozsahu rešerše a místo komentářů projdi metodiku správního orgánu (`reserse_metodika`, u daní GFŘ, u osobních údajů ÚOOÚ a EDPB, u energetiky ERÚ; u ostatních úřadů `reserse_regulator` – mj. stavební řád MMR a ÚÚR, pracovní právo SÚIP, místní poplatky a ČÚS MF, dotace NOK, trestní řízení NSZ; u předpisů EU i soft law Komise, `zdroj: "soft law"`) a u klíčových ustanovení důvodovou zprávu; označ je jako metodiku či důvodovou zprávu, ne jako komentář. Judikaturu nevyhledáváš (rozhodnutí ČR uvedená ve strategii typu uveď jen jako „podle strategie skillu, na úrovni 2 neověřeno“); **výjimka: u předpisů EU** (GDPR, směrnice o DPH, PSD2 …) projdi rozsudky SDEU, které článek vykládají (`reserse_souvisejici` s `druh: "sdeu"`, položky „vykládá“, čti výrok) – jsou výkladem unijního předpisu a metodika úřadů je často nezná. Zařazení „vykládá“ je strojové (článek v klíčových slovech nebo ve výroku) a může chybovat, proto projdi i položky **„cituje“** s ukázkou, která ukazuje na výklad článku (jinak `reserse_dokument` s `hledat: "čl. 98"` v rozsudku), a rozsudky velkého senátu (výpis je řadí podle citovanosti a velkého senátu nahoru). U článků Smluv (SFEU čl. 101 a 102) seznam `druh: "sdeu"` zúži parametrem `hledat` (výraz z typu jednání, řazení podle shody a citovanosti) a doplň fulltextem (`reserse_hledat`, `soud: "SDEU"`). | Běžné výkladové dotazy: dodavatelé, ochrana osobních údajů, NDA s odchylkou, daňový dotaz bez sporu. |
-| **3 – Vyčerpávající** | Celá Povinná vyčerpávající kontrola judikatury a komentářů (body 1–9) a u klíčových ustanovení důvodová zpráva (viz níže). Odborné články projdi tam, kde chybí komentáře, jinak jen na požádání. | Spory, soudní doručení, kontrola správce daně, věci se spouštěčem eskalace, nová nebo sporná otázka, revize hotového dokumentu. |
+| **1 – Předpis** | Platné znění relevantních ustanovení podle Kontroly před odesláním (všechny odstavce, u klíčových ustanovení i sousední paragrafy), platnost předpisu a chystané změny (Legislativní proces); u předpisů EU článek přes `reserse_eu`. Komentáře ani judikaturu neprověřuješ. | Otázka, na kterou dopadá přímo znění: zákonná lhůta, povinné náležitosti, kdo je povinen. |
+| **2 – Předpis a výklad** | Úroveň 1 a navíc dostupné komentáře k relevantním ustanovením. **Ve vlastní databázi komentáře zatím nejsou a odborné články jen z Časopisu pro právní vědu a praxi** (`druh: "clanky"`, CC BY 4.0): uveď to v Rozsahu rešerše a místo komentářů projdi metodiku správního orgánu (`reserse_metodika`, u daní GFŘ, u osobních údajů ÚOOÚ a EDPB, u energetiky ERÚ; u ostatních úřadů `reserse_regulator` – mj. stavební řád MMR a ÚÚR, pracovní právo SÚIP, místní poplatky a ČÚS MF, dotace NOK, trestní řízení NSZ; u předpisů EU i soft law Komise, `zdroj: "soft law"`) a u klíčových ustanovení důvodovou zprávu; označ je jako metodiku či důvodovou zprávu, ne jako komentář. Judikaturu nevyhledáváš (rozhodnutí ČR uvedená ve strategii typu uveď jen jako „podle strategie skillu, na úrovni 2 neověřeno“); **výjimka: u předpisů EU** (GDPR, směrnice o DPH, PSD2 …) projdi rozsudky SDEU, které článek vykládají (`reserse_souvisejici` s `druh: "sdeu"`, položky „vykládá“, čti výrok) – jsou výkladem unijního předpisu a metodika úřadů je často nezná. Zařazení „vykládá“ je strojové (článek v klíčových slovech nebo ve výroku) a může chybovat, proto projdi i položky **„cituje“** s ukázkou, která ukazuje na výklad článku (jinak `reserse_dokument` s `hledat: "čl. 98"` v rozsudku), a rozsudky velkého senátu (výpis je řadí podle citovanosti a velkého senátu nahoru). U článků Smluv (SFEU čl. 101 a 102) seznam `druh: "sdeu"` zúži parametrem `hledat` (výraz z typu jednání, řazení podle shody a citovanosti) a doplň fulltextem (`reserse_hledat`, `soud: "SDEU"`). | Běžné výkladové otázky: smlouvy s dodavateli, ochrana osobních údajů, mlčenlivost, daně. |
+| **3 – Vyčerpávající** | Celá Povinná vyčerpávající kontrola judikatury a komentářů (body 1–9) a u klíčových ustanovení důvodová zpráva (viz níže). Odborné články projdi tam, kde chybí komentáře, jinak jen na požádání. | Spory, soudní doručení, daňová kontrola, nová nebo sporná otázka, ověření citací v hotovém textu. |
 
 **Doporučená úroveň** (v otázce ji označ):
 
@@ -108,40 +108,40 @@ Hloubku rešerše volí uživatel. Rozsah podle tohoto oddílu má přednost př
 |---|---|
 | `dsr`, `nda` | 1; při odchylce od standardu (omezení práva, neobvyklá nebo široká žádost, NDA s nestandardními ujednáními) 2; žadatel ve sporu s firmou (i bývalý zaměstnanec) 3 |
 | `privacy`, `hold`, `vendor`, `insurance`, `tax`, `custom`, `vz`, `finance`, `ujma`, `domeny`, `stavebni`, `pracovni` | 2 |
-| `finance` – obezřetnostní požadavky bank a investičních podniků (CRR, IFR, IFD, CRD, ZPKT, zákon o bankách) | 2 i při spouštěči „dohledová povinnost vůči ČNB“; místo vyčerpávající judikatury (k těmto předpisům prakticky není) obsahuje úroveň 3 **Q&A EBA k dotčeným článkům a dotčené pokyny EBA celé** (viz Evropská obezřetnostní regulace v `strategie/finance.md`) |
+| `finance` – obezřetnostní požadavky bank a investičních podniků (CRR, IFR, IFD, CRD, ZPKT, zákon o bankách) | 2 i u dohledové povinnosti vůči ČNB; místo vyčerpávající judikatury (k těmto předpisům prakticky není) obsahuje úroveň 3 **Q&A EBA k dotčeným článkům a dotčené pokyny EBA celé** (viz Evropská obezřetnostní regulace v `strategie/finance.md`) |
 | `souteze` | 2; 3 při šetření ÚOHS či Komise, sporu o náhradu škody nebo zvažované žádosti o shovívavost – v tom případě s pravidlem Soutěžní věci (`strategie/souteze.md`) a hospodárně (Zásady úsporné rešerše, Objem odpovědí) |
 | `subpoena` | 3 povinně: nižší úroveň nenabízej, jen oznam, že rešerše bude vyčerpávající |
-| `ifrs` | 2; 3 u významného úsudku nebo spouštěče eskalace; 1 jen u dohledání textu odstavce. Úrovně mají u `ifrs` vlastní obsah (`ifrs.md`, oddíl 0, Úrovně u `ifrs`): úroveň 3 neznamená vyčerpávající judikaturu |
+| `ifrs` | 2; 3 u významného úsudku nebo situace k posouzení specialistou (`ifrs.md`); 1 jen u dohledání textu odstavce. Úrovně mají u `ifrs` vlastní obsah (`ifrs.md`, oddíl 0, Úrovně u `ifrs`): úroveň 3 neznamená vyčerpávající judikaturu |
 | `mistni` | 1 (znění vyhlášky účinné k rozhodnému dni); při výkladu nebo sporu o zákonnost vyhlášky 2 |
 
-Když Krok 3 najde spouštěč eskalace, doporuč úroveň 3 a řekni proč. Uživatel smí zvolit nižší; pak to uveď v Rozsahu rešerše i v Kontrole eskalace. Je-li nižší úroveň už v zadání (nebo se spouštěč ukáže až během rešerše), znovu se neptej: dokonči rešerši na zadané úrovni, výstup označ „NÁVRH – POUZE PRO KONTROLU PRÁVNÍKEM“ a v Rozsahu rešerše i Kontrole eskalace uveď, že doporučená je úroveň 3, proč, a co by na ní přibylo (např. judikatura NSS k ustanovení).
+Ukáže-li se v Kroku 3, že je na místě advokát nebo daňový poradce, doporuč úroveň 3 a řekni proč. Uživatel smí zvolit nižší; pak to uveď v Rozsahu rešerše. Je-li nižší úroveň už v zadání (nebo se taková situace ukáže až během rešerše), znovu se neptej: dokonči rešerši na zadané úrovni a v Rozsahu rešerše uveď, že doporučená je úroveň 3, proč, a co by na ní přibylo (např. judikatura NSS k ustanovení).
 
-**Otázka na úroveň:** polož ji po Kroku 1 a předběžné kontrole spouštěčů eskalace (Krok 3), v jedné zprávě s doplňujícími otázkami z Kroku 4. Kde je k dispozici nástroj pro otázky s volbami, použij ho. Vzor:
+**Otázka na úroveň:** polož ji po Kroku 1 a 2, v jedné zprávě s upřesňujícími otázkami z Kroku 4. Kde je k dispozici nástroj pro otázky s volbami, použij ho. Vzor:
 
 > Jak důkladnou rešerši chcete?
 > 1 – předpis: ověřené znění a chystané změny (nejrychlejší)
 > 2 – předpis a výklad (metodika správních orgánů a důvodové zprávy; komentáře ve zdroji zatím nejsou)
 > 3 – vyčerpávající: navíc veškerá judikatura a důvodová zpráva (může trvat několik minut)
-> Pro tento dotaz doporučuji úroveň 2. Ověření citací a kontrola eskalace proběhnou vždy.
+> Pro tuto rešerši doporučuji úroveň 2. Ověření citací proběhne vždy.
 
 Odpověď „ano“, „ok“ nebo „pokračuj“ potvrzuje doporučenou úroveň.
 
 **Kdy se neptej:**
 - Úroveň je v zadání: číslem, nebo slovy „jen zákon“ či „jen předpis“ (1), „s komentáři“ (2), „vyčerpávající“, „důkladná“ nebo „včetně judikatury“ (3), případně v argumentu příkazu (`/reserse nda 2`).
 - Jde jen o doslovné znění předpisu bez výkladu („Vypiš § 1729 OZ“): úroveň 1.
-- Jde o revizi hotového dokumentu („zreviduj“, „znovu ověř citace a závěry“): úroveň 3, pokud uživatel neuvede jinou.
-- Další dotaz stejného typu ve stejné konverzaci: platí dříve zvolená úroveň. Změní-li se typ dotazu nebo objeví-li se spouštěč eskalace, zeptej se znovu.
+- Jde o ověření citací v hotovém textu („znovu ověř citace“): úroveň 3, pokud uživatel neuvede jinou.
+- Další dotaz stejného typu ve stejné konverzaci: platí dříve zvolená úroveň. Změní-li se téma rešerše nebo ukáže-li se, že jde o spor či řízení u úřadu, zeptej se znovu.
 - Nikdo nemůže odpovědět (naplánovaná nebo jiná úloha bez uživatele): úroveň 2 a v Rozsahu rešerše uveď, že úroveň 3 nebyla zvolena kvůli dennímu stropu (Objem odpovědí) a že ji lze spustit na požádání. U `subpoena` i tehdy úroveň 3, ale hospodárně podle pravidla Objem odpovědí; dojde-li limit, rešerši přeruš podle hlášky o vyčerpaném limitu.
 - Typ `subpoena`: vždy úroveň 3.
 
 **Na každé úrovni vždy:**
-- Krok 0 a ověření každé citace podle znění (Kontrola před odesláním), platnost předpisu a Legislativní proces relevantních předpisů,
-- kontrola spouštěčů eskalace (Krok 3),
+- Krok 0 a ověření každé citace podle znění (Kontrola citací), platnost předpisu a Legislativní proces relevantních předpisů,
+- upozornění, kdy je na místě advokát nebo daňový poradce (Krok 3),
 - v Rozsahu a úplnosti rešerše zvolená úroveň a co se na ní neprověřovalo, např. „Judikatura neprověřena (úroveň 2).“ Rešerši na úrovni 1 nebo 2 nikdy nevydávej za vyčerpávající,
 - na úrovni 1 nevyvozuj závěr, který neplyne přímo ze znění. Když odpověď vyžaduje výklad (znění je nejasné nebo jde o aplikaci na sporný skutkový stav), řekni to a doporuč úroveň 2 nebo 3,
 - ve složce se systémem dokumentů ulož prameny použité na zvolené úrovni.
 
-**Prohloubení:** po odpovědi na úrovni 1 nebo 2 nabídni jednou větou vyšší úroveň. Při prohloubení navaž na už nalezené a stažené výsledky neopakuj.
+**Prohloubení:** po výstupu na úrovni 1 nebo 2 nabídni jednou větou vyšší úroveň. Při prohloubení navaž na už nalezené a stažené výsledky neopakuj.
 
 **Důvodová zpráva (úroveň 3, u úrovně 2 místo komentářů):** u klíčových ustanovení zkontroluj oddíl Důvodové zprávy (`reserse_souvisejici`, `druh: "duvodove_zpravy"`) a relevantní oddíly přečti přímo (`reserse_dokument`, `dz:<tisk>/<období>:<oddíl>`). Nadpis oddílu čísluje paragrafy podle návrhu zákona; je-li uvedeno „v návrhu § …, při projednávání přečíslováno“, cituj oba údaje. Důvodová zpráva není závazná a nepokrývá změny z pozměňovacích návrhů ani tisky před rokem 1998 – chybí-li oddíl, uveď to jako omezení. Hlásí-li výstup u tisku, že se zvláštní část v převedeném textu nenašla (důvodová zpráva má jen obecnou část nebo se nerozdělila), najdi zmínky o paragrafu v celé důvodové zprávě: `reserse_dokument` s `dz:<tisk>/<období>` a `hledat: "§ X"`, pak čti od nalezeného `offset`. Citace: „Důvodová zpráva k …, sněmovní tisk 362/6, k § 1720 návrhu“.
 
@@ -170,9 +170,9 @@ Rozsah dat, chybějící druhy pramenů, formáty `documentId`, hodnoty `documen
 
 ### Předem definované vyhledávací strategie dle typu dotazu
 
-Po určení typu dotazu (Krok 1) **přečti soubor strategie typu** – obsahuje výchozí ustanovení a zdroje, zvláštní pravidla typu, spouštěče eskalace (Krok 3), údaje k doplnění (Krok 4) a kategorii odpovědi. U doplňkové strategie (`energie`, `aml`, `dotace`) čti i soubor typu, ke kterému dotaz patří. Ostatní soubory strategií nečti.
+Po určení typu dotazu (Krok 1) **přečti soubor strategie typu** – obsahuje výchozí ustanovení a zdroje, zvláštní pravidla typu, kdy doporučit advokáta (Krok 3) a upřesnění rešerše (Krok 4). U doplňkové strategie (`energie`, `aml`, `dotace`) čti i soubor typu, ke kterému dotaz patří. Ostatní soubory strategií nečti.
 
-> Strategie je **výchozí bod, ne úplný výčet**. Ustanovení ověřuj podle celého znění (viz Kontrola před odesláním) a dohledej i další relevantní úpravu. Když ustanovení nesedí, je zrušené nebo pro dotaz chybí, najdi platnou úpravu (sousední ustanovení, metodika, důvodová zpráva, `reserse_hledat`) a v odpovědi to uveď. Údaj **Ověřeno** uvádí, kdy byla strategie naposledy ověřena proti platnému znění. Je-li starší než 2 měsíce (revize se tedy nejméně jednou vynechala), ověřuj šířeji a zkontroluj Legislativní proces.
+> Strategie je **výchozí bod, ne úplný výčet**. Ustanovení ověřuj podle celého znění (viz Kontrola citací) a dohledej i další relevantní úpravu. Když ustanovení nesedí, je zrušené nebo pro dotaz chybí, najdi platnou úpravu (sousední ustanovení, metodika, důvodová zpráva, `reserse_hledat`) a ve výstupu to uveď. Údaj **Ověřeno** uvádí, kdy byla strategie naposledy ověřena proti platnému znění. Je-li starší než 2 měsíce (revize se tedy nejméně jednou vynechala), ověřuj šířeji a zkontroluj Legislativní proces.
 
 | Typ | Soubor | Typ | Soubor |
 |---|---|---|---|
@@ -195,42 +195,42 @@ Doporučené zdroje k jednotlivým typům dotazů uvádí `zdroj.md` (oddíl „
 ## Vyvolání
 
 ```
-/reserse [typ-dotazu] [úroveň]
+/reserse [téma] [úroveň]
 ```
 
-V Claude Code má příkaz předponu pluginu: `/zdroj-prava:reserse [typ-dotazu] [úroveň]`. Úroveň rešerše 1–3 (oddíl Úroveň rešerše) je nepovinná, např. `/zdroj-prava:reserse nda 2`; bez ní se skill zeptá.
+V Claude Code má příkaz předponu pluginu: `/zdroj-prava:reserse [téma] [úroveň]`. Úroveň rešerše 1–3 (oddíl Úroveň rešerše) je nepovinná, např. `/zdroj-prava:reserse nda 2`; bez ní se skill zeptá.
 
-Běžné typy dotazů:
+Témata rešerše (typy):
 
-- `dsr` nebo `data-subject-request` — žádosti subjektu údajů o přístup / výmaz / opravu
-- `hold` nebo `discovery-hold` — oznámení litigation hold (zachování dokumentů pro účely sporu)
-- `vendor` nebo `vendor-question` — právní dotazy dodavatelů
-- `nda` nebo `nda-request` — žádosti o podpis smlouvy o mlčenlivosti (NDA) od obchodních týmů
-- `privacy` nebo `privacy-inquiry` — dotazy týkající se ochrany osobních údajů
-- `subpoena` — odpovědi na předvolání nebo soudní doručení
-- `insurance` — oznámení pojistné události
-- `tax` nebo `tax-question` — daňové dotazy (daň z příjmů, DPH, daňový řád a další daně)
-- dotazy k energetice (ceny energií, licence, sankce ERÚ) zařaď podle povahy (`vendor`, `tax`, `custom`) a použij doplňkovou strategii `energie` (`strategie/energie.md`); obdobně u opatření proti praní peněz doplňkovou strategii `aml` a u dotací a fondů EU (zakázky příjemců, způsobilé výdaje, finanční kontrola) doplňkovou strategii `dotace` (`strategie/dotace.md`)
+- `dsr` — práva subjektu údajů (přístup, výmaz, oprava, lhůty a výjimky)
+- `privacy` — ochrana osobních údajů obecně
+- `hold` — uchovávání dokumentů pro účely sporu (litigation hold), archivační a skartační povinnosti
+- `vendor` — smlouvy s dodavateli a povinnosti dodavatelů
+- `nda` — mlčenlivost, důvěrné informace a obchodní tajemství
+- `subpoena` — předvolání, výzvy soudu a orgánů a soudní doručení
+- `insurance` — pojištění a pojistné události
+- `tax` — daně (daň z příjmů, DPH, daňový řád a další daně)
+- doplňková témata: `energie` (ceny energií, licence, sankce ERÚ – `strategie/energie.md`), `aml` (opatření proti praní peněz) a `dotace` (dotace a fondy EU, zakázky příjemců, způsobilé výdaje, finanční kontrola – `strategie/dotace.md`); přiřaď je k tématu, ke kterému rešerše patří (`vendor`, `tax`, `custom` …)
 - `mistni` — místní předpisy obce nebo kraje (obecně závazné vyhlášky a nařízení: noční klid, veřejný pořádek, místní poplatky, požární řád, tržní řád, reklama)
-- `vz` — veřejné zakázky (zda a jak zakázku zadat, dělení na části, limity, dozor ÚOHS a sankce)
-- `finance` — finanční a platební služby (neautorizované platby, zneužití karty nebo bankovnictví, spory s bankou, finanční arbitr) a obezřetnostní požadavky bank a investičních podniků (CRR, IFR, IFD, kapitálové požadavky, Q&A a pokyny EBA)
-- `souteze` — hospodářská soutěž (kartel, výměna informací s konkurentem, zneužití dominance, shovívavost a narovnání, pokuty ÚOHS a Komise, trestní riziko, náhrada škody)
-- `domeny` — spory o doménová jména (spekulativní registrace domény .eu, ADR u Rozhodčího soudu – CAC – a WIPO, podnět registru, soudní cesta)
-- `stavebni` — stavební právo a územní plánování (zda záměr vyžaduje povolení, postup u stavebního úřadu, kolaudace, odstranění a dodatečné povolení stavby, územní plán; změna ceny díla podle indexu cen stavebních prací); u dotovaných staveb a zakázek s dotací doplňková strategie `dotace`
-- `pracovni` — pracovní právo a BOZP (pracovní doba a přesčas, odměňování, skončení pracovního poměru, povinnosti zaměstnavatele v BOZP a při pracovním úrazu, kontrola inspekce práce); odškodnění úrazu jako `ujma`
-- `ujma` — újma na zdraví a odpovědnost za škodu (úraz na provozovně, pracovní úraz, bolestné a ztížení společenského uplatnění, nároky osob blízkých, souběh s pojištěním odpovědnosti)
-- `ifrs` — metodický dotaz k aplikaci IFRS přijatých EU (jak účtovat, oceňovat, vykazovat a zveřejňovat; dopad novely, přijetí v EU); ne české účetní předpisy (vyhláška 500/2002 Sb., ČÚS – úplná znění v `reserse_regulator`, `zdroj: "mf-metodika"`) – ty jako `custom`; výstup podle osnovy v `ifrs.md` (oddíl 0), ne podle obecného Formátu výstupu
-- `custom` — použití vlastní šablony
+- `vz` — veřejné zakázky (režimy, dělení na části, limity, dozor ÚOHS a sankce)
+- `finance` — finanční a platební služby (neautorizované platby, zneužití karty nebo bankovnictví, finanční arbitr) a obezřetnostní požadavky bank a investičních podniků (CRR, IFR, IFD, Q&A a pokyny EBA)
+- `souteze` — hospodářská soutěž (kartel, výměna informací, zneužití dominance, shovívavost a narovnání, pokuty ÚOHS a Komise, náhrada škody)
+- `domeny` — spory o doménová jména (.eu, ADR u Rozhodčího soudu – CAC – a WIPO)
+- `stavebni` — stavební právo a územní plánování (povolení záměru, kolaudace, odstranění a dodatečné povolení stavby, územní plán, změna ceny díla podle indexu cen stavebních prací)
+- `pracovni` — pracovní právo a BOZP (pracovní doba, odměňování, skončení pracovního poměru, povinnosti zaměstnavatele v BOZP a při pracovním úrazu, kontrola inspekce práce)
+- `ujma` — újma na zdraví a odpovědnost za škodu (bolestné a ztížení společenského uplatnění, nároky osob blízkých, pojištění odpovědnosti)
+- `ifrs` — IFRS přijaté EU (text standardu pro účetní období, výklad IASB, agendová rozhodnutí IFRS IC, ESMA; postup v `ifrs.md`, oddíl 0); ne české účetní předpisy (vyhláška 500/2002 Sb., ČÚS – úplná znění v `reserse_regulator`, `zdroj: "mf-metodika"`) – ty jako `custom`
+- `custom` — jiné téma
 
-Pokud není zadán žádný typ dotazu, zeptej se uživatele, jaký typ odpovědi potřebuje, a zobraz dostupné kategorie.
+Pokud téma není zadané, urči ho podle popisu, nebo nabídni dostupná témata.
 
 ## Citace právní opory z právní databáze
 
-Vlastní právní databáze připojená přes konektor Zdroj práva je **jediným autorizovaným zdrojem** právních citací pro tento skill. Cíl: aby každá citace zákona, paragrafu nebo rozhodnutí ve výsledné odpovědi byla **přesná, aktuální a dohledatelná** přímo v právní databázi (URL z výstupu nástroje) — žádná halucinovaná citace.
+Vlastní právní databáze připojená přes konektor Zdroj práva je **jediným autorizovaným zdrojem** právních citací pro tento skill. Cíl: aby každá citace zákona, paragrafu nebo rozhodnutí ve výstupu rešerše byla **přesná, aktuální a dohledatelná** přímo v právní databázi (URL z výstupu nástroje) — žádná halucinovaná citace.
 
-**Co právní databáze dodá do odpovědi a jak které prameny použít** (předpisy, znění k rozhodnému dni, judikatura, metodika, soft law a metodiky úřadů, praxe orgánů EU, finanční arbitr, místní předpisy, ERÚ, chystané změny): `zdroj.md`, oddíl „Co databáze dodá do odpovědi“. Metodika, soft law a rozhodnutí úřadů nejsou pramen práva – uveď je v oddílu Metodika správních orgánů; nález finančního arbitra zvlášť; místní předpisy, cenové výměry ERÚ a OOP ČNB jako právní předpisy či opatření obecné povahy v Právní opoře.
+**Co právní databáze dodá do odpovědi a jak které prameny použít** (předpisy, znění k rozhodnému dni, judikatura, metodika, soft law a metodiky úřadů, praxe orgánů EU, finanční arbitr, místní předpisy, ERÚ, chystané změny): `zdroj.md`, oddíl „Co databáze dodá do výstupu rešerše“. Metodika, soft law a rozhodnutí úřadů nejsou pramen práva – uveď je v oddílu Metodika správních orgánů; nález finančního arbitra zvlášť; místní předpisy, cenové výměry ERÚ a OOP ČNB jako právní předpisy či opatření obecné povahy v Právní opoře.
 
-Šablony obsahují placeholder `{{legal_basis}}` nebo `{{citation}}`, který doplň ověřenou citací ve formátu:
+Předpis nebo rozhodnutí cituj přímo (číslo předpisu a ustanovení, soud a spisová značka) s odkazem na zdroj z výstupu nástroje, ve formátu:
 
 - Zákon: *„§ X zák. č. Y/ZZZZ Sb., o …, ve znění pozdějších předpisů"*; k jinému než dnešnímu dni *„§ X zák. č. Y/ZZZZ Sb., o …, ve znění účinném k DD. MM. RRRR"* (případně „ve znění zák. č. …“ podle poslední novely před rozhodným dnem)
 - Nařízení EU: *„čl. X nařízení Evropského parlamentu a Rady (EU) 2016/679 (GDPR)"*
@@ -261,11 +261,11 @@ Bez `datum` vrací `reserse_paragraf` znění účinné dnes. Na otázku, která
 
 **Omezení:** `datum` mají `reserse_paragraf` (předpisy ČR), `reserse_eu` (články předpisů EU) a `reserse_dokument` u `eu:…` (konsolidované znění) a `usc:…` (znění místního předpisu ke dni). Předpisy ČR bez konsolidovaného znění (vyhlášená znění) mají jedno znění. U předpisů EU použij `reserse_eu` s `datum` (konsolidované znění k rozhodnému dni; před prvním českým konsolidovaným zněním nebo u předpisu bez konsolidovaných znění jen nejbližší znění s upozorněním – citaci označ NEOVĚŘENO). Judikatura, metodika a regulátoři se podle data nefiltrují: u metodiky ověř, k jakému znění se vyjadřuje, u judikatury, podle jakého znění soud rozhodoval. Znění starší než první konsolidované znění v e-Sbírce databáze nemá.
 
-**Kontrola před odesláním**: u každé citace ověř podle **znění**, že rozhodující věta odstavce podporuje to, k čemu ustanovení v textu používáš. **Nadpis nestačí:** nadpisy, zejména redakční v hranatých závorkách, často pokrývají jen část obsahu. Tak vznikly chyby u § 1730 a § 2797 OZ, § 128 OSŘ a § 11 zák. č. 110/2019 Sb.
+**Kontrola citací**: u každé citace ověř podle **znění**, že rozhodující věta odstavce podporuje to, k čemu ustanovení v textu používáš. **Nadpis nestačí:** nadpisy, zejména redakční v hranatých závorkách, často pokrývají jen část obsahu. Tak vznikly chyby u § 1730 a § 2797 OZ, § 128 OSŘ a § 11 zák. č. 110/2019 Sb.
 - Čti všechny odstavce a u klíčových ustanovení i sousední paragrafy ve stejné části předpisu.
 - Ověř, že předpis nebyl zrušen. Nástroj u zrušeného předpisu upozorní („⚠ ZRUŠENÝ PŘEDPIS“), starší verze ne.
 - Je-li rozhodný den jiný než dnešek, ověř znění k němu (`datum`) a novely mezi rozhodným dnem a dneškem (oddíl Rozhodný den a znění k datu). U citace uveď, ke kterému dni znění platí.
-- Zkontroluj chystané změny (Legislativní proces) a uveď je v odpovědi.
+- Zkontroluj chystané změny (Legislativní proces) a uveď je ve výstupu.
 
 Nedodá-li právní databáze ověření, označ citaci jako **„NEOVĚŘENO — vyžaduje kontrolu právníkem"**.
 
@@ -281,186 +281,92 @@ Nedodá-li právní databáze ověření, označ citaci jako **„NEOVĚŘENO �
 
 Platí jen tam, kde máš přístup k souborům (Claude Code, Cowork) a v kořeni pracovní složky jsou složky `00_INBOX/` a `90_SYSTEM/` (systém dokumentů z pluginu system-dokumentu). Pak si před rešerší přečti **`ulozeni-pramenu.md`** (hledání pramenů v systému před stažením, uložení použitých pramenů do `00_INBOX/`, zpracování inboxu a citace přes ID). Jinak tento oddíl přeskoč, chování skillu se nemění.
 
-## Workflow
+## Postup
 
-### Krok 1: Určení typu dotazu
+### Krok 1: Určení tématu rešerše
 
-Přijměte typ dotazu od uživatele. Pokud je typ nejednoznačný, zobrazte dostupné kategorie a požádejte o upřesnění.
+Urči téma rešerše podle zadání (oddíl Vyvolání). Je-li nejasné, nabídni dostupná témata a požádej o upřesnění.
 
-### Krok 2: Načtení šablony
+### Krok 2: Strategie tématu
 
-Vyhledejte schválené šablony ve složce `sablony/` tohoto skillu – veřejná verze žádné nemá (formát, pojmenování a přehled viz `sablony/README.md`). Šablonu, kterou uživatel přiloží do konverzace, použijte jen jako podklad a upozorněte, že nejde o schválenou šablonu.
+Přečti soubor strategie tématu (oddíl Předem definované vyhledávací strategie): výchozí ustanovení a zdroje, zvláštní pravidla, kdy doporučit advokáta a co upřesnit. Typ `ifrs` má vlastní postup v `ifrs.md` (oddíl 0).
 
-**Pokud je pro typ schválená šablona** (soubor přímo ve složce `sablony/`, ne v `navrhy/` ani `archiv/`):
+### Krok 3: Kdy je na místě advokát nebo daňový poradce
 
-- Načtěte odpovídající šablonu pro daný typ dotazu
-- Zkontrolujte její sekci *NEPOUŽÍVAT, když* (spouštěče eskalace šablony platí vedle spouštěčů z Kroku 3)
-- Identifikujte požadované proměnné (jméno příjemce, data, konkrétní detaily)
+Skill neposuzuje konkrétní situaci uživatele. Plyne-li ale ze zadání některá z těchto situací, uveď na začátku výstupu jednou větou, že je vhodné obrátit se na advokáta (u daní na daňového poradce):
 
-**Typ `ifrs`** šablony nemá: odpověď má vlastní osnovu (`ifrs.md`, oddíl 0: kategorie 12, Formát výstupu pro `ifrs`). Upozornění na neschválenou šablonu u něj nepiš a tvorbu šablony nenabízej.
+- spor, hrozící spor nebo řízení u soudu či úřadu (kontrola, šetření, správní nebo daňové řízení),
+- dotaz nebo výzva úřadu, soudu nebo orgánu činného v trestním řízení, nebo možná trestní odpovědnost,
+- jednání, které by mohlo založit závazek nebo vzdání se práva,
+- nová nebo sporná otázka, ke které databáze nemá výkladovou oporu (judikaturu, metodiku ani důvodovou zprávu; chybějící komentáře samy o sobě nestačí),
+- věc s více jurisdikcemi nebo s vysokou hodnotou.
 
-**Pokud žádné šablony nejsou nakonfigurované:**
+Situace typické pro téma jsou ve strategii (oddíl „Kdy doporučit advokáta nebo daňového poradce (Krok 3)“). Upozornění rešerši nezastavuje: rešerši dokonči a doporuč úroveň 3 (oddíl Úroveň rešerše).
 
-- Informujte uživatele, že pro tento typ dotazu nebyly nalezeny žádné šablony
-- Nabídněte pomoc s vytvořením šablony (Průvodce tvorbou šablon v `tvorba-sablon.md`)
-- Poskytněte rozumnou výchozí strukturu odpovědi podle typu dotazu
+### Krok 4: Upřesnění rešerše
 
-### Krok 3: Kontrola spouštěčů eskalace
+Zjisti jednou zprávou, spolu s otázkou na úroveň rešerše (oddíl Úroveň rešerše), údaje, které mění, **které ustanovení, judikatura, metodika nebo znění** se hledá; když je zadání obsahuje, pokračuj rovnou. Patří sem vždy **rozhodný den**, pokud ho zadání neuvádí a rešerše na něm závisí (oddíl Rozhodný den a znění k datu), a podle tématu například druh plnění, typ subjektu, fáze řízení, důvod sporu (u odepřeného odpočtu DPH účast na podvodu, nebo neprokázaný dodavatel) a zahraniční prvek. Které údaje to u tématu jsou, uvádí oddíl „Upřesnění rešerše (Krok 4)“ ve strategii.
 
-Před vygenerováním jakékoliv odpovědi posuďte, zda tato situace nemá charakteristiky, které by NEMĚLY být řešeny šablonovou odpovědí.
+Údaje, které by sloužily jen k aplikaci na konkrétní případ – jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty, podpis, tón dopisu – nežádej. Uvede-li je uživatel sám, použij je jen k výběru pramenů a do výstupu je nepřenášej. Lhůty vyhledej a uveď jejich pravidlo (délka, počátek běhu, ustanovení); konkrétní den konce lhůty nepočítej.
 
-#### Univerzální spouštěče eskalace (platí pro všechny kategorie)
+### Krok 5: Rešerše a výstup rešerše
 
-- Věc se týká potenciálního sporu nebo regulatorního šetření
-- Dotaz pochází od regulátora, státního orgánu nebo orgánu činného v trestním řízení
-- Odpověď by mohla vytvořit závazný právní závazek nebo vzdání se práva
-- Věc se týká potenciální trestní odpovědnosti
-- Jde o mediálně sledovaný případ nebo je to pravděpodobné
-- Situace je bezprecedentní (tým ji dosud neřešil)
-- Dotčeno je více jurisdikcí s rozpornými požadavky
-- Věc se týká vrcholového vedení nebo členů orgánů společnosti
-- **K řešené otázce nelze ve vlastní databázi najít výkladovou oporu** – znění je nejasné nebo sporné a k ustanovení není judikatura, metodika ani důvodová zpráva (chybějící komentáře samy o sobě eskalaci nezakládají) — bez ověřené opory hrozí chybná odpověď.
+Proveď rešerši na zvolené úrovni (oddíly Rešerše přes nástroje konektoru, Úroveň rešerše, Citace právní opory) a výsledek podej podle Formátu výstupu. Hledej prameny k oběma stranám otázky: zmíní-li zadání výklad úřadu, protistrany nebo jiný názor (např. „správce daně tvrdí, že šlo o dar“), dohledej i prameny, o které se ten výklad může opírat (metodika úřadu, rozhodnutí, judikatura), a to i dokumenty platné v rozhodném období, které už byly zrušeny (`jen_platne` pak nepoužij). Výstup:
 
-#### Spouštěče eskalace podle typu dotazu
+- uvádí prameny s ověřenými citacemi (znění všech odstavců, které citaci podporují, platnost předpisu, spisová značka rozhodnutí) a odkazem na zdroj,
+- obsahuje obecné poznámky k výkladu nalezených pramenů, jak by je uvedla odborná publikace, bez aplikace na situaci uživatele,
+- popisuje rozsah rešerše (úroveň, co se na ní neprověřovalo, použité dotazy, kritéria relevance, omezení úplnosti),
+- nepřipravuje odpověď, dopis, podání ani jiný dokument pro konkrétní situaci, nedoporučuje uživateli konkrétní postup v jeho věci a nepočítá daň,
+- ve složce se systémem dokumentů cituje uložené prameny přes ID (oddíl Uložení pramenů do systému dokumentů).
 
-Vedle univerzálních spouštěčů zkontroluj spouštěče typu v oddílu „Spouštěče eskalace“ souboru `strategie/<typ>.md` (u `ifrs` v `ifrs.md`, oddíl 0). U doplňkových strategií `energie`, `aml` a `dotace` platí spouštěče typu, ke kterému dotaz patří (u `dotace` navíc její vlastní).
-
-#### Dotaz zaměstnance v soukromé věci
-
-Ptá-li se zaměstnanec na vlastní soukromou věc (spor se svou bankou, pronajímatelem, dodavatelem energie apod.), firma ho nezastupuje. Odpověď formuluj jako obecnou orientaci (jaká práva a lhůty zákon dává, kam se obrátit – např. finanční arbitr, ERÚ, ČOI, advokát, poradna), ne jako právní radu ani zastupování, a uveď to v úvodu odpovědi. Spouštěčem eskalace je, když věc směřuje proti firmě, jejímu obchodnímu partnerovi nebo jinému zaměstnanci (střet zájmů), nebo když zaměstnanec žádá o sepsání podání či jednání jeho jménem.
-
-**Když je detekován spouštěč eskalace:**
-
-1. **Zastavte**: Negenerujte šablonovou odpověď
-2. **Upozorněte**: Informujte uživatele, že byl detekován spouštěč eskalace
-3. **Vysvětlete**: Popište, který spouštěč byl detekován a proč je důležitý
-4. **Doporučte**: Navrhněte vhodnou cestu eskalace (senior interní právník, externí právník, konkrétní člen týmu)
-5. **Nabídněte**: Poskytněte návrh ke kontrole právníkem (jasně označený jako „NÁVRH -- POUZE PRO KONTROLU PRÁVNÍKEM") namísto finální odpovědi
-6. **Prohlubte**: Doporučte úroveň rešerše 3 (oddíl Úroveň rešerše); zvolí-li uživatel nižší, uveďte to v Rozsahu rešerše i v Kontrole eskalace
-
-### Krok 4: Sběr konkrétních detailů
-
-Chybějící údaje a úroveň rešerše (oddíl Úroveň rešerše) zjistěte jednou zprávou a s rešerší začněte až po odpovědi. Když uživatel úroveň i potřebné údaje uvedl, pokračujte rovnou.
-
-U každého typu dotazu patří mezi údaje i **rozhodný den** (den skutkového děje, uzavření smlouvy, spáchání, zdaňovací období nebo den, od kterého má odpověď platit), pokud ho zadání neuvádí a odpověď na něm závisí (oddíl Rozhodný den a znění k datu).
-
-Údaje, které je u jednotlivých typů třeba zjistit, jsou v oddílu „Údaje k doplnění (Krok 4)“ souboru `strategie/<typ>.md` (u `ifrs` v `ifrs.md`, oddíl 0; u doplňkových strategií `energie` a `dotace` v jejich souborech).
-
-### Krok 5: Vygenerování odpovědi
-
-U `ifrs` se šablona nenaplňuje: odpověď vzniká podle kategorie 12 (bod 11) a Formátu výstupu pro `ifrs` (obojí `ifrs.md`, oddíl 0); z výčtu níže pro ni platí ověření každé citace v databázi a popis rozsahu rešerše.
-
-Naplňte šablonu získanými detaily. Zajistěte, že odpověď:
-
-- Používá odpovídající tón (profesionální, srozumitelný, nikoliv přehnaně právnický pro obchodní publikum)
-- Obsahuje všechny požadované právní náležitosti pro daný typ odpovědi
-- Odkazuje na konkrétní data, lhůty a povinnosti
-- Poskytuje jasné další kroky pro příjemce
-- Obsahuje příslušná upozornění nebo výhrady
-- **Každou právní citaci má ověřenou v právní databázi** (znění všech odstavců, které tvrzení podporují, ne jen nadpis; platnost předpisu; spisová značka rozhodnutí)
-- Rozsah odpovídá zvolené úrovni rešerše: na úrovni 3 byla u každého věcného právního závěru prověřena veškerá relevantní judikatura dostupná v právní databázi (plné texty podle bodu 4 vyčerpávající kontroly) a metodika a důvodová zpráva ke klíčovým ustanovením (komentáře ve zdroji zatím nejsou); na úrovni 2 metodika správních orgánů a důvodová zpráva ke klíčovým ustanovením; na úrovni 1 neobsahuje závěr, který neplyne přímo ze znění předpisu
-- Obsahuje popis rozsahu rešerše včetně zvolené úrovně a toho, co se na ní neprověřovalo, použitých kritérií relevance a případných omezení úplnosti
-- Ve složce se systémem dokumentů jsou použité prameny uložené a citované přes ID (oddíl „Uložení pramenů do systému dokumentů“)
-
-Předložte návrh odpovědi uživateli ke kontrole před odesláním.
-
-#### Pokyny pro přizpůsobení
-
-**Povinné přizpůsobení** -- Každá šablonová odpověď MUSÍ být přizpůsobena o:
-
-- Správná jména, data a spisové značky / referenční čísla
-- Konkrétní skutkové okolnosti situace
-- Aplikovatelnou jurisdikci a právní úpravu
-- Správné lhůty pro odpověď podle data přijetí dotazu
-- Odpovídající podpisový blok a kontaktní údaje
-
-**Úprava tónu** -- Přizpůsobte tón podle:
-
-- **Publika**: Interní vs. externí, obchodní vs. právní, fyzická osoba vs. dozorový úřad
-- **Vztahu**: Nová protistrana vs. stávající partner vs. protistrana ve sporu
-- **Citlivosti**: Rutinní dotaz vs. sporná věc vs. regulatorní šetření
-- **Naléhavosti**: Standardní lhůta vs. zrychlená odpověď
-
-**Jurisdikční úpravy:**
-
-- Ověřte, že citované předpisy jsou správné pro jurisdikci žadatele
-- Upravte lhůty podle aplikovatelného práva
-- Zahrňte informace o právech specifické pro danou jurisdikci
-- Používejte právní terminologii odpovídající dané jurisdikci
-
-### Krok 6: Tvorba šablony (pokud šablona neexistuje)
-
-Pokud chce uživatel vytvořit novou šablonu, projděte s ním Průvodce tvorbou šablon (`tvorba-sablon.md`) a předložte hotovou šablonu ke kontrole. Hotovou šablonu si uživatel uloží sám (veřejná verze pluginu vlastní šablony nepřijímá) a při dalším dotazu ji přiloží do konverzace.
-
-## Kategorie odpovědí
-
-Podkategorie a klíčové prvky odpovědi pro jednotlivé typy jsou v oddílu „Kategorie odpovědi“ souboru `strategie/<typ>.md` (číslování kategorií 1–16 zůstává; 15 `stavebni`, 16 `pracovni`; kategorie 12 `ifrs` je v `ifrs.md`, oddíl 0).
-
-Veřejná verze šablony nemá: u všech typů použij výchozí strukturu z Formátu výstupu s upozorněním, že nejde o schválenou šablonu. Typ `ifrs` šablonu nemá a má vlastní osnovu (Formát výstupu pro `ifrs` v `ifrs.md`).
-
-## Správa a tvorba šablon
-
-Organizace šablon, jejich životní cyklus, Průvodce tvorbou šablon a Formát šablony jsou v **`tvorba-sablon.md`** – čti ho, když uživatel chce šablonu vytvořit nebo upravit (Krok 6).
+Na žádost o odpověď, dopis, podání nebo výpočet daně pro konkrétní situaci řekni, že skill připravuje jen rešerši pramenů, nabídni ji a doporuč advokáta, u daní daňového poradce. U `ifrs` platí postup a osnova v `ifrs.md` (oddíl 0).
 
 ## Formát výstupu
 
 Platí pro všechny typy kromě `ifrs`; pro `ifrs` je samostatná osnova v `ifrs.md` (oddíl 0) a tento formát se u něj nepoužije ani nekombinuje.
 
 ```
-[Při spouštěči eskalace nadpis „NÁVRH – POUZE PRO KONTROLU PRÁVNÍKEM“ a pod ním jednou větou zjištěný spouštěč; byla-li zvolena nižší úroveň než doporučená 3, uveď to tu i v Kontrole eskalace]
-[U dotazu zaměstnance v soukromé věci: „Obecná orientace, nikoli právní zastoupení“ (Krok 3)]
-[Bez šablony: „Nejde o schválenou šablonu (výchozí struktura)“]
+## Rešerše: [téma]
 
-## Vygenerovaná odpověď: [Typ dotazu]
+[Jen je-li na místě (Krok 3): „Doporučení: k této věci se obraťte na advokáta / daňového poradce – [situace jednou větou].“]
 
-**Komu**: [příjemce]
-**Předmět**: [předmět]
-
----
-
-[Tělo odpovědi]
-
----
+**Rozhodný den a znění:** [znění účinné k DD. MM. RRRR, nebo dnešní znění; novely ustanovení mezi rozhodným dnem a dneškem a přechodné ustanovení, podle kterého se znění použije]
 
 ### Právní opora (ověřeno v právní databázi)
-- [Rozhodný den a použité znění, je-li jiný než dnešek: „znění účinné k DD. MM. RRRR“; novely ustanovení mezi rozhodným dnem a dneškem a přechodné ustanovení, podle kterého se znění použije]
-- [Citace 1] [(ID v systému dokumentů, je-li pramen uložený)] — [URL dokumentu z výstupu nástroje]
-- [Citace 2] [(ID)] — [URL dokumentu z výstupu nástroje]
+- [Citace předpisu a ustanovení] [(ID v systému dokumentů, je-li pramen uložený)] — [URL z výstupu nástroje] — [rozhodující věta nebo stručný obsah ustanovení]
 - [Chystané změny relevantních předpisů z Legislativního procesu, nebo „žádné nenalezeny“]
 - [Úroveň 2 a 3: důvodová zpráva ke klíčovým ustanovením (tisk, oddíl, documentId dz:…); u přečíslovaných paragrafů číslo v návrhu i ve Sbírce]
 - [U energetiky: cenové výměry / cenová rozhodnutí ERÚ účinné k rozhodnému dni (označení, věstník, bod, documentId eru:…, odkaz na PDF); u ⚠ nejisté účinnosti to uveď]
 
 ### Přehled relevantní judikatury
 - [Úroveň 1 a 2: „Judikatura neprověřena (úroveň X).“ Na úrovni 2 rozhodnutí citovaná v metodice, důvodové zprávě nebo rozhodnutí úřadu s označením „podle …, v databázi neověřeno“]
-- [Všechna zahrnutá relevantní rozhodnutí: soud, datum, spisová značka, závěr, URL a ID uloženého rozhodnutí s bodem]
+- [Všechna zahrnutá relevantní rozhodnutí: soud, datum, spisová značka, právní závěr, URL a ID uloženého rozhodnutí s bodem]
 - [Vysvětlení případných rozporů nebo vývoje judikatury]
 - [Rozhodnutí posouzená jen podle právní věty nebo anotace; na požádání je přečtu celá v nové konverzaci]
 
 ### Metodika správních orgánů (nezávazná)
 - [Úroveň 1: „Metodika neprověřena (úroveň 1).“]
 - [Dokumenty GFŘ, ÚOOÚ, EDPB a ERÚ: orgán, typ, označení, datum, platnost, relevantní závěr, documentId a URL; u KV KDP jen „Stanovisko GFŘ“; pravomocná rozhodnutí ERÚ jako správní praxe (č. j., právní moc, documentId eru:…)]
-- [Dokumenty dalších úřadů z `reserse_regulator` (ÚOHS, ČNB, FAÚ, MF, ČTÚ …, orgány EU – EBA, ESMA, ECB, Komise; u nich jazyk textu a u Q&A stav): úřad a řada, druh, označení, datum vydání, u rozhodnutí účastník, výsledek, právní moc a rozhodnutí o rozkladu, relevantní závěr, documentId reg:… a URL; rozhodnutí jako správní praxe, ne precedent; co bylo přečteno celé a co jen podle názvu a ukázky]
+- [Dokumenty dalších úřadů z `reserse_regulator` (ÚOHS, ČNB, FAÚ, MF, ČTÚ …, orgány EU – EBA, ESMA, ECB, Komise; u nich jazyk textu a u Q&A stav): úřad a řada, druh, označení, datum vydání, u rozhodnutí výsledek, právní moc a rozhodnutí o rozkladu, relevantní závěr, documentId reg:… a URL; rozhodnutí jako správní praxe, ne precedent; co bylo přečteno celé a co jen podle názvu a ukázky]
 
 ### Rozhodovací praxe finančního arbitra (jen je-li použita)
-- [Nálezy a rozhodnutí o námitkách: č. j., datum, instituce, výsledek podle výroku, skutek a závěr, documentId reg:… a URL; arbitr je orgán mimosoudního řešení sporů, nález je soudně vykonatelný; Sbírka je výběr bez smírně vyřešených sporů]
+- [Nálezy a rozhodnutí o námitkách: č. j., datum, výsledek podle výroku, skutek a závěr, documentId reg:… a URL; arbitr je orgán mimosoudního řešení sporů, nález je soudně vykonatelný; Sbírka je výběr bez smírně vyřešených sporů]
 
 ### Rozhodovací praxe ADR (CAC, WIPO) (jen je-li použita)
-- [Rozhodnutí ve sporech o doménová jména – nejsou soudní rozhodnutí a jiné senáty nezavazují: orgán (Rozhodčí soud při HK ČR a AK ČR – CAC, nebo WIPO), číslo věci, datum, doména, jazyk řízení, výsledek (převod, odebrání, zamítnutí), rozhodující argument a vztah k věci (podporuje / zpochybňuje), documentId ciz:…; převody i zamítnutí; co bylo přečteno celé, v části a jen podle ukázky; pravidla ADR (lhůty, poplatky) v databázi nejsou]
+- [Rozhodnutí ve sporech o doménová jména – nejsou soudní rozhodnutí a jiné senáty nezavazují: orgán, číslo věci, datum, doména, jazyk řízení, výsledek, rozhodující argument, documentId ciz:…; co bylo přečteno celé, v části a jen podle ukázky]
 
 ### Přehled odborných komentářů
-- [„Komentáře ve vlastní databázi zatím nejsou.“]
+- [„Komentáře v databázi zatím nejsou.“ Odborné články jen jako výňatky s autorem, názvem a odkazem na zdroj]
+
+### Poznámky k výkladu
+- [Obecné poznámky k nalezeným pramenům, jak by je uvedla odborná publikace: vztah ustanovení, ustálený výklad v judikatuře a metodice, rozpory a otevřené otázky; bez aplikace na situaci uživatele]
 
 ### Rozsah a úplnost rešerše
-- [Úroveň rešerše: 1 – předpis / 2 – předpis a výklad / 3 – vyčerpávající; co se na ní neprověřovalo; byla-li u spouštěče eskalace zvolena nižší úroveň než doporučená 3, uveď to]
+- [Úroveň rešerše: 1 – předpis / 2 – předpis a výklad / 3 – vyčerpávající; co se na ní neprověřovalo; byla-li zvolena nižší úroveň než doporučená, uveď to]
 - [Použité dotazy, kritéria relevance, časové období, počet prověřených výsledků a případná omezení úplnosti; rozhodný den, nebo „znění k rozhodnému dni neověřeno“, nešel-li určit]
 
-### Kontrola eskalace
-[Potvrzení, že nebyly detekovány žádné spouštěče eskalace, NEBO vlajkované spouštěče s doporučeními]
-
-### Navazující kroky
-1. [Úkony po odeslání]
-2. [Připomínky k zařazení do kalendáře]
-3. [Požadavky na sledování nebo logování]
+---
+Zdroj práva je informační zdroj, ne právní služba ani daňové poradenství. Výstup sestavil AI asistent a může obsahovat chyby; před rozhodnutím se obraťte na advokáta, u daní na daňového poradce.
 ```
 
 ### Formát výstupu pro `ifrs`
@@ -469,12 +375,11 @@ Pro `ifrs` platí samostatná osnova v `ifrs.md`, oddíl 0 (Formát výstupu pro
 
 ## Poznámky
 
-- Návrh odpovědi vždy předložte uživateli ke kontrole, než jej doporučíte odeslat
-- Pokud je přes MCP připojen e-mail, nabídněte vytvoření konceptu e-mailu s odpovědí
-- Sledujte lhůty pro odpověď a nabídněte nastavení připomínek v kalendáři
-- U regulovaných odpovědí (DSR, předvolání) vždy uveďte aplikovatelnou lhůtu a regulatorní požadavky
-- Šablony by měly být živé dokumenty; při úpravě šablonové odpovědi uživatelem navrhněte aktualizace
-- **Přihlašovací údaje a klíče k právní databázi** spravuje server konektoru Zdroj práva; uživatelé se ke konektoru přihlašují e-mailem a heslem na jeho přihlašovací stránce. Agent o ně **nikdy nežádá, nepřijímá je a nepoužívá**; uživatel je nikdy nezadává
-- **Jediný přístup k právní databázi je konektor** — neotevírej ji v prohlížeči a nehledej jiné cesty; chybu konektoru ohlas a nabídni pokračování s disclaimerem
-- **Přesnost citací**: Každá citace paragrafu nebo rozhodnutí musí být přesná a dohledatelná v právní databázi — žádné halucinované citace. Ověřuj podle znění všech odstavců, ne podle nadpisu, a ověř i platnost předpisu. Pokud právní databáze ověření nedodá, označ citaci jako „NEOVĚŘENO — vyžaduje kontrolu právníkem"
-- **Úroveň rešerše**: rozsah určuje úroveň zvolená nebo potvrzená uživatelem (oddíl Úroveň rešerše). Vyčerpávající rešerše podle `uroven-3.md` platí na úrovni 3, u `subpoena` vždy, v mezích pravidla Objem odpovědí a denní strop. Ověření citací podle znění a kontrola eskalace platí na každé úrovni
+- Skill připravuje rešerši pramenů, ne odpovědi, dopisy, podání ani výpočty daně pro konkrétní situaci; na takovou žádost doporuč advokáta, u daní daňového poradce
+- **Přihlašovací údaje** ke konektoru Zdroj práva zadává uživatel jen na přihlašovací stránce konektoru (e-mail a heslo). Agent o ně **nikdy nežádá, nepřijímá je a nepoužívá**
+- **Jediný přístup k databázi je konektor** — neotevírej ji v prohlížeči a nehledej jiné cesty; chybu konektoru ohlas a nabídni pokračování s upozorněním
+- **Osobní údaje:** do nástrojů nezadávej jména ani jiné osobní údaje – nástroje je nepotřebují (hledej podle předpisu, pojmu nebo spisové značky). Neprověřuj konkrétní osoby a nesestavuj jejich profily
+- **Přesnost citací**: Každá citace paragrafu nebo rozhodnutí musí být přesná a dohledatelná v databázi — žádné halucinované citace. Předpis nebo rozhodnutí cituj přímo (číslo a ustanovení, soud a spisová značka). Ověřuj podle znění všech odstavců, ne podle nadpisu, a ověř i platnost předpisu. Pokud databáze ověření nedodá, označ citaci jako „NEOVĚŘENO — vyžaduje kontrolu právníkem"
+- **Obsah třetích osob** (IFRS Foundation mimo Úřední věstník, OECD, odborné články) uváděj jen ve výňatcích, s autorem a odkazem na zdroj
+- **Úroveň rešerše**: rozsah určuje úroveň zvolená nebo potvrzená uživatelem (oddíl Úroveň rešerše). Vyčerpávající rešerše podle `uroven-3.md` platí na úrovni 3, u `subpoena` vždy, v mezích pravidla Objem odpovědí a denní strop. Ověření citací podle znění platí na každé úrovni
+

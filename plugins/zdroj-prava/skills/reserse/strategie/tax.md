@@ -1,6 +1,6 @@
 # Strategie `tax` – daňové dotazy
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -12,50 +12,32 @@
 
 **Ověřeno:** 12. 11. 2026; § 13 a § 72 ZDPH (i k 1. 1. 2027), § 25 odst. 1 písm. t) ZDP (i k 1. 1. 2027) a § 32–33 zák. č. 180/2026 Sb. 7. 12. 2026; podvod na DPH a opravné prostředky (§ 92e, § 109, § 109a ZDPH, § 92, § 109, § 114, § 115, § 143 DŘ, § 72 a § 73 s. ř. s., rozsudky SDEU, 1 Afs 334/2017-208, 5 Afs 60/2017-60) 8. 12. 2026; sazby DPH (§ 47 k 1. 1. a 1. 5. 2020, § 71i, čl. IV zák. č. 256/2019 Sb., čl. 98 a příloha III směrnice 2006/112/ES ve znění k 1. 1. 2020, C‑390/15, C‑479/13) 10. 12. 2026
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Probíhá daňová kontrola (§ 85 a násl. daňového řádu), postup k odstranění pochybností (§ 89 daňového řádu) nebo jiné řízení se správcem daně, nebo hrozí doměření daně, penále (§ 251 daňového řádu) či pokuta
-- Je podezření na zkrácení daně nebo jiný daňový trestný čin (zároveň univerzální spouštěč trestní odpovědnosti)
+- Je podezření na zkrácení daně nebo jiný daňový trestný čin
 - Dotaz má zahraniční prvek: mezinárodní zdanění, smlouva o zamezení dvojího zdanění, stálá provozovna, převodní ceny mezi spojenými osobami
 - Jde o žádost o závazné posouzení nebo jiné závazné stanovisko správce daně
 - Jde o daňovou optimalizaci nebo strukturu, jejímž převažujícím účelem může být daňová výhoda v rozporu se smyslem a účelem předpisu (§ 92 odst. 5 písm. f) daňového řádu)
 - Odpověď je podkladem pro opravu minulých daňových tvrzení (dodatečné daňové přiznání) nebo se týká významné částky či více zdaňovacích období
 - Správce daně odepřel nebo zpochybňuje odpočet DPH pro účast na podvodu nebo pro neprokázaného dodavatele, nebo uplatňuje ručení podle § 109 ZDPH (běží 30denní lhůta k odvolání bez odkladného účinku, § 109 odst. 4 a 5 daňového řádu)
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
 **Daňový dotaz:**
 
 - Druh daně a zdaňovací období (rozhodný den pro znění předpisu)
 - Kdo je poplatník nebo plátce a jeho postavení (plátce DPH, daňový rezident, spojené osoby)
-- Popis transakce nebo situace, částky a data (uskutečnění plnění, doručení dokladu, platba)
-- Doklady (faktury, smlouvy, účetní záznamy)
-- Komunikace se správcem daně (výzva, daňová kontrola) a běžící lhůty
+- Popis transakce nebo situace (druh plnění) a rozhodná data (uskutečnění plnění, doručení dokladu, platba)
+- Fáze postupu se správcem daně (výzva, postup k odstranění pochybností, daňová kontrola, odvolání)
 - Zahraniční prvek (nerezident, plnění z jiného členského státu nebo do třetí země)
 - U sazby DPH: co přesně se dodává (zboží, nebo služba; u elektronických plnění druh obsahu – kniha, periodikum, audio, reklama), den uskutečnění plnění a den přijetí úplaty (vznik povinnosti přiznat daň), zdaňovací období
-- U odepřeného odpočtu DPH: důvod odepření podle zprávy o daňové kontrole nebo platebního výměru (účast na podvodu, nebo neprokázaný dodavatel), datum doručení výměru, dodavatelé a jak byli prověřeni, zda šlo o stavební nebo montážní práce (§ 92e ZDPH) a jak se platilo (zveřejněný účet, hotovost)
+- U odepřeného odpočtu DPH: důvod odepření podle zprávy o daňové kontrole nebo platebního výměru (účast na podvodu, nebo neprokázaný dodavatel), dodavatelé a jak byli prověřeni, zda šlo o stavební nebo montážní práce (§ 92e ZDPH) a jak se platilo (zveřejněný účet, hotovost)
 
-## Kategorie odpovědi
+## Prameny k tématu
 
-### 8. Daňové dotazy
-
-**Podkategorie**:
-
-- Odpověď na interní daňový dotaz (uplatnění výdajů, odpočet DPH, zdanění plnění)
-- Podklad k opravě daňového tvrzení (dodatečné daňové přiznání)
-- Odpověď na výzvu správce daně (např. výzva k odstranění pochybností)
-- Posouzení lhůt (lhůta pro stanovení daně, lhůta pro uplatnění odpočtu)
-
-**Klíčové prvky šablony**:
-
-- Druh daně, zdaňovací období a dotčený předpis
-- Skutkový stav a předpoklady, ze kterých odpověď vychází
-- Závěr s ověřenou citací a lhůtami
-- Rizika: doměření daně, penále, úroky a pokuty
-- Doporučení dalšího postupu, případně konzultace s daňovým poradcem
-
-**Právní opora**: daňový řád (dokazování § 92, lhůta pro stanovení daně § 148, daňová kontrola § 85 a násl., výzva k odstranění pochybností § 89, penále § 251); daňové výdaje podle § 24 a § 25 zák. č. 586/1992 Sb.; odpočet DPH podle § 72 a § 73 zák. č. 235/2004 Sb. Konkrétní úpravu podle druhu daně ověř vždy v platném znění.
-
-**Kritická poznámka**: Odpověď na výzvu správce daně a vše v probíhající daňové kontrole spadá pod spouštěče eskalace. Šablona slouží jen jako výchozí rámec.
+**Ustanovení k vyhledání**: daňový řád (dokazování § 92, lhůta pro stanovení daně § 148, daňová kontrola § 85 a násl., výzva k odstranění pochybností § 89, penále § 251); daňové výdaje podle § 24 a § 25 zák. č. 586/1992 Sb.; odpočet DPH podle § 72 a § 73 zák. č. 235/2004 Sb. Konkrétní úpravu podle druhu daně ověř vždy v platném znění.

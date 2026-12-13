@@ -6,7 +6,7 @@
 
 ### Organizace šablon
 
-Šablony jsou organizovány podle kategorií ve složce `sablony/` pluginu. Veřejná verze žádné nemá; podle této metodiky si uživatel připraví vlastní šablonu a přiloží ji do konverzace. Každá šablona by měla obsahovat:
+Šablony jsou organizovány podle kategorií ve složce `sablony/` pluginu. Verze pro advokáty zatím žádné nemá; podle této metodiky si advokát připraví vlastní šablonu a přiloží ji do konverzace. Každá šablona by měla obsahovat:
 
 1. **Kategorie**: Typ dotazu, který šablona řeší
 2. **Název šablony**: Popisný identifikátor

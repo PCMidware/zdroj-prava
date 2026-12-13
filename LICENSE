@@ -8,13 +8,17 @@ Předmět: obsah tohoto repozitáře, zejména plugin a skill „zdroj-prava“ 
 šablony a popisné soubory), dále jen „plugin“.
 
 1. Licence k užití. Midware poskytuje každému nevýhradní, bezúplatnou, časově neomezenou licenci plugin
-   nainstalovat do aplikací Claude (claude.ai, Claude Desktop, Cowork, Claude Code) a užívat ho pro vlastní
-   potřebu nebo pro potřebu organizace, pro kterou uživatel pracuje. Licence zahrnuje rozmnožování v rozsahu
-   nutném k instalaci, synchronizaci a aktualizaci pluginu.
+   nainstalovat do aplikací Claude (claude.ai, Claude Desktop, Cowork, Claude Code) nebo jiných aplikací
+   umělé inteligence, které umí pracovat s konektorem Zdroj práva (např. ChatGPT, Microsoft Copilot,
+   Mistral Le Chat, Perplexity), a užívat ho pro vlastní potřebu nebo pro potřebu organizace, pro kterou
+   uživatel pracuje. Licence zahrnuje rozmnožování v rozsahu nutném k instalaci, synchronizaci a aktualizaci
+   pluginu a vložení jeho obsahu, zejména instrukcí uvedených v README, do nastavení takové aplikace
+   (instrukce projektu, vlastní instrukce, nastavení agenta nebo asistenta) pro tutéž potřebu; obsah lze
+   přitom upravit jen v rozsahu nutném k tomu, aby ho aplikace přijala.
 
 2. Co licence nezahrnuje. Bez předchozího písemného souhlasu Midware je zakázáno:
    a) plugin nebo jeho části upravovat, překládat nebo začleňovat do jiných pluginů, skillů nebo produktů
-      a takto vzniklá díla užívat nebo šířit,
+      a takto vzniklá díla užívat nebo šířit, s výjimkou vložení do nastavení aplikace podle bodu 1,
    b) plugin v původní nebo upravené podobě šířit, zveřejňovat jinde než odkazem na tento repozitář,
       poskytovat podlicence nebo ho nabízet za úplatu,
    c) užívat obsah pluginu k vytvoření konkurenčního produktu nebo služby.

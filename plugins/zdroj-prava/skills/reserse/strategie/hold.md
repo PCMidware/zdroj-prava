@@ -1,6 +1,6 @@
 # Strategie `hold` – litigation hold
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -23,9 +23,9 @@
 >
 > Zničení podkladů po vzniku sporu může soud zohlednit při hodnocení důkazů. Hold je proto hlavně řízení procesního rizika a projev advokátní opatrnosti. Skill používá termín „litigation hold" pro operační jednoduchost, ale při komunikaci s českým protějškem nebo soudem doporuč přesnější označení (např. *„povinnost zachovat dokumenty pro účely případného sporu"*). Typicky se aplikuje, když přijde předžalobní výzva, regulatorní šetření, nebo je důvodné podezření na zahájení řízení.
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Věc se týká potenciální trestní odpovědnosti
 - Rozsah zachování dokumentů je nejasný, sporný nebo potenciálně příliš široký
@@ -36,59 +36,10 @@ Vedle univerzálních spouštěčů ze `SKILL.md`:
 - Custodian (osoba odpovědná za zachování dokumentů) vznáší námitky proti rozsahu
 - Hold vychází z příkazu k uchování dat podle § 7b trestního řádu: okruh informovaných osob omez na nezbytné minimum, vydání příkazu se nesmí prozradit
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
 
-**Litigation hold:**
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
-- Název věci a spisová značka
-- Custodians (kdo musí dokumenty zachovat)
-- Rozsah zachování (časové rozpětí, typy dat, systémy)
-- Kontakt na externího právníka
-- Datum účinnosti
+**Uchovávání dokumentů (litigation hold):**
 
-## Kategorie odpovědi
-
-### 2. Litigation hold (zachování dokumentů pro účely sporu)
-
-**Podkategorie**:
-
-- Úvodní oznámení holdu pro custodians
-- Připomínka holdu / pravidelné potvrzení
-- Úprava holdu (změna rozsahu)
-- Uvolnění holdu
-
-**Klíčové prvky šablony**:
-
-- Název věci a spisová značka
-- Jasné povinnosti ohledně zachování dokumentů
-- Rozsah zachování (časové rozpětí, typy dat, systémy, typy komunikace)
-- Zákaz ničení důkazů (spoliation)
-- Kontakt pro dotazy
-- Požadavek na potvrzení přijetí
-
-**Vzorová struktura šablony**:
-
-```
-Předmět: OZNÁMENÍ O POVINNOSTI ZACHOVAT DOKUMENTY -- {{matter_name}} -- Vyžadováno jednání
-
-DŮVĚRNÉ -- PŘEDMĚT ADVOKÁTNÍHO TAJEMSTVÍ
-KOMUNIKACE ADVOKÁT--KLIENT
-
-Vážený pane / Vážená paní {{custodian_name}},
-
-toto oznámení obdržíte proto, že můžete disponovat dokumenty, komunikací nebo údaji relevantními pro výše uvedenou věc.
-
-POVINNOST ZACHOVAT DOKUMENTY:
-S okamžitou účinností jste povinen / povinna zachovat veškeré dokumenty a elektronicky uložené informace (ESI) týkající se:
-- Předmět: {{hold_scope}}
-- Časové rozpětí: od {{start_date}} do současnosti
-- Typy dokumentů: {{document_types}}
-
-NEMAŽTE, NENIČTE, NEUPRAVUJTE ani nevyhazujte žádné potenciálně relevantní materiály.
-
-[Konkrétní pokyny pro systémy, e-mail, chat, lokální soubory]
-
-Potvrďte prosím přijetí tohoto oznámení nejpozději do {{acknowledgment_deadline}}.
-
-V případě dotazů kontaktujte {{legal_contact}}.
-```
+- Druh dokumentů a dat (účetní záznamy, e-maily, osobní údaje) a období

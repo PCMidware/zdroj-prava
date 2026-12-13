@@ -1,6 +1,6 @@
 # Strategie `dotace` – dotace a fondy EU (doplňková strategie)
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -14,16 +14,18 @@
 
 **Ověřeno:** 11. 12. 2026 (zdroje; ustanovení ověřuj u každé rešerše)
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle spouštěčů typu, ke kterému dotaz patří:
+Vedle situací u tématu, ke kterému rešerše patří:
 
 - Kontrola poskytovatele, auditního orgánu nebo finančního úřadu, výzva k vrácení dotace nebo platební výměr za porušení rozpočtové kázně
 - Navržená nebo uložená finanční oprava, podezření na střet zájmů nebo podvod
 - Nejasné, která pravidla výzvy nebo verze metodického pokynu se na projekt vztahují
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
 
-- Program, výzva a programové období, poskytovatel, číslo a datum rozhodnutí o poskytnutí dotace
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
+
+- Program, výzva a programové období, poskytovatel a datum rozhodnutí o poskytnutí dotace
 - Předpokládaná hodnota zakázky a režim (podle ZZVZ, nebo podle pravidel poskytovatele)
 - Stav projektu (příprava, realizace, udržitelnost) a probíhající kontroly

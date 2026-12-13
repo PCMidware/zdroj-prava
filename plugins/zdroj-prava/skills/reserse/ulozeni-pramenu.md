@@ -9,11 +9,11 @@ Nic z toho nevyžaduje přihlašovací údaje ani přihlášení: prameny se čt
 - **Předpis**, který v systému je, jen ověř: zavolej `reserse_paragraf` (u EU `reserse_eu`) a porovnej znění s uloženým. Shoduje-li se, použij uložené ID. Liší-li se nebo je předpis zrušený, ulož nové znění jako nový pramen s `nahrazuje: <ID staršího znění>`.
 - **Výpisek z komentáře**, který v systému je, použij. Nový stahuj, jen když potřebuješ jinou pasáž.
 
-**2. Po rešerši ulož každý použitý pramen** jako samostatný soubor `.md` do `00_INBOX/`. Ukládají se jen prameny, které jsi v konverzaci skutečně četl a v odpovědi cituješ:
+**2. Po rešerši ulož každý použitý pramen** jako samostatný soubor `.md` do `00_INBOX/`. Ukládají se jen prameny, které jsi v konverzaci skutečně četl a ve výstupu cituješ:
 - **rozhodnutí**: plný text rozhodnutí ze zdroje soudu, u dlouhých všechny části. Text přepiš přesně podle výstupu nástroje, nic nezkracuj ani neparafrázuj. Vynech jen řádky konektoru (`URL:`, seznam částí, „Znaky … z …“, „Pokračování: …“). Anotace, právní věty a publikace databáze nejsou textem rozhodnutí (`zdroj.md` uvádí, jak je zdroj označuje);
 - **předpis**: znění paragrafu nebo článku z `reserse_paragraf` nebo `reserse_eu`, se všemi odstavci;
 - **komentář**: jen krátký výpisek k řešené otázce (nejvýš několik vět) s bibliografickou citací a odkazem, nikdy celý text (licence);
-- rozhodnutí posouzená jen podle právní věty nebo anotace se neukládají; v odpovědi je dál vypiš jako dosud.
+- rozhodnutí posouzená jen podle právní věty nebo anotace se neukládají; ve výstupu je dál vypiš jako dosud.
 
 Název souboru bez diakritiky a mezer:
 - `RRRR-MM-DD_judikatura_SOUD_sp-zn.md` (datum rozhodnutí), např. `2025-06-18_judikatura_NS_23-Cdo-1234-2025.md`,
@@ -51,4 +51,4 @@ k_cemu: <k jaké otázce byl pramen použit>
 
 **3. Zpracuj inbox** skillem `zpracuj-inbox` (plugin system-dokumentu). Skill přidělí ID, z hlavičky předvyplní kartu, doplní shrnutí a obnoví katalog a rejstřík `PRAMENY.md`. U pramenů, které už v systému byly a znovu je cituješ, doplň do jejich karty `pouzito_v`. Když skill `zpracuj-inbox` není k dispozici, soubory nech v `00_INBOX/`, řekni uživateli, ať inbox zpracuje, a prameny cituj zatím bez ID.
 
-**4. Cituj přes ID.** V odpovědi uveď u každého uloženého pramene vedle běžné citace jeho ID: rozhodnutí `(D0123, bod 15)`, předpis `(D0124, § 1729 odst. 1)`, výpisek z komentáře `(D0125)`. ID patří i k položkám v sekcích Právní opora, Přehled relevantní judikatury a Přehled odborných komentářů.
+**4. Cituj přes ID.** Ve výstupu uveď u každého uloženého pramene vedle běžné citace jeho ID: rozhodnutí `(D0123, bod 15)`, předpis `(D0124, § 1729 odst. 1)`, výpisek z komentáře `(D0125)`. ID patří i k položkám v sekcích Právní opora, Přehled relevantní judikatury a Přehled odborných komentářů.

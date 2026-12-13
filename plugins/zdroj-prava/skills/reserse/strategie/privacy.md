@@ -1,6 +1,6 @@
 # Strategie `privacy` – dotazy k ochraně osobních údajů
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -12,30 +12,11 @@
 
 **Ověřeno:** 30. 10. 2026; čl. 13–14 4. 11. 2026
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md` (doplněno 10. 12. 2026, audit A20):
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Došlo k porušení zabezpečení osobních údajů (únik, ztráta, neoprávněný přístup): ohlášení ÚOOÚ bez zbytečného odkladu a pokud možno do 72 hodin od zjištění (čl. 33 odst. 1 GDPR, ověřeno 10. 12. 2026) – časově kritické, eskaluj neprodleně
 - Předání osobních údajů do třetí země nebo mezinárodní organizaci bez jasného titulu podle kapitoly V GDPR (čl. 44 a násl.)
-- Kontrola, dotaz nebo zahájené řízení ÚOOÚ či jiného dozorového úřadu (zároveň univerzální spouštěč)
+- Kontrola, dotaz nebo zahájené řízení ÚOOÚ či jiného dozorového úřadu
 - Zpracování zvláštních kategorií údajů nebo údajů o trestných činech, rozsáhlé sledování (zaměstnanců, kamerové systémy, profilování) nebo nová technologie, u níž může být nutné posouzení vlivu
-
-## Kategorie odpovědi
-
-### 3. Dotazy k ochraně osobních údajů
-
-**Podkategorie**:
-
-- Odpovědi na dotazy o cookies / trackování
-- Dotazy k podmínkám ochrany osobních údajů
-- Dotazy k praktikám sdílení dat
-- Dotazy týkající se údajů dětí
-- Dotazy na přeshraniční předávání
-
-**Klíčové prvky šablony**:
-
-- Odkaz na zásady ochrany osobních údajů organizace
-- Konkrétní odpovědi vycházející ze současných postupů
-- Odkazy na relevantní dokumentaci k ochraně osobních údajů
-- Kontaktní údaje na tým ochrany osobních údajů / DPO

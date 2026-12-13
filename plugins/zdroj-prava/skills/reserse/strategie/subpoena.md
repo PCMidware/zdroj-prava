@@ -1,6 +1,6 @@
 # Strategie `subpoena` – předvolání a soudní doručení
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -8,48 +8,29 @@
 
 **Další opora:** Judikatura ÚS a NS k § 128, § 129, § 139 a § 53 OSŘ (`reserse_souvisejici`, `druh: "judikatura"`, a fulltext `"§ 129 o. s. ř"`, `"ediční povinnost"`); NS **23 Cdo 3596/2020** (usnesení ze dne 31. 8. 2021: § 116 ani § 124 OSŘ ani § 504 a § 2985 OZ soudu nedovolují procesním usnesením ukládat účastníkům, jejich zástupcům ani třetím osobám povinnosti k ochraně obchodního tajemství – ani analogií; spor o ně patří do řízení ve věci samé); ÚS **IV. ÚS 1635/24** (usnesení ze dne 10. 7. 2024: pořádková pokuta 10 000 Kč vlastníkovi nemovitosti, který jako třetí osoba nesplnil povinnost podle § 128 a § 129 odst. 2 OSŘ a dovolával se mj. obchodního tajemství a soukromí; stížnost odmítnuta – zákonným podkladem zásahu jsou § 128 a § 129, nepřiměřenost by musela být konkrétně doložena); u žádostí a příkazů v trestním řízení i pokyny obecné povahy a výkladová stanoviska NSZ (`reserse_regulator`, `zdroj: "nsz"`; vážou jen státní zástupce, ukazují postup orgánů činných v trestním řízení); komentáře ve zdroji nejsou
 
-**Poznámka:** Žádost orgánu činného v trestním řízení vždy eskaluj (univerzální spouštěč). **Obchodní tajemství samo výzvu soudu odmítnout neopravňuje** (§ 124 šetří jen zákonem stanovenou nebo státem uznanou mlčenlivost); ochranu lze žádat vyloučením veřejnosti (§ 116 odst. 2), vysvětlením a omezením rozsahu a žádostí o prodloužení lhůty (§ 55), zvláštní povinnost mlčenlivosti účastníkům soud uložit nemůže (23 Cdo 3596/2020). Náhrada nákladů podle § 139 odst. 3 jen v rozsahu práv svědka (odst. 1: hotové výdaje a ušlý výdělek; odměnu za práci s vyhledáním listin zákon neuvádí), odvolání proti rozhodnutí o ní není přípustné (§ 202 odst. 1 písm. e)); zákon neříká, od kdy u předložení listiny běží tři dny k uplatnění – bezpečné je uplatnit náhradu spolu s předložením. Chystá se ochrana obchodního tajemství ve spisu (sněmovní tisk 286/10, nové § 44–44e OSŘ)
+**Poznámka:** U žádosti orgánu činného v trestním řízení vždy doporuč advokáta. **Obchodní tajemství samo výzvu soudu odmítnout neopravňuje** (§ 124 šetří jen zákonem stanovenou nebo státem uznanou mlčenlivost); ochranu lze žádat vyloučením veřejnosti (§ 116 odst. 2), vysvětlením a omezením rozsahu a žádostí o prodloužení lhůty (§ 55), zvláštní povinnost mlčenlivosti účastníkům soud uložit nemůže (23 Cdo 3596/2020). Náhrada nákladů podle § 139 odst. 3 jen v rozsahu práv svědka (odst. 1: hotové výdaje a ušlý výdělek; odměnu za práci s vyhledáním listin zákon neuvádí), odvolání proti rozhodnutí o ní není přípustné (§ 202 odst. 1 písm. e)); zákon neříká, od kdy u předložení listiny běží tři dny k uplatnění – bezpečné je uplatnit náhradu spolu s předložením. Chystá se ochrana obchodního tajemství ve spisu (sněmovní tisk 286/10, nové § 44–44e OSŘ)
 
 **Ověřeno:** 30. 10. 2026; daňový řád 4. 11. 2026; § 44, § 139 a § 202 OSŘ, čl. 5, 6 a 9 GDPR, 23 Cdo 3596/2020 a IV. ÚS 1635/24 8. 12. 2026
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
-- **VŽDY vyžaduje kontrolu právníkem** (šablony slouží pouze jako výchozí bod)
+- **Vždy doporuč advokáta**
 - Identifikovány otázky advokátní mlčenlivosti či jiného privilegia
 - Dotčena jsou data třetích stran
 - Přeshraniční předávání dokumentů
 - Nepřiměřená lhůta
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
 **Předvolání, výzva soudu nebo úřadu, soudní doručení:**
 
-- Kdo písemnost vydal (soud, orgán činný v trestním řízení, správce daně, jiný úřad), spisová značka a druh řízení (civilní, trestní, daňové, správní)
-- Postavení firmy: účastník řízení, svědek, nebo třetí osoba, které soud uložil sdělit skutečnosti nebo předložit listinu (§ 128, § 129 odst. 2 OSŘ)
-- Datum doručení a stanovená lhůta; zda už byla uložena nebo pohrůžena pořádková pokuta
-- Přesný rozsah požadovaných informací nebo listin, období a forma předání
+- Kdo písemnost vydal (soud, orgán činný v trestním řízení, správce daně, jiný úřad) a druh řízení (civilní, trestní, daňové, správní)
+- Postavení adresáta: účastník řízení, svědek, nebo třetí osoba, které soud uložil sdělit skutečnosti nebo předložit listinu (§ 128, § 129 odst. 2 OSŘ)
+- Zda je stanovena lhůta a zda už byla uložena nebo pohrůžena pořádková pokuta
+- Druh požadovaných informací nebo listin
 - Zda požadované podklady obsahují obchodní tajemství, osobní údaje (i zvláštní kategorie), údaje třetích osob nebo korespondenci s advokátem
-- Náklady na splnění (hotové výdaje) a dosavadní komunikace se soudem nebo úřadem
-
-## Kategorie odpovědi
-
-### 6. Předvolání / soudní doručení
-
-**Podkategorie**:
-
-- Potvrzení přijetí
-- Námitka
-- Žádost o prodloužení
-- Průvodní dopis k poskytnutí součinnosti
-
-**Klíčové prvky šablony**:
-
-- Spisová značka a jurisdikce
-- Konkrétní námitky (pokud existují)
-- Potvrzení zachování dokumentů
-- Lhůta pro splnění
-- Odkaz na seznam privilegovaných dokumentů (pokud aplikovatelné)
-
-**Kritická poznámka**: Odpovědi na předvolání téměř vždy vyžadují individuální kontrolu právníkem. Šablony slouží jako výchozí rámec, nikoli jako finální odpověď.
+- Zda vznikají náklady na splnění (náhrada hotových výdajů)

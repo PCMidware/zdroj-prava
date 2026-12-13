@@ -1,6 +1,6 @@
 # Strategie `energie` – energetika (doplňková strategie)
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -14,7 +14,9 @@
 
 **Ověřeno:** 5. 12. 2026; § 11a odst. 7, § 11c, § 11cc, § 19a odst. 2 (i k 1. 1. 2027), § 28 odst. 1 písm. e) EZ a § 33 a 36 vyhl. č. 408/2015 Sb. 7. 12. 2026; § 11a odst. 6 a 10, § 17 odst. 7 písm. e), § 91 odst. 5 písm. f) a odst. 17 EZ (k 1. 3. 2027) 8. 12. 2026; § 91a EZ ve znění od 1. 1. 2027 (odst. 2 písm. n), odst. 9) 10. 12. 2026
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
 **Energetika** (strategie `energie`):
 

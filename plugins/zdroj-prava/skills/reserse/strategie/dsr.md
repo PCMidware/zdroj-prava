@@ -1,6 +1,6 @@
 # Strategie `dsr` – žádosti subjektu údajů (DSR)
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -12,9 +12,9 @@
 
 **Ověřeno:** 30. 10. 2026; zákoník práce § 96, 312, 316, rozsudky SDEU a EDPB 1/2022 8. 12. 2026
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Žádost se týká údajů nezletilé osoby nebo je podána jménem nezletilé osoby
 - Žádost pochází od dozorového úřadu (nikoli od fyzické osoby)
@@ -26,54 +26,12 @@ Vedle univerzálních spouštěčů ze `SKILL.md`:
 - Odpověď by omezila nebo odložila právo subjektu údajů podle § 11 zák. č. 110/2019 Sb. (omezení je nutné bez zbytečného odkladu oznámit ÚOOÚ)
 - Firma je u zpracování jen zpracovatelem nebo společným správcem (čl. 26 a 28 GDPR)
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
 **Žádost subjektu údajů:**
 
-- Jméno a kontaktní údaje žadatele
 - Typ žádosti (přístup, výmaz, oprava, přenositelnost, námitka proti zpracování)
 - O jaké údaje se jedná
 - Aplikovatelná právní úprava (GDPR, zák. č. 110/2019 Sb., jiné)
-- Lhůta pro odpověď
-
-## Kategorie odpovědi
-
-### 1. Žádosti subjektu údajů (DSR)
-
-**Podkategorie**:
-
-- Potvrzení přijetí
-- Žádost o ověření totožnosti
-- Odpověď o vyřízení (přístup, výmaz, oprava)
-- Částečné zamítnutí s odůvodněním
-- Úplné zamítnutí s odůvodněním
-- Oznámení o prodloužení lhůty
-
-**Klíčové prvky šablony**:
-
-- Odkaz na aplikovatelnou právní úpravu (GDPR čl. 15–22, zák. č. 110/2019 Sb.)
-- Konkrétní lhůta pro odpověď (dle GDPR čl. 12 odst. 3 jeden měsíc od přijetí žádosti; prodloužení nejvýš o 2 měsíce je nutné oznámit do 1 měsíce i s důvody)
-- Ověření totožnosti jen při důvodných pochybnostech a v nezbytném rozsahu (čl. 12 odst. 6)
-- Práva subjektu údajů, včetně práva podat stížnost u dozorového úřadu (čl. 77 GDPR), zejména ve státě obvyklého bydliště, místa výkonu zaměstnání nebo údajného porušení; v ČR je to ÚOOÚ
-- Při zamítnutí, i částečném: důvody a poučení o možnosti stížnosti a soudní ochrany do 1 měsíce od přijetí žádosti (čl. 12 odst. 4); u výmazu konkrétní výjimka podle čl. 17 odst. 3 (zejména písm. b nebo e)
-- Opakovanou nebo zjevně nepřiměřenou žádost posoudí právník podle čl. 12 odst. 5; nedůvodnost dokládá správce
-- Kontaktní údaje pro navazující komunikaci
-
-**Vzorová struktura šablony**:
-
-```
-Předmět: Vaše žádost o [přístup k / výmaz / opravu] osobních údajů -- č.j. {{request_id}}
-
-Vážený pane / Vážená paní {{requester_name}},
-
-potvrzujeme přijetí Vaší žádosti ze dne {{request_date}} o [přístup k / výmaz / opravu] Vašich osobních údajů podle [aplikovatelné právní úpravy].
-
-[Potvrzení přijetí / žádost o ověření totožnosti / detaily o vyřízení / důvody zamítnutí]
-
-Věcnou odpověď Vám poskytneme nejpozději do {{response_deadline}}.
-
-[Kontaktní údaje]
-[Informace o právech subjektu údajů]
-
-S pozdravem
-```

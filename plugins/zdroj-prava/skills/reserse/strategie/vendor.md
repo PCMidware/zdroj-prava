@@ -1,6 +1,6 @@
 # Strategie `vendor` – právní dotazy dodavatelů
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -12,9 +12,9 @@
 
 **Ověřeno:** 30. 10. 2026; § 619, 629, 1751, 1914, 1970, 2099, 2615 4. 11. 2026; § 1740, 1744, 1752, 1753, 1765, 1766, 1998, 1999, 3028 a 23 Cdo 1098/2012, 23 Cdo 1580/2018 8. 12. 2026
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Dotaz se týká sporu nebo potenciálního porušení
 - Dodavatel hrozí soudním sporem nebo ukončením smlouvy
@@ -22,30 +22,11 @@ Vedle univerzálních spouštěčů ze `SKILL.md`:
 - Odpověď by mohla vytvořit závazný závazek nebo vzdání se práva
 - Odpověď by mohla ovlivnit probíhající vyjednávání
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
 
-**Dotaz dodavatele:**
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
-- Název dodavatele
-- Referenční smlouva (pokud existuje)
-- Konkrétní dotaz, který je řešen
-- Relevantní smluvní ustanovení
+**Smlouva s dodavatelem:**
 
-## Kategorie odpovědi
-
-### 4. Právní dotazy dodavatelů
-
-**Podkategorie**:
-
-- Odpověď na dotaz o stavu smlouvy
-- Odpověď na žádost o dodatek
-- Žádosti o potvrzení souladu s předpisy
-- Odpovědi na žádosti o audit
-- Žádosti o potvrzení o pojištění
-
-**Klíčové prvky šablony**:
-
-- Odkaz na aplikovatelnou smlouvu
-- Konkrétní odpověď na dotaz dodavatele
-- Jakékoliv nutné výhrady nebo omezení
-- Další kroky a časový rámec
+- Druh smlouvy (pokud existuje)
+- Právní otázka, která se řeší

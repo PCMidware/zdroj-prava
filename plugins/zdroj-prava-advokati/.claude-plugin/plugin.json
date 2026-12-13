@@ -1,0 +1,34 @@
+{
+  "name": "zdroj-prava-advokati",
+  "version": "5.5.0",
+  "description": "Pro advokáty: rešerše v databázi Zdroj práva s ověřenými citacemi a návrh odpovědi, podání nebo jiného dokumentu k věci klienta s kontrolou eskalace – předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU. Pracovní nástroj advokáta; šablony zatím nejsou.",
+  "homepage": "https://github.com/PCMidware/zdroj-prava",
+  "author": {
+    "name": "Midware a.s."
+  },
+  "keywords": [
+    "advokát",
+    "právo",
+    "právní rešerše",
+    "judikatura",
+    "GDPR",
+    "NDA",
+    "litigation hold",
+    "daně",
+    "DPH",
+    "metodika",
+    "regulátoři",
+    "energetika",
+    "vyhlášky obcí",
+    "veřejné zakázky",
+    "platební styk",
+    "IFRS",
+    "účetnictví",
+    "hospodářská soutěž",
+    "doménová jména",
+    "stavební právo",
+    "pracovní právo"
+  ],
+  "license": "LicenseRef-Midware-pouziti",
+  "repository": "https://github.com/PCMidware/zdroj-prava"
+}

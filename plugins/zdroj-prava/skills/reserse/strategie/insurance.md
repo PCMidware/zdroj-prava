@@ -1,6 +1,6 @@
 # Strategie `insurance` – oznámení pojistné události
 
-> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola před odesláním, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
+> Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
 ## Výchozí ustanovení a zdroje
 
@@ -12,44 +12,25 @@
 
 **Ověřeno:** 30. 10. 2026; § 2796, § 2861 a § 2862 8. 12. 2026
 
-## Spouštěče eskalace (Krok 3)
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
-Vedle univerzálních spouštěčů ze `SKILL.md`:
+Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daňového poradce, také když:
 
 - Pojistitel krátí nebo odmítá plnění nebo uplatňuje výhradu práv (§ 2797 odst. 1, § 2800 OZ)
 - Oznámení je opožděné nebo neúplné (§ 2796 odst. 1, § 2800 odst. 2 OZ)
 - Jde o nárok třetí osoby nebo o souběh pojištění téhož rizika
 
-## Údaje k doplnění (Krok 4)
+## Upřesnění rešerše (Krok 4)
 
-**Oznámení pojistné události:**
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
 
-- Číslo pojistné smlouvy a pojistitel
-- Datum pojistné události a datum, kdy se o ní firma dozvěděla
-- Popis události a rozsah následků
+**Pojistná událost:**
+
+- Datum pojistné události a kdy se o ní pojištěný dozvěděl (rozhodný den, běh lhůt)
+- Druh události a následků (škoda na majetku, újma na zdraví, odpovědnost)
 - Práva třetích osob (nárok poškozeného)
 - Jiná pojištění téhož rizika
-- Doklady k události
-- Postup a lhůty podle pojistných podmínek
 
-## Kategorie odpovědi
+## Prameny k tématu
 
-### 7. Oznámení pojistné události
-
-**Podkategorie**:
-
-- Úvodní oznámení o pojistné události
-- Doplňující informace
-- Odpověď na výhradu práv (reservation of rights)
-
-**Klíčové prvky šablony**:
-
-- Číslo pojistné smlouvy a období pojistného krytí
-- Popis věci nebo události
-- Časový přehled událostí
-- Požadované potvrzení pojistného krytí
-- Pravdivé vysvětlení vzniku a rozsahu následků, práva třetích osob a jiná pojištění téhož rizika (§ 2796 odst. 1 OZ)
-- Seznam předložených dokladů
-- Postup a lhůty podle pojistných podmínek
-
-**Právní opora**: § 2758 a násl. OZ (pojistná smlouva); oznámení pojistné události podle § 2796 OZ; šetření a textové zdůvodnění výše nebo zamítnutí plnění podle § 2797 OZ, které je oporou i pro odpověď na výhradu práv; splatnost podle § 2798 OZ; snížení plnění při porušení povinností podle § 2800 OZ.
+**Ustanovení k vyhledání**: § 2758 a násl. OZ (pojistná smlouva); oznámení pojistné události podle § 2796 OZ; šetření a textové zdůvodnění výše nebo zamítnutí plnění podle § 2797 OZ, které je oporou i pro odpověď na výhradu práv; splatnost podle § 2798 OZ; snížení plnění při porušení povinností podle § 2800 OZ.

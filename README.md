@@ -1,13 +1,14 @@
 # Zdroj práva – plugin pro Clauda
 
-Plugin **zdroj-prava** naučí Clauda dělat českou právní a daňovou rešerši s ověřenými citacemi. Přes konektor
-**Zdroj práva** dohledá v právní databázi platné znění předpisů ČR a EU, judikaturu Ústavního, Nejvyššího
+Plugin **zdroj-prava** je návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny. Přes
+konektor **Zdroj práva** asistent najde platné znění předpisů ČR a EU, judikaturu Ústavního, Nejvyššího
 a Nejvyššího správního soudu i Soudního dvora EU, důvodové zprávy, metodiku a rozhodnutí úřadů (GFŘ, ÚOOÚ, ERÚ,
-ÚOHS, ČNB, finanční arbitr a další) a vyhlášky obcí a krajů. Ke každému dotazu zkontroluje, zda se nemá
-předat právníkovi (eskalace), a připraví návrh odpovědi k revizi.
+ÚOHS, ČNB, finanční arbitr a další) a vyhlášky obcí a krajů, ověří citace podle znění a uvede odkaz na zdroj.
+Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci.
 
-> **Upozornění:** výstupy nejsou právním ani daňovým poradenstvím. Před použitím je musí posoudit advokát,
-> u daňových otázek daňový poradce.
+> **Upozornění:** Zdroj práva je informační zdroj a softwarový nástroj, ne právní služba ani daňové poradenství.
+> Neposuzujeme vaši konkrétní situaci. Odpovědi sestavuje váš AI asistent u svého poskytovatele a mohou obsahovat
+> chyby. Před rozhodnutím nebo odesláním dokumentu se obraťte na advokáta, u daní na daňového poradce.
 
 Plugin vydává **Midware a.s.** Plugin sám žádná data neobsahuje – bez přístupu ke konektoru Zdroj práva
 nic neověří.
@@ -74,16 +75,28 @@ v Claude Code `/zdroj-prava:reserse`, případně s typem dotazu a úrovní (`/z
 
 Příklady:
 
-- *„Zaměstnanec žádá o kopii všech svých osobních údajů. Jak odpovědět a do kdy?“*
-- *„Můžeme uplatnit odpočet DPH z faktury dodavatele, kterého správce daně považuje za nespolehlivého?“*
+- *„Jaká pravidla platí pro žádost zaměstnance o kopii osobních údajů (lhůta, rozsah, omezení)?“*
+- *„Jak je upraven odpočet DPH u plnění od nespolehlivého plátce a co k tomu říká judikatura?“*
 - *„Jaký je v Brně noční klid a kdy jsou z něj výjimky?“*
 
 Skill se zeptá na **úroveň rešerše**: 1 – předpis, 2 – předpis a výklad (metodika úřadů, důvodové zprávy),
 3 – vyčerpávající (navíc veškerá relevantní judikatura). Výstup uvádí, z jakého znění předpisu cituje, co prošel
 a co se nepodařilo ověřit.
 
-Veřejná verze **nemá schválené šablony odpovědí** – návrh odpovědi skill sestaví podle výchozí struktury.
-Vlastní šablonu můžete přiložit do konverzace.
+Výstupem je přehled nalezených pramenů s citacemi a odkazy, obecné poznámky k výkladu, rozsah prohledávání
+a co v databázi chybí. Skill nepřipravuje dopisy, podání ani výpočty daně.
+
+## Plugin pro advokáty
+
+Pro advokáty, jejich koncipienty a spolupracovníky je v tomto marketplace druhý plugin, **zdroj-prava-advokati**.
+Vedle stejné rešerše připraví návrh odpovědi, podání, memoranda nebo smluvního ustanovení k věci klienta: zeptá se
+na potřebné údaje o věci, zkontroluje situace vyžadující individuální posouzení a návrh předloží ke kontrole.
+Šablony zatím neobsahuje; použije výchozí strukturu podle druhu dokumentu nebo šablonu kanceláře, kterou přiložíte
+do konverzace. Právní službu poskytuje advokát a za návrh odpovídá.
+
+Instalace jako výše, jen v seznamu pluginů zvolte **zdroj-prava-advokati**; v Claude Code
+`/plugin install zdroj-prava-advokati@zdroj-prava`. Vyvolání: v nabídce „/“ `reserse-advokat`, v Claude Code
+`/zdroj-prava-advokati:reserse-advokat`. Oba pluginy současně nezapínejte, skilly by se pletly.
 
 ## Ochrana údajů
 
