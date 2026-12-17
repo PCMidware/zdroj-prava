@@ -1,4 +1,4 @@
-# Zdroj práva – plugin pro Clauda
+# Zdroj práva – plugin a skilly pro AI asistenty
 
 Plugin **zdroj-prava** je návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny. Přes
 konektor **Zdroj práva** asistent najde platné znění předpisů ČR a EU, judikaturu Ústavního, Nejvyššího
@@ -13,12 +13,16 @@ ne správnosti výkladu. Nepřipravuje odpovědi ani dokumenty pro vaši konkré
 Plugin vydává **Midware a.s.** Plugin sám žádná data neobsahuje – bez přístupu ke konektoru Zdroj práva
 nic neověří.
 
+**Kde funguje:** vyzkoušeno v **Claude** (claude.ai, aplikace Claude, Cowork, Claude Code) – postup níže.
+**ChatGPT a Gemini** umějí stejný formát skillů; skilly z tohoto repozitáře jsou pro ně připravené, připojení
+zatím **testujeme** – viz [ChatGPT a Gemini (v testování)](#chatgpt-a-gemini-v-testování).
+
 ## Co potřebujete
 
-- **Účet Claude.** Chat na webu a v aplikaci Claude funguje na všech plánech, Cowork na placených plánech,
-  Claude Code s přihlášením účtem Claude.
+- **AI asistenta s podporou konektorů:** **Claude** – chat na webu a v aplikaci Claude funguje na všech plánech,
+  Cowork na placených plánech, Claude Code s přihlášením účtem Claude. V testování ChatGPT a Gemini (níže).
 - **Přístup ke konektoru Zdroj práva:** e-mail a heslo, které vám přidělí Midware a.s. Heslo zadáváte jen
-  na přihlašovací stránce konektoru, nikdy do konverzace s Claudem.
+  na přihlašovací stránce konektoru, nikdy do konverzace s AI asistentem.
 
 ## První nastavení (claude.ai, aplikace Claude, Cowork)
 
@@ -67,6 +71,35 @@ V Claude Code pak příkazem `/mcp` vyberte `zdroj-prava` a přihlaste se (otev�
 /plugin install zdroj-prava@zdroj-prava
 ```
 
+## ChatGPT a Gemini (v testování)
+
+Skilly jsou ve stejném formátu (Agent Skills, složka se souborem `SKILL.md`), který podle dostupných informací
+čte i ChatGPT a Gemini. Postup níže zatím **ověřujeme** – názvy nabídek se mohou lišit. Zkušenosti nám prosím
+napište na podpora@zdrojprava.cz.
+
+**Kde jsou skilly:** stáhněte repozitář jako zip
+(<https://github.com/PCMidware/zdroj-prava/archive/refs/heads/main.zip>) a rozbalte ho. Skill je složka
+`plugins/zdroj-prava/skills/reserse`, pro advokáty `plugins/zdroj-prava-advokati/skills/reserse-advokat`.
+Nahrává se vždy celá složka skillu (se souborem `SKILL.md` uvnitř), případně zip s touto složkou.
+
+**ChatGPT** (web chatgpt.com; podle dostupných informací plány Business, Enterprise a Edu):
+
+1. Konektor: **Plugins** → **+** → **Add custom MCP server** (ve workspace přidává správce), název `Zdroj práva`,
+   adresa `https://mcp.zdrojprava.cz/mcp`, přihlášení OAuth. Pak se přihlaste e-mailem a heslem Zdroje práva.
+2. Skill: nahrajte složku `reserse` (nebo `reserse-advokat`) mezi skilly.
+
+**Gemini:**
+
+- **Aplikace Gemini** (gemini.google.com, jen osobní účet Google): skill se nahrává na stránce **Skills** →
+  **Create** → **Upload**. Bez konektoru ale nefunguje a vlastní konektory (*custom apps*) Google zatím nabízí hlavně
+  v USA – v Česku je běžný účet nejspíš nemá.
+- **Gemini CLI / Antigravity CLI** (pro pokročilé): do `~/.gemini/settings.json` přidejte
+  `{"mcpServers": {"zdrojprava": {"httpUrl": "https://mcp.zdrojprava.cz/mcp"}}}`, přihlaste se příkazem
+  `/mcp auth zdrojprava` a složku skillu zkopírujte do složky skillů (`~/.gemini/skills/` nebo `.agents/skills/`).
+- **Gemini Team a Gemini Enterprise:** konektor přidává správce organizace; napište nám.
+
+Dotaz i texty z databáze zpracovává ChatGPT či Gemini podle podmínek svého poskytovatele.
+
 ## Používání
 
 Stačí popsat dotaz, skill se spustí sám. Můžete ho vyvolat i výslovně: v nabídce „/“ je jako `reserse`,
@@ -100,10 +133,11 @@ Instalace jako výše, jen v seznamu pluginů zvolte **zdroj-prava-advokati**; v
 
 ## Ochrana údajů
 
-- Heslo zadáváte jen na přihlašovací stránce konektoru; Claude ho nevidí. Konektor ukládá jen otisk hesla.
+- Heslo zadáváte jen na přihlašovací stránce konektoru; AI asistent ho nevidí. Konektor ukládá jen otisk hesla.
 - Konektor u každého volání zaznamenává čas, účet (e-mail), nástroj, výsledek, dobu a délku odpovědi –
   **ne obsah dotazů**. Záznamy se mažou po 13 měsících.
-- Obsah konverzace zpracovává Claude podle podmínek vašeho účtu u Anthropicu.
+- Dotaz zpracovává také vaše AI aplikace podle svých podmínek – obsah konverzace zpracovává Claude podle podmínek
+  vašeho účtu u Anthropicu, ChatGPT u OpenAI, Gemini u Googlu.
 - Podrobně v [Zásadách zpracování osobních údajů](https://zdrojprava.cz/zasady.html); pravidla užívání služby jsou
   v [Podmínkách užití](https://zdrojprava.cz/podminky-uziti.html), ceny v [Ceníku](https://zdrojprava.cz/cenik.html).
 
