@@ -12,12 +12,12 @@
       "name": "zdroj-prava",
       "source": "./plugins/zdroj-prava",
       "description": "Návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny: platné znění předpisů ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU, s ověřením citací podle znění. Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci a není právní službou ani daňovým poradenstvím.",
-      "version": "5.6.0"
+      "version": "5.6.1"
     },
     {
       "name": "zdroj-prava-advokati",
       "source": "./plugins/zdroj-prava-advokati",
-      "version": "5.6.0",
+      "version": "5.6.1",
       "description": "Pro advokáty: rešerše v databázi Zdroj práva s ověřenými citacemi a návrh odpovědi, podání nebo jiného dokumentu k věci klienta s kontrolou eskalace – předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU. Pracovní nástroj advokáta; šablony zatím nejsou."
     }
   ]
