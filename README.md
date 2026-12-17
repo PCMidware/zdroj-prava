@@ -3,8 +3,8 @@
 Plugin **zdroj-prava** je návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny. Přes
 konektor **Zdroj práva** asistent najde platné znění předpisů ČR a EU, judikaturu Ústavního, Nejvyššího
 a Nejvyššího správního soudu i Soudního dvora EU, důvodové zprávy, metodiku a rozhodnutí úřadů (GFŘ, ÚOOÚ, ERÚ,
-ÚOHS, ČNB, finanční arbitr a další) a vyhlášky obcí a krajů, ověří citace podle znění a uvede odkaz na zdroj.
-Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci.
+ÚOHS, ČNB, finanční arbitr a další) a vyhlášky obcí a krajů, ověří citace podle znění pramene a uvede odkaz na zdroj. Ověření se týká znění pramene,
+ne správnosti výkladu. Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci.
 
 > **Upozornění:** Zdroj práva je informační zdroj a softwarový nástroj, ne právní služba ani daňové poradenství.
 > Neposuzujeme vaši konkrétní situaci. Odpovědi sestavuje váš AI asistent u svého poskytovatele a mohou obsahovat
@@ -80,7 +80,7 @@ Příklady:
 - *„Jaký je v Brně noční klid a kdy jsou z něj výjimky?“*
 
 Skill se zeptá na **úroveň rešerše**: 1 – předpis, 2 – předpis a výklad (metodika úřadů, důvodové zprávy),
-3 – vyčerpávající (navíc veškerá relevantní judikatura). Výstup uvádí, z jakého znění předpisu cituje, co prošel
+3 – důkladná (navíc judikatura, kterou databáze obsahuje). Výstup uvádí, z jakého znění předpisu cituje, co prošel
 a co se nepodařilo ověřit.
 
 Výstupem je přehled nalezených pramenů s citacemi a odkazy, obecné poznámky k výkladu, rozsah prohledávání
@@ -88,11 +88,11 @@ a co v databázi chybí. Skill nepřipravuje dopisy, podání ani výpočty dan�
 
 ## Plugin pro advokáty
 
-Pro advokáty, jejich koncipienty a spolupracovníky je v tomto marketplace druhý plugin, **zdroj-prava-advokati**.
-Vedle stejné rešerše připraví návrh odpovědi, podání, memoranda nebo smluvního ustanovení k věci klienta: zeptá se
-na potřebné údaje o věci, zkontroluje situace vyžadující individuální posouzení a návrh předloží ke kontrole.
-Šablony zatím neobsahuje; použije výchozí strukturu podle druhu dokumentu nebo šablonu kanceláře, kterou přiložíte
-do konverzace. Právní službu poskytuje advokát a za návrh odpovídá.
+V tomto marketplace je druhý plugin, **zdroj-prava-advokati**, určený jen advokátům a jejich spolupracovníkům.
+Je to pomůcka, se kterou advokát vedle stejné rešerše připraví návrh odpovědi, podání, memoranda nebo smluvního
+ustanovení: plugin se zeptá na potřebné údaje o věci a upozorní na situace vyžadující individuální posouzení. Návrh
+posuzuje, upravuje a za výsledek odpovídá advokát. Šablony zatím neobsahuje; použije výchozí strukturu podle druhu
+dokumentu nebo šablonu kanceláře, kterou přiložíte do konverzace.
 
 Instalace jako výše, jen v seznamu pluginů zvolte **zdroj-prava-advokati**; v Claude Code
 `/plugin install zdroj-prava-advokati@zdroj-prava`. Vyvolání: v nabídce „/“ `reserse-advokat`, v Claude Code
@@ -104,6 +104,8 @@ Instalace jako výše, jen v seznamu pluginů zvolte **zdroj-prava-advokati**; v
 - Konektor u každého volání zaznamenává čas, účet (e-mail), nástroj, výsledek, dobu a délku odpovědi –
   **ne obsah dotazů**. Záznamy se mažou po 13 měsících.
 - Obsah konverzace zpracovává Claude podle podmínek vašeho účtu u Anthropicu.
+- Podrobně v [Zásadách zpracování osobních údajů](https://zdrojprava.cz/zasady.html); pravidla užívání služby jsou
+  v [Podmínkách užití](https://zdrojprava.cz/podminky-uziti.html), ceny v [Ceníku](https://zdrojprava.cz/cenik.html).
 
 ## Potíže
 

@@ -4,7 +4,7 @@
     "name": "Midware a.s."
   },
   "metadata": {
-    "description": "Zdroj práva – plugin pro Clauda (claude.ai, Cowork, Claude Code): česká právní a daňová rešerše s ověřenými citacemi.",
+    "description": "Zdroj práva – plugin pro Clauda (claude.ai, Cowork, Claude Code): česká právní a daňová rešerše s citacemi ověřenými podle znění pramene.",
     "version": "1.0.0"
   },
   "plugins": [
@@ -18,7 +18,7 @@
       "name": "zdroj-prava-advokati",
       "source": "./plugins/zdroj-prava-advokati",
       "version": "5.6.2",
-      "description": "Pro advokáty: rešerše v databázi Zdroj práva s ověřenými citacemi a návrh odpovědi, podání nebo jiného dokumentu k věci klienta s kontrolou eskalace – předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU. Pracovní nástroj advokáta; šablony zatím nejsou."
+      "description": "Pro advokáty: rešerše v databázi Zdroj práva s citacemi ověřenými podle znění pramene a návrh odpovědi, podání nebo jiného dokumentu k věci klienta s kontrolou eskalace – předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU. Pracovní nástroj advokáta; šablony zatím nejsou."
     }
   ]
 }
