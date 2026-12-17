@@ -10,7 +10,7 @@
 
 **Poznámka:** Žádost orgánu činného v trestním řízení vždy eskaluj (univerzální spouštěč). **Obchodní tajemství samo výzvu soudu odmítnout neopravňuje** (§ 124 šetří jen zákonem stanovenou nebo státem uznanou mlčenlivost); ochranu lze žádat vyloučením veřejnosti (§ 116 odst. 2), vysvětlením a omezením rozsahu a žádostí o prodloužení lhůty (§ 55), zvláštní povinnost mlčenlivosti účastníkům soud uložit nemůže (23 Cdo 3596/2020). Náhrada nákladů podle § 139 odst. 3 jen v rozsahu práv svědka (odst. 1: hotové výdaje a ušlý výdělek; odměnu za práci s vyhledáním listin zákon neuvádí), odvolání proti rozhodnutí o ní není přípustné (§ 202 odst. 1 písm. e)); zákon neříká, od kdy u předložení listiny běží tři dny k uplatnění – bezpečné je uplatnit náhradu spolu s předložením. Chystá se ochrana obchodního tajemství ve spisu (sněmovní tisk 286/10, nové § 44–44e OSŘ)
 
-**Ověřeno:** 30. 10. 2026; daňový řád 4. 11. 2026; § 44, § 139 a § 202 OSŘ, čl. 5, 6 a 9 GDPR, 23 Cdo 3596/2020 a IV. ÚS 1635/24 8. 12. 2026
+**Ověřeno:** 30. 10. 2026; daňový řád 4. 11. 2026; § 44, § 139 a § 202 OSŘ, čl. 5, 6 a 9 GDPR, 23 Cdo 3596/2020 a IV. ÚS 1635/24 8. 12. 2026; citovaná ustanovení podle znění 17. 12. 2026 (ověření při auditu skillu)
 
 ## Spouštěče eskalace (Krok 3)
 

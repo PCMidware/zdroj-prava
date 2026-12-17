@@ -12,4 +12,22 @@
 
 **Poznámka:** Rozhodnutí FAÚ jsou ilustrace praxe; metodické pokyny FAÚ nejsou závazné. Ustanovení AML zákona ověřuj podle platného znění a Legislativního procesu (časté novely)
 
-**Ověřeno:** —
+**Ověřeno:** 17. 12. 2026 (audit skillu; ustanovení AML zákona ověřuj u každé rešerše)
+
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
+
+Vedle situací u tématu, ke kterému rešerše patří:
+
+- Podezřelý obchod: rozhodnutí o oznámení FAÚ, odložení splnění příkazu klienta nebo informování klienta (AML zákon zakazuje klienta o oznámení informovat – ověř ustanovení) – časově kritické
+- Kontrola nebo řízení FAÚ či ČNB o přestupku podle AML zákona
+- Klient nebo protistrana na sankčním seznamu, nebo podezření z porušení mezinárodních sankcí
+
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
+
+**Opatření proti legalizaci výnosů:**
+
+- Postavení firmy: povinná osoba podle AML zákona (a jaká), nebo jen obchodní partner povinné osoby
+- O jakou povinnost jde: identifikace a kontrola klienta, politicky exponovaná osoba, oznámení podezřelého obchodu, uchovávání údajů, vnitřní předpisy
+- Rozhodný den (AML zákon se často mění)

@@ -14,6 +14,14 @@
 
 **Ověřeno:** 5. 12. 2026; § 11a odst. 7, § 11c, § 11cc, § 19a odst. 2 (i k 1. 1. 2027), § 28 odst. 1 písm. e) EZ a § 33 a 36 vyhl. č. 408/2015 Sb. 7. 12. 2026; § 11a odst. 6 a 10, § 17 odst. 7 písm. e), § 91 odst. 5 písm. f) a odst. 17 EZ (k 1. 3. 2027) 8. 12. 2026; § 91a EZ ve znění od 1. 1. 2027 (odst. 2 písm. n), odst. 9) 10. 12. 2026
 
+## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
+
+Vedle situací u tématu, ke kterému rešerše patří:
+
+- ERÚ zahájil kontrolu, správní řízení o přestupku nebo řízení o sporu, nebo se jedná o licenci (udělení, změna, zrušení)
+- Hrozí přerušení, omezení nebo odpojení dodávky, nebo jde o neoprávněný odběr či distribuci
+- Jednostranná změna ceny nebo smluvních podmínek vůči spotřebitelům, hromadná výpověď nebo spor o vyúčtování ve větším rozsahu
+
 ## Upřesnění rešerše (Krok 4)
 
 Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.

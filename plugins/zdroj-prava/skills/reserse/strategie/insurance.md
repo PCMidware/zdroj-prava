@@ -8,9 +8,9 @@
 
 **Další opora:** Judikatura NS k pojistnému právu; odborné články
 
-**Poznámka:** **§ 2795 je „Nepoužitelnost ustanovení o zvýšení pojistného rizika"**, nikoli oznámení pojistné události. Nárok třetí osoby na náhradu újmy (úraz, škoda) posuzuj i podle strategie `ujma`
+**Poznámka:** **§ 2795 upravuje, kdy se ustanovení o zvýšení pojistného rizika nepoužijí** (skupina „Změna pojistného rizika“; e-Sbírka paragrafu vlastní nadpis nedává), nikoli oznámení pojistné události. Nárok třetí osoby na náhradu újmy (úraz, škoda) posuzuj i podle strategie `ujma`
 
-**Ověřeno:** 30. 10. 2026; § 2796, § 2861 a § 2862 8. 12. 2026
+**Ověřeno:** 30. 10. 2026; § 2796, § 2861 a § 2862 8. 12. 2026; citovaná ustanovení podle znění 17. 12. 2026 (ověření při auditu skillu)
 
 ## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 

@@ -10,7 +10,7 @@
 
 **Poznámka:** Obecná zákonná povinnost uchovávat podklady pro hrozící spor není (viz poznámka k litigation hold v sekci Vyvolání). Chystá se nový zákon o účetnictví (sněmovní tisk 63), který by nahradil zák. č. 563/1991 Sb.
 
-**Ověřeno:** 30. 10. 2026
+**Ověřeno:** 30. 10. 2026; citovaná ustanovení podle znění 17. 12. 2026 (ověření při auditu skillu)
 
 ## Zvláštní pravidla
 

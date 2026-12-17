@@ -10,7 +10,7 @@
 
 **Poznámka:** Komentáře ve zdroji nejsou, jako u `dsr`. Věk 15 let není obecná hranice pro žádosti subjektu údajů
 
-**Ověřeno:** 30. 10. 2026; čl. 13–14 4. 11. 2026
+**Ověřeno:** 30. 10. 2026; čl. 13–14 4. 11. 2026; citovaná ustanovení podle znění 17. 12. 2026 (ověření při auditu skillu)
 
 ## Spouštěče eskalace (Krok 3)
 

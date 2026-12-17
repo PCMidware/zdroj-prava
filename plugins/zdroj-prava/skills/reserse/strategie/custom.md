@@ -10,7 +10,7 @@
 
 **Poznámka:** Při nejistotě požádej uživatele o upřesnění
 
-**Ověřeno:** — (zdroje 11. 12. 2026, MPSV 16. 12. 2026)
+**Ověřeno:** — (ustanovení podle dotazu; zdroje 11. 12. 2026, MPSV 16. 12. 2026, oddíly 17. 12. 2026)
 
 ## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 

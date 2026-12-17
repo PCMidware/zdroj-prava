@@ -10,7 +10,7 @@
 
 **Poznámka:** Komentáře ve zdroji nejsou: opírej se o platné znění, metodiku ÚOOÚ a EDPB a judikaturu (NSS zatím neúplná, viz `reserse_stav`). § 5 zák. 110/2019 pro DSR necituj, upravuje právní titul zpracování. **Lhůta:** měsíc od doručení; připadne-li konec na sobotu, neděli nebo svátek, posouvá se podle EDPB (body 160–161) na nejbližší pracovní den – nařízení č. 1182/71 ve zdroji není (uveď „neověřeno“) a doporuč interní termín před koncem lhůty. Žádost zaměstnance ve sporu kvůli sporu samotnému odmítnout nelze (C‑526/24, EDPB bod 13)
 
-**Ověřeno:** 30. 10. 2026; zákoník práce § 96, 312, 316, rozsudky SDEU a EDPB 1/2022 8. 12. 2026
+**Ověřeno:** 30. 10. 2026; zákoník práce § 96, 312, 316, rozsudky SDEU a EDPB 1/2022 8. 12. 2026; citovaná ustanovení podle znění 17. 12. 2026 (ověření při auditu skillu)
 
 ## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 

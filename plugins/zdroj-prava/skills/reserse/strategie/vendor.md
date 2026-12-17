@@ -10,7 +10,7 @@
 
 **Poznámka:** Vždy nejprve prostuduj existující smlouvu. Odpověď dodavateli může smlouvu sama změnit, pokud smlouva jinou formu změny nevylučuje (§ 564); u žádosti o dodatek uveď, že změna vyžaduje podepsaný dodatek. **Je-li firma veřejným nebo sektorovým zadavatelem** (§ 4 zák. č. 134/2016 Sb.) a jde o pořízení dodávek, služeb nebo stavebních prací, použij i strategii `vz`: smlouvu je nejdřív třeba zadat podle ZZVZ a její změny omezuje ZZVZ. U zvýšení ceny podle VOP nejdřív zjisti znění článku o změně podmínek (splňuje § 1752 odst. 1?) a zda firma zvýšenou cenu už neplatila bez výhrady (§ 1744). Dotaz firmy jako **odběratele** vůči vlastnímu dodavateli (i energie) patří také sem
 
-**Ověřeno:** 30. 10. 2026; § 619, 629, 1751, 1914, 1970, 2099, 2615 4. 11. 2026; § 1740, 1744, 1752, 1753, 1765, 1766, 1998, 1999, 3028 a 23 Cdo 1098/2012, 23 Cdo 1580/2018 8. 12. 2026
+**Ověřeno:** 30. 10. 2026; § 619, 629, 1751, 1914, 1970, 2099, 2615 4. 11. 2026; § 1740, 1744, 1752, 1753, 1765, 1766, 1998, 1999, 3028 a 23 Cdo 1098/2012, 23 Cdo 1580/2018 8. 12. 2026; citovaná ustanovení podle znění 17. 12. 2026 (ověření při auditu skillu)
 
 ## Kdy doporučit advokáta nebo daňového poradce (Krok 3)
 
