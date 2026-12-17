@@ -21,6 +21,17 @@ Vedle univerzálních spouštěčů ze `SKILL.md` (doplněno 10. 12. 2026, audit
 - Kontrola, dotaz nebo zahájené řízení ÚOOÚ či jiného dozorového úřadu (zároveň univerzální spouštěč)
 - Zpracování zvláštních kategorií údajů nebo údajů o trestných činech, rozsáhlé sledování (zaměstnanců, kamerové systémy, profilování) nebo nová technologie, u níž může být nutné posouzení vlivu
 
+## Údaje k doplnění (Krok 4)
+
+**Dotaz k ochraně osobních údajů:**
+
+- O jaké zpracování jde: účel, kategorie subjektů a údajů (zvláštní kategorie, údaje dětí, údaje o trestných činech), právní titul, který klient používá
+- Role klienta (správce, zpracovatel, společní správci) a zapojení dodavatelé (zpracovatelská smlouva)
+- Předání mimo EU/EHP: kam, komu a na jakém základě (rozhodnutí o odpovídající ochraně, standardní smluvní doložky, DPF)
+- U cookies a sledování: které nástroje, zda jsou nezbytné, jak se získává souhlas
+- U incidentu: kdy byl zjištěn, rozsah a dotčené osoby (lhůta 72 hodin podle čl. 33 GDPR)
+- Rozhodný den, je-li otázka k minulému zpracování
+
 ## Kategorie odpovědi
 
 ### 3. Dotazy k ochraně osobních údajů

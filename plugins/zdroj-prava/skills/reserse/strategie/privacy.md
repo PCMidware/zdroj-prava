@@ -20,3 +20,16 @@ Vedle obecných situací ze `SKILL.md` (Krok 3) doporuč advokáta, u daní daň
 - Předání osobních údajů do třetí země nebo mezinárodní organizaci bez jasného titulu podle kapitoly V GDPR (čl. 44 a násl.)
 - Kontrola, dotaz nebo zahájené řízení ÚOOÚ či jiného dozorového úřadu
 - Zpracování zvláštních kategorií údajů nebo údajů o trestných činech, rozsáhlé sledování (zaměstnanců, kamerové systémy, profilování) nebo nová technologie, u níž může být nutné posouzení vlivu
+
+## Upřesnění rešerše (Krok 4)
+
+Údaje, které mění, které ustanovení, judikatura, metodika nebo znění se hledá (`SKILL.md`, Krok 4). Údaje jen k aplikaci na případ (jména, částky, obsah dokladů, spisové značky, konkrétní den konce lhůty) nežádej.
+
+**Dotaz k ochraně osobních údajů:**
+
+- O jaké zpracování jde: účel, kategorie subjektů a údajů (zvláštní kategorie, údaje dětí, údaje o trestných činech), právní titul, který firma používá
+- Role firmy (správce, zpracovatel, společní správci) a zapojení dodavatelé (zpracovatelská smlouva)
+- Předání mimo EU/EHP: kam, komu a na jakém základě (rozhodnutí o odpovídající ochraně, standardní smluvní doložky, DPF)
+- U cookies a sledování: které nástroje, zda jsou nezbytné, jak se získává souhlas
+- U incidentu: kdy byl zjištěn, rozsah a dotčené osoby (lhůta 72 hodin podle čl. 33 GDPR)
+- Rozhodný den, je-li otázka k minulému zpracování

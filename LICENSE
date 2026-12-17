@@ -4,8 +4,8 @@ LICENČNÍ PODMÍNKY PLUGINU ZDROJ PRÁVA
 Autor a vykonavatel majetkových práv: Midware a.s., IČO 27594173, se sídlem U Bulhara 1655/5,
 110 00 Praha 1 („Midware“).
 
-Předmět: obsah tohoto repozitáře, zejména plugin a skill „zdroj-prava“ (soubory SKILL.md, zdroj.md,
-šablony a popisné soubory), dále jen „plugin“.
+Předmět: obsah tohoto repozitáře, zejména pluginy „zdroj-prava“ a „zdroj-prava-advokati“ a jejich skilly
+(soubory SKILL.md, zdroj.md, strategie a popisné soubory), dále jen „plugin“.
 
 1. Licence k užití. Midware poskytuje každému nevýhradní, bezúplatnou, časově neomezenou licenci plugin
    nainstalovat do aplikací Claude (claude.ai, Claude Desktop, Cowork, Claude Code) nebo jiných aplikací
@@ -22,18 +22,27 @@ Předmět: obsah tohoto repozitáře, zejména plugin a skill „zdroj-prava“ 
    b) plugin v původní nebo upravené podobě šířit, zveřejňovat jinde než odkazem na tento repozitář,
       poskytovat podlicence nebo ho nabízet za úplatu,
    c) užívat obsah pluginu k vytvoření konkurenčního produktu nebo služby.
-   Odkazovat na tento repozitář a citovat z pluginu v rozsahu zákonné licence je dovoleno.
+   Odkazovat na tento repozitář a citovat z pluginu v rozsahu zákonné licence je dovoleno. Práva oprávněného
+   uživatele podle § 66 zákona č. 121/2000 Sb., autorského zákona, ani jiné zákonné licence tím nejsou dotčena.
 
 3. Přístup k právní databázi. Plugin sám žádná data neobsahuje; s právní databází pracuje přes konektor
    Zdroj práva. Přístup ke konektoru se řídí zvláštními podmínkami Midware a tato licence ho nezakládá.
 
-4. Bez záruky a bez právního poradenství. Plugin se poskytuje „tak, jak je“, bez jakékoli záruky. Výstupy
-   nejsou právním poradenstvím ve smyslu zákona č. 85/1996 Sb., o advokacii, ani daňovým poradenstvím ve smyslu
-   zákona č. 523/1992 Sb.; před použitím je musí posoudit kvalifikovaný odborník. Midware neodpovídá za škodu
-   vzniklou užitím pluginu nebo jeho výstupů v rozsahu, v jakém to právní předpisy dovolují.
+4. Bez záruky a bez právního poradenství. Plugin se poskytuje bezúplatně a „tak, jak je“, bez záruky, že bude
+   bez chyb nebo vhodný pro určitý účel. Výstupy sestavuje aplikace umělé inteligence uživatele a nejsou právním
+   poradenstvím ve smyslu zákona č. 85/1996 Sb., o advokacii, ani daňovým poradenstvím ve smyslu zákona
+   č. 523/1992 Sb.; před použitím je musí posoudit kvalifikovaný odborník, u pluginu pro advokáty advokát, který
+   za výsledek odpovídá klientovi.
 
-5. Zánik licence. Při porušení těchto podmínek licence zaniká bez dalšího.
+5. Odpovědnost. Midware neodpovídá za škodu vzniklou užitím pluginu nebo jeho výstupů, ledaže ji způsobil
+   úmyslně nebo z hrubé nedbalosti. Omezení se nevztahuje na újmu na přirozených právech člověka (§ 2898
+   občanského zákoníku) ani na případy, kdy je zákon u spotřebitele nedovoluje. Odpovědnost za službu Zdroj
+   práva (konektor a databázi) upravují podmínky užití služby.
 
-6. Rozhodné právo. Tyto podmínky se řídí právem České republiky.
+6. Výpověď a zánik licence. Midware může licenci vypovědět s výpovědní dobou jednoho měsíce; výpověď oznámí
+   v tomto repozitáři a licence zanikne uplynutím výpovědní doby. Uživatel může užívání kdykoli ukončit
+   odinstalováním pluginu. Při podstatném porušení těchto podmínek licence zaniká dnem porušení.
+
+7. Rozhodné právo. Tyto podmínky se řídí právem České republiky.
 
 Žádosti o souhlas podle bodu 2 adresujte Midware a.s.
