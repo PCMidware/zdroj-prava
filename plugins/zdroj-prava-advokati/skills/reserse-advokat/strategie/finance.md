@@ -16,7 +16,7 @@
 
 ## Zvláštní pravidla
 
-**Evropská obezřetnostní regulace (CRR, IFR, IFD, CRD a jejich provedení v ZPKT a zákoně o bankách):** judikatura k ní je prakticky prázdná a výklad podává EBA. Úroveň 2 = znění článků (`reserse_eu`, u Q&A i znění k datu odpovědi) a ustanovení ZPKT, Q&A EBA k dotčeným článkům podle výpisu (`reserse_regulator`, `zdroj: "eba"`, `kategorie: "qa"`, `predpis`), dotčené pokyny EBA a stanoviska ČNB. **Úroveň 3** = navíc **všechna** Q&A EBA k dotčeným článkům (všechny stránky výpisu `predpis` a fulltext anglicky, i zamítnuté otázky jen jako signál nejasnosti), **pokyny EBA k tématu celé** (s oznámením ČNB o jejich dodržování ve Věstníku ČNB), Q&A ESMA, je-li dotčena i MiFID II, historie dotčených článků (CRR2, CRR3) a rozsudky SDEU k článkům, existují-li; vyčerpávající judikatura soudů ČR se nehledá (uveď to v Rozsahu rešerše). U každé Q&A ověř pravidlo pro změněný článek (strategie `finance`).
+**Evropská obezřetnostní regulace (CRR, IFR, IFD, CRD a jejich provedení v ZPKT a zákoně o bankách):** judikatura k ní je prakticky prázdná a výklad podává EBA. Úroveň 2 = znění článků (`reserse_eu`, u Q&A i znění k datu odpovědi) a ustanovení ZPKT, Q&A EBA k dotčeným článkům podle výpisu (`reserse_regulator`, `zdroj: "eba"`, `kategorie: "qa"`, `predpis`), dotčené pokyny EBA a stanoviska ČNB. **Úroveň 3** = navíc **všechna** Q&A EBA k dotčeným článkům (všechny stránky výpisu `predpis` a fulltext anglicky, i zamítnuté otázky jen jako signál nejasnosti), **pokyny EBA k tématu celé** (s oznámením ČNB o jejich dodržování ve Věstníku ČNB), Q&A ESMA, je-li dotčena i MiFID II, historie dotčených článků (CRR2, CRR3) a rozsudky SDEU k článkům, existují-li; důkladná rešerše judikatury soudů ČR se nedělá (uveď to v Rozsahu rešerše). U každé Q&A ověř pravidlo pro změněný článek (strategie `finance`).
 
 ## Spouštěče eskalace (Krok 3)
 
@@ -25,7 +25,7 @@ Vedle univerzálních spouštěčů ze `SKILL.md`:
 - Spor s bankou nebo jinou finanční institucí o vyšší částku nebo hrozí řízení u finančního arbitra či soudu
 - Je podezření na trestný čin (podvod, phishing) nebo jde o součinnost s policií (zároveň univerzální spouštěč)
 - Běží nebo končí lhůta (13 měsíců podle § 188 ZPS, 15 dnů na námitky proti nálezu arbitra)
-- Klient je sama poskytovatelem platebních nebo finančních služeb, nebo jde o její dohledovou povinnost vůči ČNB (u obezřetnostních požadavků podle CRR, IFR a IFD vede spouštěč k označení návrhu a kontrole specialistou, ne k vyčerpávající judikatuře: doporučená úroveň je 2, obsah úrovně 3 viz Evropská obezřetnostní regulace v tomto souboru)
+- Klient je sama poskytovatelem platebních nebo finančních služeb, nebo jde o její dohledovou povinnost vůči ČNB (u obezřetnostních požadavků podle CRR, IFR a IFD vede spouštěč k označení návrhu a kontrole specialistou, ne k důkladné rešerši judikatury: doporučená úroveň je 2, obsah úrovně 3 viz Evropská obezřetnostní regulace v tomto souboru)
 - Hrozí překročení prahu (15 nebo 30 mld. EUR aktiv), změna režimu (IFR × CRR) nebo nesplnění kapitálového požadavku
 - Klient není spotřebitel (finanční arbitr nerozhoduje) nebo jde o přeshraniční platbu
 
