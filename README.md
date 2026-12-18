@@ -13,14 +13,14 @@ ne správnosti výkladu. Nepřipravuje odpovědi ani dokumenty pro vaši konkré
 Plugin vydává **Midware a.s.** Plugin sám žádná data neobsahuje – bez přístupu ke konektoru Zdroj práva
 nic neověří.
 
-**Kde funguje:** vyzkoušeno v **Claude** (claude.ai, aplikace Claude, Cowork, Claude Code) – postup níže.
-**ChatGPT a Gemini** umějí stejný formát skillů; skilly z tohoto repozitáře jsou pro ně připravené, připojení
-zatím **testujeme** – viz [ChatGPT a Gemini (v testování)](#chatgpt-a-gemini-v-testování).
+**Kde funguje:** **Claude** (claude.ai, aplikace Claude, Cowork, Claude Code) – postup níže.
+**ChatGPT a Gemini** umějí stejný formát skillů; skilly z tohoto repozitáře jsou pro ně připravené – viz
+[ChatGPT a Gemini](#chatgpt-a-gemini).
 
 ## Co potřebujete
 
 - **AI asistenta s podporou konektorů:** **Claude** – chat na webu a v aplikaci Claude funguje na všech plánech,
-  Cowork na placených plánech, Claude Code s přihlášením účtem Claude. V testování ChatGPT a Gemini (níže).
+  Cowork na placených plánech, Claude Code s přihlášením účtem Claude. ChatGPT a Gemini viz níže.
 - **Přístup ke konektoru Zdroj práva:** e-mail a heslo, které vám přidělí Midware a.s. Heslo zadáváte jen
   na přihlašovací stránce konektoru, nikdy do konverzace s AI asistentem.
 
@@ -71,10 +71,10 @@ V Claude Code pak příkazem `/mcp` vyberte `zdroj-prava` a přihlaste se (otev�
 /plugin install zdroj-prava@zdroj-prava
 ```
 
-## ChatGPT a Gemini (v testování)
+## ChatGPT a Gemini
 
 Skilly jsou ve stejném formátu (Agent Skills, složka se souborem `SKILL.md`), který podle dostupných informací
-čte i ChatGPT a Gemini. Postup níže zatím **ověřujeme** – názvy nabídek se mohou lišit. Zkušenosti nám prosím
+čte i ChatGPT a Gemini. Postup níže vychází z dokumentace výrobců – názvy nabídek se mohou lišit. Zkušenosti nám prosím
 napište na podpora@zdrojprava.cz.
 
 **Kde jsou skilly:** stáhněte repozitář jako zip

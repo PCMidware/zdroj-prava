@@ -4,7 +4,7 @@
     "name": "Midware a.s."
   },
   "metadata": {
-    "description": "Zdroj práva – plugin pro Clauda (claude.ai, Cowork, Claude Code) a skilly i pro ChatGPT a Gemini (v testování): česká právní a daňová rešerše s citacemi ověřenými podle znění pramene.",
+    "description": "Zdroj práva – plugin pro Clauda (claude.ai, Cowork, Claude Code) a skilly i pro ChatGPT a Gemini: česká právní a daňová rešerše s citacemi ověřenými podle znění pramene.",
     "version": "1.0.0"
   },
   "plugins": [
