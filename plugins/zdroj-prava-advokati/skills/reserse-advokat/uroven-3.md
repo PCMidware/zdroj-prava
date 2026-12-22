@@ -18,7 +18,6 @@ Na úrovních 1 a 2, které uživatel zvolil nebo potvrdil, platí z tohoto post
 
 Postup důkladné rešerše:
 
-Ve složce se systémem dokumentů nejdřív zkontroluj, které prameny už jsou uložené (`ulozeni-pramenu.md`, bod 1). Uložené rozhodnutí znovu nestahuj, uložený předpis jen ověř.
 
 1. Ověř aktuální znění relevantního paragrafu nebo článku: všechny odstavce, ne jen nadpis, a u klíčových ustanovení i sousední paragrafy ve stejné části předpisu. Ověř, že předpis nebyl zrušen, a zkontroluj chystané změny (`reserse_souvisejici`, `druh: "legislativni_proces"`).
 2. Před vyhledáváním stanov pracovní kritéria relevance: řešená právní otázka, relevantní ustanovení, skutkové pojmy, soudy, časové období a známá synonyma. Časové období neomezuj, pokud to nevyžaduje právní otázka.

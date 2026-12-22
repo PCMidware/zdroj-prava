@@ -3,7 +3,7 @@
 Plugin **zdroj-prava** je návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny. Přes
 konektor **Zdroj práva** asistent najde platné znění předpisů ČR a EU, judikaturu Ústavního, Nejvyššího
 a Nejvyššího správního soudu i Soudního dvora EU, důvodové zprávy, metodiku a rozhodnutí úřadů (GFŘ, ÚOOÚ, ERÚ,
-ÚOHS, ČNB, finanční arbitr a další) a vyhlášky obcí a krajů, ověří citace podle znění pramene a uvede odkaz na zdroj. Ověření se týká znění pramene,
+ÚOHS, ČNB, finanční arbitr a další) a vyhlášky obcí a krajů, ověří citace podle znění pramene a označí je „Ověřeno v databázi Zdroj práva“. Ověření se týká znění pramene,
 ne správnosti výkladu. Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci.
 
 > **Upozornění:** Zdroj práva je informační zdroj a softwarový nástroj, ne právní služba ani daňové poradenství.
@@ -14,19 +14,38 @@ Plugin vydává **Midware a.s.** Plugin sám žádná data neobsahuje – bez p�
 nic neověří.
 
 **Kde funguje:** **Claude** (claude.ai, aplikace Claude, Cowork, Claude Code) – postup níže.
-**ChatGPT a Gemini** umějí stejný formát skillů; skilly z tohoto repozitáře jsou pro ně připravené – viz
-[ChatGPT a Gemini](#chatgpt-a-gemini).
+**ChatGPT** – stejný plugin jde nahrát i do ChatGPT, viz [ChatGPT](#chatgpt). **Gemini** umí stejný formát
+skillů, viz [Gemini](#gemini).
 
 ## Co potřebujete
 
 - **AI asistenta s podporou konektorů:** **Claude** – chat na webu a v aplikaci Claude funguje na všech plánech,
   Cowork na placených plánech, Claude Code s přihlášením účtem Claude. ChatGPT a Gemini viz níže.
-- **Přístup ke konektoru Zdroj práva:** e-mail a heslo, které vám přidělí Midware a.s. Heslo zadáváte jen
-  na přihlašovací stránce konektoru, nikdy do konverzace s AI asistentem.
+- **Účet Zdroje práva:** zkušební licenci zdarma nebo předplatné založíte na <https://zdrojprava.cz>. Heslo
+  zadáváte jen na přihlašovací stránce konektoru, nikdy do konverzace s AI asistentem.
 
 ## První nastavení (claude.ai, aplikace Claude, Cowork)
 
-### 1. Přidejte konektor
+### 1. Přidejte plugin
+
+1. Otevřete **Customize → Plugins**, klikněte na **Add → Add marketplace → Add from a repository**.
+2. Zadejte `PCMidware/zdroj-prava` (adresa tohoto repozitáře) a potvrďte.
+3. V seznamu pluginů nainstalujte **zdroj-prava**. Doporučujeme u marketplace zapnout **Sync automatically**,
+   opravy a nové verze pak dostanete samy.
+
+Plugin se uloží do vašeho účtu a objeví se i v Cowork a v Claude Code (po přihlášení účtem Claude, při dalším
+spuštění).
+
+### 2. Připojte konektor
+
+Plugin s sebou přináší konektor **zdroj-prava** (od verze 5.6.5). Na stránce pluginu v oddílu **Connectors**
+klikněte u něj na **Connect**. Otevře se přihlašovací stránka *Zdroj práva*: zadejte e-mail a heslo a potvrďte
+**Přihlásit a povolit přístup**.
+
+Pokud je váš účet Claude součástí organizace (plán Team nebo Enterprise), je u konektoru štítek
+„Not available to org members“ – konektory v organizaci přidává vlastník organizace; obraťte se na něj.
+
+Konektor jde přidat i ručně (např. když už plugin máte ze starší verze):
 
 1. V Claude otevřete **Nastavení → Konektory** (*Settings → Connectors*) a zvolte **Přidat vlastní konektor**
    (*Add custom connector*).
@@ -39,19 +58,6 @@ nic neověří.
 3. Klikněte na **Připojit** (*Connect*). Otevře se přihlašovací stránka *Zdroj práva*: zadejte e-mail a heslo
    a potvrďte **Přihlásit a povolit přístup**.
 
-Pokud je váš účet Claude součástí organizace (plán Team nebo Enterprise), přidávání vlastních konektorů může
-omezovat vlastník organizace – obraťte se na něj.
-
-### 2. Přidejte plugin
-
-1. Otevřete **Customize → Plugins**, klikněte na **Add → Add marketplace → Add from a repository**.
-2. Zadejte `PCMidware/zdroj-prava` (adresa tohoto repozitáře) a potvrďte.
-3. V seznamu pluginů nainstalujte **zdroj-prava**. Doporučujeme u marketplace zapnout **Sync automatically**,
-   opravy a nové verze pak dostanete samy.
-
-Plugin se uloží do vašeho účtu a objeví se i v Cowork a v Claude Code (po přihlášení účtem Claude, při dalším
-spuštění).
-
 ### 3. Zapněte konektor v konverzaci
 
 V chatu i v Cowork tlačítkem **+** → **Konektory** zapněte *Zdroj práva*.
@@ -60,35 +66,44 @@ V chatu i v Cowork tlačítkem **+** → **Konektory** zapněte *Zdroj práva*.
 
 Plugin i konektor přidané v claude.ai se v Claude Code načtou z účtu. Samostatně v terminálu:
 
-```bash
-claude mcp add --transport http zdroj-prava https://mcp.zdrojprava.cz/mcp
-```
-
-V Claude Code pak příkazem `/mcp` vyberte `zdroj-prava` a přihlaste se (otevře se prohlížeč). Plugin:
-
 ```
 /plugin marketplace add PCMidware/zdroj-prava
 /plugin install zdroj-prava@zdroj-prava
 ```
 
-## ChatGPT a Gemini
+Plugin přinese i konektor: příkazem `/mcp` vyberte `plugin:zdroj-prava:zdroj-prava` a přihlaste se (otevře se
+prohlížeč).
 
-Skilly jsou ve stejném formátu (Agent Skills, složka se souborem `SKILL.md`), který podle dostupných informací
-čte i ChatGPT a Gemini. Postup níže vychází z dokumentace výrobců – názvy nabídek se mohou lišit. Zkušenosti nám prosím
-napište na podpora@zdrojprava.cz.
+## ChatGPT
 
-**Kde jsou skilly:** stáhněte repozitář jako zip
-(<https://github.com/PCMidware/zdroj-prava/archive/refs/heads/main.zip>) a rozbalte ho. Skill je složka
-`plugins/zdroj-prava/skills/reserse`, pro advokáty `plugins/zdroj-prava-advokati/skills/reserse-advokat`.
-Nahrává se vždy celá složka skillu (se souborem `SKILL.md` uvnitř), případně zip s touto složkou.
+Stejný plugin (skill `reserse`, pro advokáty `reserse-advokat`) jde nahrát i do ChatGPT; konektor se v ChatGPT
+připojuje zvlášť. Vyzkoušeno 22. 12. 2026 na webu chatgpt.com v plánu Plus.
 
-**ChatGPT** (web chatgpt.com; podle dostupných informací plány Business, Enterprise a Edu):
+1. **Konektor:** **Plugins** → **Add** → **Add custom MCP server** (ve workspace přidává správce), název
+   `Zdroj práva`, adresa `https://mcp.zdrojprava.cz/mcp`, přihlášení OAuth. Pak se přihlaste e-mailem a heslem
+   Zdroje práva.
+2. **Plugin:** stáhněte `zdroj-prava-plugin-<verze>.zip` (pro advokáty `zdroj-prava-advokati-plugin-<verze>.zip`)
+   z [posledního vydání](https://github.com/PCMidware/zdroj-prava/releases/latest) a nahrajte ho přes
+   **Plugins** → **Add** → **Upload plugin archive**. Na stránce pluginu klikněte na **Connect**.
+3. **Používání:** v režimu s přemýšlením ChatGPT plugin použije sám, když se dotaz týká práva. **V režimu Instant**
+   napište na začátek dotazu `@Zdroj práva` a plugin vyberte – bez výběru ho Instant nepoužije.
+4. **Po aktualizaci služby** (nové nástroje) otevřete v nastavení ChatGPT u konektoru Zdroj práva **Refresh tools**
+   – ChatGPT si seznam nástrojů ukládá.
 
-1. Konektor: **Plugins** → **+** → **Add custom MCP server** (ve workspace přidává správce), název `Zdroj práva`,
-   adresa `https://mcp.zdrojprava.cz/mcp`, přihlášení OAuth. Pak se přihlaste e-mailem a heslem Zdroje práva.
-2. Skill: nahrajte složku `reserse` (nebo `reserse-advokat`) mezi skilly.
+**Bez pluginu – projekt nebo vlastní GPT:** do instrukcí projektu (nebo vlastního GPT) vložte celý text souboru
+[`instrukce/zdroj-prava.txt`](instrukce/zdroj-prava.txt)
+(pro advokáty [`instrukce/zdroj-prava-advokati.txt`](instrukce/zdroj-prava-advokati.txt)) a připojte konektor
+Zdroj práva. Stejné instrukce lze vložit i do jiných AI aplikací, které podporují vlastní instrukce a vzdálené
+MCP servery.
 
-**Gemini:**
+Základní pravidla rešerše (úroveň rešerše, rozhodný den, oddíly výstupu, ověření citací, označení návrhu
+dokumentu) posílá konektor Zdroj práva sám, takže platí i bez pluginu – plugin nebo instrukce je jen zpřesní.
+
+## Gemini
+
+Skilly jsou ve stejném formátu (Agent Skills, složka se souborem `SKILL.md`). Postup vychází z dokumentace Googlu
+a zatím jsme ho nevyzkoušeli. Skill je ve zipu pluginu ve složce `skills/reserse` (pro advokáty
+`skills/reserse-advokat`). Zkušenosti nám prosím napište na podpora@zdrojprava.cz.
 
 - **Aplikace Gemini** (gemini.google.com, jen osobní účet Google): skill se nahrává na stránce **Skills** →
   **Create** → **Upload**. Bez konektoru ale nefunguje a vlastní konektory (*custom apps*) Google zatím nabízí hlavně

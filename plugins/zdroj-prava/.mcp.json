@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "zdroj-prava": {
+      "type": "http",
+      "url": "https://mcp.zdrojprava.cz/mcp"
+    }
+  }
+}

@@ -1,0 +1,13 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "zdroj-prava",
+  "version": "5.6.5",
+  "description": "Návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny: platné znění předpisů ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU, s ověřením citací podle znění. Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci a není právní službou ani daňovým poradenstvím.",
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Zdroj práva"
+      }
+    }
+  }
+}
