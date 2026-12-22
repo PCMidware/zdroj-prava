@@ -4,7 +4,7 @@ Plugin **zdroj-prava** je návod, jak váš AI asistent v databázi Zdroj práva
 konektor **Zdroj práva** asistent najde platné znění předpisů ČR a EU, judikaturu Ústavního, Nejvyššího
 a Nejvyššího správního soudu i Soudního dvora EU, důvodové zprávy, metodiku a rozhodnutí úřadů (GFŘ, ÚOOÚ, ERÚ,
 ÚOHS, ČNB, finanční arbitr a další) a vyhlášky obcí a krajů, ověří citace podle znění pramene a označí je „Ověřeno v databázi Zdroj práva“. Ověření se týká znění pramene,
-ne správnosti výkladu. Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci.
+ne správnosti výkladu. Výstupem je přehled pramenů, ne právní rada k vaší konkrétní situaci.
 
 > **Upozornění:** Zdroj práva je informační zdroj a softwarový nástroj, ne právní služba ani daňové poradenství.
 > Neposuzujeme vaši konkrétní situaci. Odpovědi sestavuje váš AI asistent u svého poskytovatele a mohou obsahovat
@@ -45,7 +45,11 @@ klikněte u něj na **Connect**. Otevře se přihlašovací stránka *Zdroj prá
 Pokud je váš účet Claude součástí organizace (plán Team nebo Enterprise), je u konektoru štítek
 „Not available to org members“ – konektory v organizaci přidává vlastník organizace; obraťte se na něj.
 
-Konektor jde přidat i ručně (např. když už plugin máte ze starší verze):
+Konektor jde přidat i ručně (např. když už plugin máte ze starší verze). Ručně přidaný konektor a konektor z pluginu
+5.6.5 a novějšího nemějte zapnuté zároveň – nástroje by byly v konverzaci dvakrát. Po instalaci novějšího pluginu ručně
+přidaný konektor odeberte (Nastavení → Konektory), nebo u pluginu konektor nepřipojujte.
+
+Ruční přidání:
 
 1. V Claude otevřete **Nastavení → Konektory** (*Settings → Connectors*) a zvolte **Přidat vlastní konektor**
    (*Add custom connector*).
@@ -131,8 +135,8 @@ Skill se zeptá na **úroveň rešerše**: 1 – předpis, 2 – předpis a výk
 3 – důkladná (navíc judikatura, kterou databáze obsahuje). Výstup uvádí, z jakého znění předpisu cituje, co prošel
 a co se nepodařilo ověřit.
 
-Výstupem je přehled nalezených pramenů s citacemi a odkazy, obecné poznámky k výkladu, rozsah prohledávání
-a co v databázi chybí. Skill nepřipravuje dopisy, podání ani výpočty daně.
+Výstupem je přehled nalezených pramenů s ověřenými citacemi, obecné poznámky k výkladu, rozsah prohledávání
+a co v databázi chybí. K posouzení konkrétní situace se obraťte na advokáta, u daní na daňového poradce.
 
 ## Plugin pro advokáty
 

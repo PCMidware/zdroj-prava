@@ -10,9 +10,9 @@
 
 **Další opora:** Metodické pokyny, stanoviska a rozhodnutí o přestupcích FAÚ (`reserse_regulator`, `zdroj: "fau"`), stanoviska a dohledová sdělení ČNB (`zdroj: "cnb"`); k paragrafu `reserse_souvisejici` s `druh: "regulatori"`
 
-**Poznámka:** Rozhodnutí FAÚ jsou ilustrace praxe; metodické pokyny FAÚ nejsou závazné. Ustanovení AML zákona ověřuj podle platného znění a Legislativního procesu (časté novely)
+**Poznámka:** Rozhodnutí FAÚ jsou ilustrace praxe; metodické pokyny FAÚ nejsou závazné. Ustanovení AML zákona ověřuj podle platného znění a Legislativního procesu (časté novely). **Chystaná změna – nový rámec EU (balíček AML):** **nařízení (EU) 2024/1624** (AMLR, o předcházení využívání finančního systému k praní peněz nebo financování terorismu; `reserse_eu`, `act: "2024/1624"`) se podle **čl. 90** použije **od 10. 7. 2027**, pro povinné osoby podle čl. 3 bodu 3 písm. n) a o) od 10. 7. 2029; jako přímo použitelné nařízení upraví povinnosti povinných osob (čl. 1 písm. a)), transparentnost skutečných majitelů (písm. b)) a omezení anonymních nástrojů (písm. c)). **Směrnice (EU) 2024/1640 zrušuje směrnici 2015/849 s účinkem od 10. 7. 2027** (čl. 77) a ukládá provedení do 10. 7. 2027 (čl. 78 odst. 1; některé články dříve – čl. 74 do 10. 7. 2025, čl. 11, 12, 13 a 15 do 10. 7. 2026 – a čl. 18 do 10. 7. 2029). Do 10. 7. 2027 cituj AML zákon a směrnici 2015/849; u otázek s dopadem po tomto dni uveď AMLR jako sledovanou změnu a ověř, zda už je v Legislativním procesu návrh adaptace AML zákona
 
-**Ověřeno:** 17. 12. 2026 (audit skillu; ustanovení AML zákona ověřuj u každé rešerše)
+**Ověřeno:** 17. 12. 2026 (audit skillu; ustanovení AML zákona ověřuj u každé rešerše); nařízení (EU) 2024/1624 čl. 1 a 90 a směrnice (EU) 2024/1640 čl. 77 a 78 22. 12. 2026 (audit skillu, N6)
 
 ## Spouštěče eskalace (Krok 3)
 

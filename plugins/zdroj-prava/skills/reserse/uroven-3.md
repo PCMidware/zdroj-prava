@@ -46,7 +46,7 @@ Postup důkladné rešerše:
 
 **Pořadí vazeb, když strop nestačí** (ustanovení se 100–300 vazbami, zvlášť když je klíčových ustanovení víc – např. § 2900, 2901, 2910 a 2924 OZ dohromady přes 600 vazeb, tj. stovky tisíc znaků jen na seznamy): nejdřív odhadni objem (asi 20 vazeb a 10 tis. znaků na stránku výpisu) a když by seznamy přesáhly asi třetinu stropu (pravidlo Objem odpovědí v `SKILL.md`), projdi vazby v tomto pořadí a ostatní nech jako vědomé omezení:
 
-1. **vrcholné soudy celé:** `reserse_souvisejici` s `druh: "judikatura"` a `soud: "ÚS,NS"` (ve správních věcech `"NSS"`) – výpis bez filtru řadí rozhodnutí, která ustanovení jen citují v textu, až za vazby nižších soudů, takže klíčová rozhodnutí NS by bez filtru byla až na vzdálených stránkách,
+1. **vrcholné soudy celé:** `reserse_souvisejici` s `druh: "judikatura"` a `soud: "ÚS,NS"` (ve správních věcech `"NSS"`) – nejdřív s `vazba: "text"` (rozhodnutí, která ustanovení v textu citují), pak `vazba: "soud"` – výpis bez filtru řadí rozhodnutí, která ustanovení jen citují v textu, až za vazby nižších soudů, takže klíčová rozhodnutí NS by bez filtru byla až na vzdálených stránkách,
 2. **publikovaná rozhodnutí** (`jen_publikovana: true`) bez omezení soudu,
 3. **nižší soudy** (`"KS,OS,VS"`) stránku po stránce neprocházej: hledej je fulltextem s citací předpisu a pojmy skutku (`"§ 2924 o. z." mokré podlaze`, slovo s obecným kmenem dej do fráze) a ber je jako ilustraci,
 4. porovnej součet filtrovaných seznamů s počtem v přehledu (`reserse_souvisejici` bez `druh`); rozdíl (vazby jiných soudů) uveď,
@@ -56,7 +56,7 @@ Rešerše splňující body 1–4 je úplná v tomto vymezeném smyslu; ve výst
 
 **Frekventovaná ustanovení** (vazeb přes asi 300, tj. přes 15 stran – např. § 2958 OZ asi 1 450 rozhodnutí na 73 stranách, § 47 ZDPH asi 7 150, z toho 5 375 „podle soudu“): bod 1 („vazby soudu celé“) je nesplnitelný a vazby podle soudu u nich bývají nespolehlivé (paragraf jiného předpisu, ustanovení uvedené soudem bez souvislosti s řešenou otázkou). Úroveň 3 tu znamená:
 
-1. **vazby podle textu** (rozhodnutí, která ustanovení v textu skutečně vykládají; s ukázkou) celé,
+1. **vazby podle textu** (rozhodnutí, která ustanovení v textu skutečně vykládají; s ukázkou) celé – `reserse_souvisejici` s `druh: "judikatura"` a `vazba: "text"` (u vrcholných soudů navíc `soud: "ÚS,NS"`, ve správních věcech `"NSS"`); kde konektor parametr `vazba` ještě nezná (výpis ho v hlavičce neuvede), hledej je fulltextem `"§ N předpis"` se `soud` a `judikatura: true`, protože bez filtru jsou až za stovkami vazeb podle soudu,
 2. **publikovaná rozhodnutí** (`jen_publikovana: true`) k ustanovení celá, k tomu vazby podle soudu zúžené na vrcholné soudy (`soud: "NS,ÚS"`, ve správních věcech `"NSS"`) a na období, v němž platí rozhodná úprava (`od`, `do`),
 3. **fulltext s citací předpisu a pojmy skutku** (`"§ 2958 o. z." zlomenina`, `"§ 47 zákona o dani z přidané hodnoty" knihy`, druh provozu, zranění, předmět plnění) do vyčerpání relevance podle bodu 2,
 4. **u výše náhrady nebo jiné kvantitativní otázky** rozhodnutí se skutkově srovnatelným případem (stejné zranění, stejný druh plnění), u nižších soudů jen jako ilustrace,

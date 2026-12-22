@@ -1,6 +1,6 @@
 {
   "name": "zdroj-prava-advokati",
-  "version": "5.6.5",
+  "version": "5.6.6",
   "description": "Pro advokáty: rešerše v databázi Zdroj práva s citacemi ověřenými podle znění pramene a návrh odpovědi, podání nebo jiného dokumentu k věci klienta s kontrolou eskalace – předpisy ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU. Pomůcka advokáta, určená jen advokátům; šablony zatím nejsou.",
   "homepage": "https://github.com/PCMidware/zdroj-prava",
   "author": {
@@ -30,5 +30,6 @@
     "pracovní právo"
   ],
   "license": "LicenseRef-Midware-pouziti",
+  "privacyPolicyUrl": "https://zdrojprava.cz/zasady.html",
   "repository": "https://github.com/PCMidware/zdroj-prava"
 }

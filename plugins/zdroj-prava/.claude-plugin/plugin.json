@@ -1,7 +1,7 @@
 {
   "name": "zdroj-prava",
-  "version": "5.6.5",
-  "description": "Návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny: platné znění předpisů ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU, s ověřením citací podle znění. Nepřipravuje odpovědi ani dokumenty pro vaši konkrétní situaci a není právní službou ani daňovým poradenstvím.",
+  "version": "5.6.6",
+  "description": "Návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny: platné znění předpisů ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU, s ověřením citací podle znění. Výstupem je přehled pramenů; není to právní služba ani daňové poradenství.",
   "homepage": "https://github.com/PCMidware/zdroj-prava",
   "author": {
     "name": "Midware a.s."
@@ -29,5 +29,6 @@
     "pracovní právo"
   ],
   "license": "LicenseRef-Midware-pouziti",
+  "privacyPolicyUrl": "https://zdrojprava.cz/zasady.html",
   "repository": "https://github.com/PCMidware/zdroj-prava"
 }
