@@ -2,7 +2,7 @@
 
 Plugin **zdroj-prava** je návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny. Přes
 konektor **Zdroj práva** asistent najde platné znění předpisů ČR a EU, judikaturu Ústavního, Nejvyššího
-a Nejvyššího správního soudu i Soudního dvora EU, důvodové zprávy, metodiku a rozhodnutí úřadů (GFŘ, ÚOOÚ, ERÚ,
+a Nejvyššího správního soudu, nižších soudů i Soudního dvora EU, důvodové zprávy, metodiku a rozhodnutí úřadů (GFŘ, ÚOOÚ, ERÚ,
 ÚOHS, ČNB, finanční arbitr a další) a vyhlášky obcí a krajů, ověří citace podle znění pramene a označí je „Ověřeno v databázi Zdroj práva“. Ověření se týká znění pramene,
 ne správnosti výkladu. Výstupem je přehled pramenů, ne právní rada k vaší konkrétní situaci.
 
@@ -80,7 +80,7 @@ prohlížeč).
 
 ## ChatGPT
 
-Stejný plugin (skill `reserse`, pro advokáty `reserse-advokat`) jde nahrát i do ChatGPT; konektor se v ChatGPT
+Stejný plugin (skill `zdroj-prava`, pro advokáty `zdroj-prava-advokati`) jde nahrát i do ChatGPT; konektor se v ChatGPT
 připojuje zvlášť. Vyzkoušeno 22. 12. 2026 na webu chatgpt.com v plánu Plus.
 
 1. **Konektor:** **Plugins** → **Add** → **Add custom MCP server** (ve workspace přidává správce), název
@@ -106,8 +106,8 @@ dokumentu) posílá konektor Zdroj práva sám, takže platí i bez pluginu – 
 ## Gemini
 
 Skilly jsou ve stejném formátu (Agent Skills, složka se souborem `SKILL.md`). Postup vychází z dokumentace Googlu
-a zatím jsme ho nevyzkoušeli. Skill je ve zipu pluginu ve složce `skills/reserse` (pro advokáty
-`skills/reserse-advokat`). Zkušenosti nám prosím napište na podpora@zdrojprava.cz.
+a zatím jsme ho nevyzkoušeli. Skill je v souboru `zdroj-prava-skill-<verze>.zip` (pro advokáty
+`zdroj-prava-advokati-skill-<verze>.zip`) v [posledním vydání](https://github.com/PCMidware/zdroj-prava/releases/latest). Zkušenosti nám prosím napište na podpora@zdrojprava.cz.
 
 - **Aplikace Gemini** (gemini.google.com, jen osobní účet Google): skill se nahrává na stránce **Skills** →
   **Create** → **Upload**. Bez konektoru ale nefunguje a vlastní konektory (*custom apps*) Google zatím nabízí hlavně
@@ -121,21 +121,24 @@ Dotaz i texty z databáze zpracovává ChatGPT či Gemini podle podmínek svého
 
 ## Používání
 
-Stačí popsat dotaz, skill se spustí sám. Můžete ho vyvolat i výslovně: v nabídce „/“ je jako `reserse`,
-v Claude Code `/zdroj-prava:reserse`, případně s typem dotazu a úrovní (`/zdroj-prava:reserse nda 2`; typy
-`dsr`, `nda`, `tax`, `subpoena`, `mistni`, `vz`, `finance`, `ujma`, `stavebni`, `pracovni` …).
+Stačí popsat dotaz, skill se spustí sám. Můžete ho vyvolat i výslovně: v nabídce „/“ je jako `zdroj-prava`,
+v Claude Code `/zdroj-prava:zdroj-prava`, případně s typem dotazu a úrovní (`/zdroj-prava:zdroj-prava nda 2`; typy
+`spotrebitel`, `najem`, `pracovni`, `ujma`, `finance`, `insurance`, `subpoena`, `tax`, `dsr`, `stavebni`, `mistni`, `vendor`, `vz` …).
+
+**Změna od verze 5.7.0:** místo `/reserse` se nově zadává `/zdroj-prava` (pro advokáty místo `/reserse-advokat` `/zdroj-prava-advokati`); starou verzi pluginu nebo skillu novou nahraďte, nenechávejte je vedle sebe.
 
 Příklady:
 
 - *„Jaká pravidla platí pro žádost zaměstnance o kopii osobních údajů (lhůta, rozsah, omezení)?“*
 - *„Jak je upraven odpočet DPH u plnění od nespolehlivého plátce a co k tomu říká judikatura?“*
+- *„Prodejce v e-shopu mi nechce vrátit peníze po odstoupení od smlouvy. Jaké mám lhůty?“*
 - *„Jaký je v Brně noční klid a kdy jsou z něj výjimky?“*
 
 Skill se zeptá na **úroveň rešerše**: 1 – předpis, 2 – předpis a výklad (metodika úřadů, důvodové zprávy),
 3 – důkladná (navíc judikatura, kterou databáze obsahuje). Výstup uvádí, z jakého znění předpisu cituje, co prošel
 a co se nepodařilo ověřit.
 
-Výstupem je přehled nalezených pramenů s ověřenými citacemi, obecné poznámky k výkladu, rozsah prohledávání
+Výstupem je stručná odpověď na otázku, přehled nalezených pramenů s ověřenými citacemi, obecné poznámky k výkladu, rozsah prohledávání
 a co v databázi chybí. K posouzení konkrétní situace se obraťte na advokáta, u daní na daňového poradce.
 
 ## Plugin pro advokáty
@@ -147,8 +150,8 @@ posuzuje, upravuje a za výsledek odpovídá advokát. Šablony zatím neobsahuj
 dokumentu nebo šablonu kanceláře, kterou přiložíte do konverzace.
 
 Instalace jako výše, jen v seznamu pluginů zvolte **zdroj-prava-advokati**; v Claude Code
-`/plugin install zdroj-prava-advokati@zdroj-prava`. Vyvolání: v nabídce „/“ `reserse-advokat`, v Claude Code
-`/zdroj-prava-advokati:reserse-advokat`. Oba pluginy současně nezapínejte, skilly by se pletly.
+`/plugin install zdroj-prava-advokati@zdroj-prava`. Vyvolání: v nabídce „/“ `zdroj-prava-advokati`, v Claude Code
+`/zdroj-prava-advokati:zdroj-prava-advokati`. Oba pluginy současně nezapínejte, skilly by se pletly.
 
 ## Ochrana údajů
 
@@ -165,7 +168,7 @@ Instalace jako výše, jen v seznamu pluginů zvolte **zdroj-prava-advokati**; v
 | Potíž | Řešení |
 |---|---|
 | Claude hlásí, že nástroje Zdroje práva nevidí | Zapněte konektor v konverzaci (**+** → **Konektory**); v Claude Code zkontrolujte `/mcp`. |
-| „Nesprávný e-mail nebo heslo“ | Zkontrolujte údaje; zapomenuté heslo vám nastaví Midware a.s. |
+| „Nesprávný e-mail nebo heslo“ | Zkontrolujte údaje; zapomenuté heslo si sami obnovíte odkazem „Zapomenuté heslo?“ na přihlašovací stránce. |
 | „Příliš mnoho neúspěšných pokusů“ | Po 5 neúspěšných pokusech je přihlášení na 15 minut zablokované. |
 | Konektor přestal fungovat | Připojte ho znovu (**Nastavení → Konektory → Zdroj práva → Připojit**). Pokud nepomůže, kontaktujte Midware a.s. – přístup mohl být ukončen. |
 

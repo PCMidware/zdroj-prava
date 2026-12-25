@@ -1,6 +1,6 @@
 {
   "name": "zdroj-prava",
-  "version": "5.6.7",
+  "version": "5.7.0",
   "description": "Návod, jak váš AI asistent v databázi Zdroj práva vyhledává a cituje prameny: platné znění předpisů ČR a EU, judikatura ÚS, NS, NSS, nižších soudů a SDEU, důvodové zprávy, metodika a rozhodnutí úřadů a orgánů EU, vyhlášky obcí a krajů a IFRS přijaté EU, s ověřením citací podle znění. Výstupem je přehled pramenů; není to právní služba ani daňové poradenství.",
   "homepage": "https://github.com/PCMidware/zdroj-prava",
   "author": {
