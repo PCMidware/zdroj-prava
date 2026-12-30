@@ -81,7 +81,7 @@ prohlížeč).
 ## ChatGPT
 
 Stejný plugin (skill `zdroj-prava`, pro advokáty `zdroj-prava-advokati`) jde nahrát i do ChatGPT; konektor se v ChatGPT
-připojuje zvlášť. Vyzkoušeno 22. 12. 2026 na webu chatgpt.com v plánu Plus.
+připojuje zvlášť. Vyzkoušeno 29. 12. 2026 na webu chatgpt.com v plánu Plus.
 
 1. **Konektor:** **Plugins** → **Add** → **Add custom MCP server** (ve workspace přidává správce), název
    `Zdroj práva`, adresa `https://mcp.zdrojprava.cz/mcp`, přihlášení OAuth. Pak se přihlaste e-mailem a heslem
@@ -89,8 +89,10 @@ připojuje zvlášť. Vyzkoušeno 22. 12. 2026 na webu chatgpt.com v plánu Plus
 2. **Plugin:** stáhněte `zdroj-prava-plugin-<verze>.zip` (pro advokáty `zdroj-prava-advokati-plugin-<verze>.zip`)
    z [posledního vydání](https://github.com/PCMidware/zdroj-prava/releases/latest) a nahrajte ho přes
    **Plugins** → **Add** → **Upload plugin archive**. Na stránce pluginu klikněte na **Connect**.
-3. **Používání:** v režimu s přemýšlením ChatGPT plugin použije sám, když se dotaz týká práva. **V režimu Instant**
-   napište na začátek dotazu `@Zdroj práva` a plugin vyberte – bez výběru ho Instant nepoužije.
+3. **Používání:** na začátek každé nové konverzace napište `@Zdroj práva` a z nabídky vyberte **plugin**. Nabídka ukáže
+   dvě položky se stejným názvem: vyberte tu s popisem „Návod, jak váš AI asistent…“ (advokáti **Zdroj práva pro
+   advokáty**). Položka bez tohoto popisu je jen konektor – databázi připojí, ale celý postup rešerše nepoužije.
+   Bez výběru ChatGPT někdy hledá jen na webu, v režimu Instant téměř vždy.
 4. **Po aktualizaci služby** (nové nástroje) otevřete v nastavení ChatGPT u konektoru Zdroj práva **Refresh tools**
    – ChatGPT si seznam nástrojů ukládá.
 
