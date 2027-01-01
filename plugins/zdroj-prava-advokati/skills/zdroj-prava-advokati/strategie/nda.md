@@ -25,9 +25,9 @@
 
 - **Co chrání zákon a co jen smlouva:** § 2985 chrání jen obchodní tajemství podle § 504 využitelné v soutěži; ostatní důvěrné informace chrání jen smlouva a při jednání o smlouvě § 1730 odst. 2.
 - **Mlčenlivost na dobu neurčitou:** § 1999 odst. 2 a analogii § 2975 uváděj jako výklad, ne ustálený závěr.
-- **Chystaná změna:** sněmovní tisk **286/10** (ochrana obchodního tajemství; k 24. 12. 2026 ve 2. čtení) podle důvodové zprávy mění § 2976 a zrušuje § 2985 OZ, vkládá § 2990a a násl., mění i § 5a zák. č. 221/2006 Sb. a § 44–44e o. s. ř.; navržená účinnost 1. 1. 2027 při tomto stavu nenastane. Stav ověř (`reserse_souvisejici` `"89/2012 §2985"`, `druh: "legislativni_proces"`) a do vyhlášení cituj platné znění.
+- **Chystaná změna:** sněmovní tisk **286/10** (ochrana obchodního tajemství; k 28. 12. 2026 ve 2. čtení) podle důvodové zprávy mění § 2976 a zrušuje § 2985 OZ, vkládá § 2990a a násl., mění i § 5a zák. č. 221/2006 Sb. a § 44–44e o. s. ř.; navržená účinnost 1. 1. 2027 uplynula bez přijetí, platí dosavadní znění. Stav ověř (`reserse_souvisejici` `"89/2012 §2985"`, `druh: "legislativni_proces"`) a do vyhlášení cituj platné znění.
 
-**Ověřeno:** 24. 12. 2026 (celý soubor podle znění)
+**Ověřeno:** 1. 1. 2027 (celý soubor podle znění, OZ bez novely č. 271/2026 Sb.)
 
 ## Spouštěče eskalace (Krok 3)
 

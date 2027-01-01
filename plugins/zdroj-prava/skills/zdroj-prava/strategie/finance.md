@@ -2,7 +2,7 @@
 
 > Čti po určení typu dotazu (Krok 1 ve `SKILL.md`). Obecná pravidla `SKILL.md` (úroveň rešerše, ověření citací podle znění, Kontrola citací, Formát výstupu) platí dál; tento soubor je výchozí bod, ne úplný výčet.
 
-> **Podvodná nebo cizí platba – první krok hned v úvodu odpovědi:** **neprodleně to oznámit bance** (zablokovat kartu, přístup i aplikaci, požádat o zastavení platby nebo o zajištění peněz u banky příjemce) **a policii**, uschovat záznam o oznámení a zprávy od podvodníka; pak písemná reklamace. Na rychlosti závisí záchrana peněz i nárok (§ 165 písm. b) a § 188 ZPS, SDEU C-665/23).
+> **Podvodná nebo cizí platba – první krok hned v úvodu odpovědi, i když se teprve ptáš na okolnosti nebo úroveň rešerše:** **neprodleně to oznámit bance** (zablokovat kartu, přístup i aplikaci, požádat o zastavení platby nebo o zajištění peněz u banky příjemce) **a policii**, uschovat záznam o oznámení a zprávy od podvodníka; pak písemná reklamace. Na rychlosti závisí záchrana peněz i nárok (§ 165 písm. b) a § 188 ZPS, SDEU C-665/23).
 
 ## Výchozí ustanovení a zdroje
 

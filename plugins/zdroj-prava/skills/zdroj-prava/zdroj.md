@@ -1,6 +1,6 @@
 # Znalostní mapa zdroje: vlastní právní databáze
 
-Platí, když `reserse_stav` hlásí „Zdroj: vlastní právní databáze“ (konektor Zdroj práva). Stav k 25. 12. 2026. Přesný rozsah dat a počty vždy uvádí `reserse_stav`.
+Platí, když `reserse_stav` hlásí „Zdroj: vlastní právní databáze“ (konektor Zdroj práva). Stav k 1. 1. 2027. Přesný rozsah dat a počty vždy uvádí `reserse_stav`.
 
 Čti po oddílech, které rešerše potřebuje:
 

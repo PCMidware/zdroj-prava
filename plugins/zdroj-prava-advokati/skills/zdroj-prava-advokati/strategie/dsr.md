@@ -15,7 +15,7 @@
 - **Další práva:** čl. 16 oprava, čl. 18 omezení, čl. 19 oznámení příjemcům, čl. 20 přenositelnost (jen souhlas nebo smlouva a automatizované zpracování), **čl. 21** námitka – proti přímému marketingu vždy a bez odůvodnění (odst. 2 a 3), čl. 22 automatizované rozhodování
 - **Více subjektů:** čl. 26 odst. 3 (práva lze uplatnit u každého ze společných správců), čl. 28 odst. 3 písm. e) (zpracovatel pomáhá správci)
 - **Omezení práv:** zák. č. 110/2019 Sb. **§ 11** – čl. 12–22 a v odpovídajícím rozsahu i čl. 5 GDPR se použijí přiměřeně nebo se splnění odloží, jen je-li to **nezbytné a přiměřené** k zajištění zájmu podle **§ 6 odst. 2** (typicky písm. g) ochrana práv a svobod osob, písm. h) vymáhání soukromoprávních nároků); odst. 2 omezení bez zbytečného odkladu oznámit ÚOOÚ. Banka a jiná povinná osoba nesmí sdělit skutečnosti o oznámení a šetření podezřelého obchodu (§ 38 zák. č. 253/2008 Sb., doplňková strategie `aml`)
-- **Zaměstnanci:** zákoník práce **§ 96 odst. 2** (evidence pracovní doby a účet mzdy), **§ 312** (osobní spis a nahlížení), § 316 (soukromí). Výmazu brání zákonné doby uchování: zák. č. 582/1991 Sb. **§ 35a odst. 4** (mzdové listy; změna od 1. 1. 2023, výjimka), zák. č. 563/1991 Sb. **§ 31 odst. 2** (účetní záznamy, doby podle druhu); ostatní písemnosti po uplynutí účelu vymazat
+- **Zaměstnanci:** zákoník práce **§ 96 odst. 2** (evidence pracovní doby a účet mzdy), **§ 312** (osobní spis a nahlížení), § 316 (soukromí). Výmazu brání zákonné doby uchování: zák. č. 582/1991 Sb. **§ 35a odst. 4** (mzdové listy, ale i doklady o pracovním vztahu, pracovních úrazech a evidence pracovní doby; doby podle písm. a) až c)), zák. č. 563/1991 Sb. **§ 31 odst. 2** (účetní záznamy, doby podle druhu); ostatní písemnosti bez zákonné doby uchování po uplynutí účelu vymazat
 - **Obrana subjektu údajů:** **čl. 77** stížnost u dozorového úřadu (v ČR ÚOOÚ), pro subjekt údajů bezplatná (čl. 57 odst. 3); **čl. 78** soud proti rozhodnutí úřadu, nebo když se stížností nezabývá či do 3 měsíců neinformuje o jejím řešení; **čl. 79** žaloba přímo na správce nebo zpracovatele, nezávisle na stížnosti (soud státu provozovny správce, popřípadě obvyklého bydliště subjektu údajů); **čl. 82** náhrada hmotné i nehmotné újmy. Porušení práv podle čl. 12–22 je přestupek správce (§ 62 odst. 1 písm. c) zák. č. 110/2019 Sb.)
 
 **Další opora:**
@@ -31,7 +31,7 @@
 - **Subjekt údajů bez odpovědi:** urči den obdržení žádosti a konec měsíční lhůty, zda správce včas ověřoval totožnost, oznámil prodloužení nebo důvody nevyhovění (zkontrolovat i spam a zprávy v klientském účtu). Urgence a stížnost ÚOOÚ advokáta nevyžadují; advokáta doporuč až u žaloby (čl. 79) nebo náhrady újmy (čl. 82). Samotné zpoždění bez skutečné újmy náhradu nezakládá (C‑300/21).
 - **Neplést:** § 5 zák. č. 110/2019 Sb. upravuje právní titul zpracování, ne vyřizování žádostí. **U interního dotazu** (co musíme, do kdy) dej nejdřív interní stanovisko, pak návrh dopisu žadateli.
 
-**Ověřeno:** 24. 12. 2026 (celý soubor podle znění)
+**Ověřeno:** 1. 1. 2027 (celý soubor podle znění)
 
 ## Spouštěče eskalace (Krok 3)
 

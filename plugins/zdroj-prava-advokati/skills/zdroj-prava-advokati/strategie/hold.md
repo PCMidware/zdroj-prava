@@ -10,8 +10,8 @@
 
 - **Důkazy ve sporu:** OSŘ 99/1963 Sb. **§ 120 odst. 1** (účastníci označují důkazy k prokázání svých tvrzení), **§ 132** (volné hodnocení důkazů), **§ 129 odst. 2** (soud může uložit předložení listiny), **§ 53 odst. 1** (pořádková pokuta do 50 000 Kč), **§ 78, 78a, 78b** (zajištění důkazu před řízením, i notářským nebo exekutorským zápisem)
 - **Promlčení jako měřítko:** OZ **§ 629** (3 roky, nejzazší mez), **§ 639** (po uznání dluhu), **§ 648** (stavění během řízení)
-- **Účetnictví:** zák. č. 563/1991 Sb. **§ 31 odst. 2** (doby se liší podle druhu záznamu, běží od konce účetního období), **§ 32** (prodloužení), **§ 37a** (pokuta za neuschování)
-- **Daně a mzdy:** ZDPH 235/2004 Sb. **§ 35 odst. 2** (daňové doklady 10 let od konce zdaňovacího období); ZDP 586/1992 Sb. **§ 7b odst. 5** (daňová evidence); daňový řád 280/2009 Sb. **§ 148** (3 roky, prodloužení, přerušení, stavění a nejzazší mez s výjimkami); zák. č. 582/1991 Sb. **§ 35a odst. 4** (mzdové listy – dlouhá doba, od 1. 1. 2023 změněná, výjimka pro poživatele starobního důchodu)
+- **Účetnictví:** zák. č. 563/1991 Sb. **§ 31 odst. 2** (doby se liší podle druhu záznamu, běží od konce účetního období), **§ 32** (prodloužení), **§ 37a**, u nepodnikatelů **§ 37** (pokuta za neuschování)
+- **Daně a mzdy:** ZDPH 235/2004 Sb. **§ 35 odst. 2** (daňové doklady 10 let od konce zdaňovacího období); ZDP 586/1992 Sb. **§ 7b odst. 5** (daňová evidence); daňový řád 280/2009 Sb. **§ 148** (3 roky, prodloužení, přerušení, stavění a nejzazší mez s výjimkami); zák. č. 582/1991 Sb. **§ 35a odst. 4** (písm. a) až c): 6, 10 nebo 45 let podle druhu záznamu; mzdové listy 45 let, u poživatele starobního důchodu 10 let; zákonnou dobu mají i doklady o druhu, vzniku a skončení pracovního vztahu, o pracovních úrazech a nemocech z povolání a evidence pracovní doby – které písmeno se na ně použije, posuď podle obsahu záznamu)
 - **Trestní věci:** trestní řád 141/1961 Sb. **§ 7b** (příkaz k uchování dat nejvýš na 90 dnů, informace o něm se nesmí zpřístupnit), **§ 78** (předložení a vydání věci); tr. zákoník **§ 254** (zničení nebo zatajení účetních dokladů ohrožující majetková práva jiného nebo vyměření daně)
 - **Osobní údaje:** GDPR **čl. 17 odst. 3 písm. b) a e)** (výmaz se neuplatní, je-li zpracování nezbytné pro právní povinnost nebo pro právní nároky)
 
@@ -21,7 +21,7 @@
 
 **Poznámka:** Chystá se nový zákon o účetnictví (sněmovní tisky 63/10 a 64/10), který by nahradil zák. č. 563/1991 Sb.
 
-**Ověřeno:** 24. 12. 2026 – celý soubor podle znění
+**Ověřeno:** 1. 1. 2027 – celý soubor podle znění
 
 ## Zvláštní pravidla
 
@@ -34,7 +34,7 @@
 
 **Jak dlouho uchovat:** doby běží vedle sebe, rozhoduje **nejdelší**, která se dokladu týká:
 
-- faktura plátce DPH: 5 let účetnictví, ale 10 let podle ZDPH; mzdový list 45 let,
+- faktura plátce DPH: 5 let účetnictví, ale 10 let podle ZDPH; mzdový list 45 let (u poživatele starobního důchodu 10 let),
 - **§ 32 odst. 1 zákona o účetnictví nestanoví pevnou dobu:** účetní záznamy použité i pro soudní, daňové, správní nebo trestní řízení uchovat po uplynutí dob podle § 31 odst. 2 tak, aby byly zajištěny požadavky z tohoto použití – prakticky do konce řízení (výklad). Uplynutí pěti let tedy samo ke skartaci účetního dokladu nestačí,
 - **§ 32 odst. 3:** delší záruční lhůta nebo reklamační řízení → po dobu jejich trvání; nezaplacená pohledávka nebo nesplněný závazek → do konce prvního účetního období po období, v němž došlo k zaplacení nebo splnění,
 - soukromá osoba žádnou z těchto dob vázána není: smlouvu, doklad o platbě, předávací protokol, fotografie a zprávy ať uchová aspoň po dobu promlčení a do konce sporu.

@@ -16,24 +16,24 @@
 - **Úrok z prodlení: § 1970** (podmínky na straně věřitele; prodlení věřitele **§ 1968**) a **§ 2 NV č. 351/2013 Sb.**: bez ujednání repo sazba ČNB pro první den kalendářního pololetí, v němž došlo k prodlení, zvýšená o 8 procentních bodů; sazba se během prodlení nemění. Prodlení před 1. 1. 2014 má dřívější úpravu (uvádí ji tabulka níže).
 - **Náklady vymáhání: § 1972** a **§ 3 NV č. 351/2013 Sb.** (paušál za pohledávku; jen v některých vztazích).
 - **Počítání času: § 605 a § 607** (posun ze soboty, neděle a svátku se týká lhůty, ne doby, např. výpovědní; zda se použije i na splatnost určenou pevným datem, je výklad).
-- **Smluvní pokuta: § 2048 až 2051** (vztah k náhradě škody § 2050 má podmínky; snížení soudem § 2051 jen na návrh dlužníka).
+- **Smluvní pokuta: § 2048 až 2051** (pokuta vylučuje náhradu škody z téhož porušení, není-li ujednáno jinak, § 2050; snížení soudem § 2051 jen na návrh dlužníka).
 - **Náhrada škody: § 2913** (zprostí jen mimořádná nepředvídatelná a nepřekonatelná překážka; výjimky v odst. 2), **§ 2898** (co předem nelze omezit), **§ 1971** (škoda z nezaplacení peněz jen nad úroky z prodlení).
 - **Ukončení:** odstoupení **§ 2002** (podstatné porušení; **bez zbytečného odkladu**), pro prodlení **§ 1977 až 1979** (podle podstatnosti jiný postup), účinky **§ 2004 a 2005**. Výpověď **§ 1998 a 1999** (na dobu neurčitou ke konci kalendářního čtvrtletí s nejméně tříměsíční výpovědní dobou, není-li ujednáno jinak).
-- **Změna smlouvy a podmínek: § 564** (jiná forma změny), **§ 1740** (mlčení samo není přijetím), **§ 1744** (přijetí plněním), **§ 1752** (jednostranná změna obchodních podmínek jen za podmínek odst. 1: ujednání, způsob oznámení, právo odmítnout a vypovědět; bez ujednaného rozsahu odst. 2), **§ 1753** (překvapivá podmínka), **§ 1764 až 1766** (podstatná změna okolností: přísné podmínky a **krátká lhůta** v § 1766 odst. 2).
+- **Změna smlouvy a podmínek: § 564** (jiná forma změny), **§ 1740** (mlčení samo není přijetím), **§ 1744** (přijetí plněním), **§ 1752** (jednostranná změna obchodních podmínek jen u dlouhodobých smluv na opětovná plnění uzavíraných s větším počtem osob a za podmínek odst. 1: ujednání, způsob oznámení, právo odmítnout a vypovědět; bez ujednaného rozsahu odst. 2), **§ 1753** (překvapivá podmínka), **§ 1764 až 1766** (podstatná změna okolností: přísné podmínky a **krátká lhůta** v § 1766 odst. 2).
 - **Promlčení: § 619** a **§ 629** – tři roky, nejzazší mez § 629 odst. 2.
 
 *Pohled odběratele (vady plnění)*
 
 - **Koupě:** bezvadné plnění **§ 1914**, vada **§ 2099 až 2103** (zjevná vada při uzavření má výjimky), prohlídka **§ 2104**. **Oznámení § 2112: bez zbytečného odkladu** poté, co bylo možné vadu zjistit, u skryté vady nejpozději **do dvou let od odevzdání**; opožděné oznámení má následek jen za podmínek odst. 2 a brání odstoupení (**§ 2111**).
 - **Práva z vady:** podstatné porušení **§ 2106** (volbu je třeba sdělit včas a zpravidla ji nelze změnit), nepodstatné **§ 2107**, zadržení části ceny **§ 2108**.
-- **Dílo: § 2605 odst. 2** (převzetí bez výhrad), **§ 2615**, **§ 2618** (vytknout **bez zbytečného odkladu, nejpozději do dvou let** od předání), **stavba § 2629** (skryté vady **do pěti let** od převzetí) a **§ 2630** (kdo odpovídá se zhotovitelem). Jiné úplatné plnění **§ 1921 – kratší lhůta**.
+- **Dílo: § 2605 odst. 2** (převzetí bez výhrad: jen zjevné vady a k námitce zhotovitele), **§ 2615**, **§ 2618** (vytknout **bez zbytečného odkladu, nejpozději do dvou let** od předání), **stavba § 2629** (skryté vady **bez zbytečného odkladu, nejpozději do pěti let** od převzetí) a **§ 2630** (kdo odpovídá se zhotovitelem). Jiné úplatné plnění **§ 1921 – kratší lhůta**.
 - **Záruka za jakost: § 2113 a 2114** – vzniká jen prohlášením, ne ze zákona; mezi podnikateli není „dvouletá záruka“, dva roky podle § 2112 jsou mez pro oznámení skryté vady.
 - **Veřejný nebo sektorový zadavatel** (§ 4 zák. č. 134/2016 Sb.): použij i strategii `vz` – zadání i změny smlouvy omezuje zákon o zadávání veřejných zakázek.
 
 *Pohled dodavatele (zaplacení a obrana)*
 
 - **Nezaplacená faktura:** ověř splatnost (§ 1963 nebo smlouva), vlastní řádné plnění (§ 1970) a zda odběratel nezadržuje část ceny pro vadu (§ 2108); pak jistina, úrok z prodlení, náklady vymáhání, případně ujednaná pokuta.
-- **Obrana proti reklamaci:** opožděné oznámení je třeba **namítnout** (§ 2112 odst. 2, § 2618), jinak k němu soud nepřihlédne; vada zjevná při uzavření smlouvy (§ 2103), dílo převzaté bez výhrad (§ 2605 odst. 2).
+- **Obrana proti reklamaci:** opožděné oznámení je třeba **namítnout** (§ 2112 odst. 2, § 2618), jinak k němu soud nepřihlédne; vada zjevná při uzavření smlouvy (§ 2103), dílo převzaté bez výhrad (§ 2605 odst. 2, jen zjevné vady).
 - **Obrana proti pokutě:** snížení podle § 2051 musí dlužník navrhnout nebo namítnout (viz judikatura níže).
 - **Zvýšení ceny:** jen podle ujednání – inflační doložka, § 1752, dohoda; jinak § 1765 a 1766.
 
@@ -46,9 +46,9 @@
 - **Judikatura ke změně obchodních podmínek** (obě k úpravě před 1. 1. 2014): NS **23 Cdo 1098/2012** (63/2013 Sb. rozh. obč.: není-li ujednán zvláštní způsob, mění se podmínky jako smlouva sama), NS **23 Cdo 1580/2018** (129/2019 Sb. rozh. obč.: jednostranná změna jen výslovně ujednaná a s možností smlouvu předčasně ukončit; může být i zneužitím práva).
 - **Správní praxe podle oboru** (`reserse_regulator`): ÚOHS (hospodářská soutěž zák. č. 143/2001 Sb., významná tržní síla vůči dodavatelům potravin zák. č. 395/2009 Sb.), ČTÚ, ČNB; odborné články jen z ČPVP (`reserse_souvisejici` s `druh: "clanky"`).
 
-**Poznámka:** Odpověď druhé straně může smlouvu sama změnit nebo být uznáním či přijetím (§ 564, § 1740, § 1744) – u žádosti o dodatek zjisti, jakou formu změny smlouva připouští, a u zvýšené ceny, zda už nebyla placena bez výhrady. **Chystaná změna:** zák. č. 271/2026 Sb. mění od 1. 1. 2027 i OZ, jeho text v databázi není; podle návrhu (sněmovní tisk 53/10) se mezi podnikateli dotýká jen § 2114 (záruka za životnost poskytnutá výrobcem nebo dovozcem) a dřívější právní poměry nechává v dosavadní úpravě – odvozeno z návrhu, schválené znění se může lišit.
+**Poznámka:** Odpověď druhé straně může smlouvu sama změnit nebo být uznáním či přijetím (§ 564, § 1740, § 1744) – u žádosti o dodatek zjisti, jakou formu změny smlouva připouští, a u zvýšené ceny, zda už nebyla placena bez výhrady. **Účinná změna bez textu v databázi:** zák. č. 271/2026 Sb. mění od 1. 1. 2027 i OZ, závazné znění je v PDF v e-Sbírce; podle návrhu (sněmovní tisk 53/10) se mezi podnikateli dotýká jen § 2114 (záruka za životnost poskytnutá výrobcem nebo dovozcem) a dřívější právní poměry nechává v dosavadní úpravě – odvozeno z návrhu, schválené znění se může lišit.
 
-**Ověřeno:** 24. 12. 2026, celý soubor podle znění.
+**Ověřeno:** 1. 1. 2027, celý soubor podle znění (OZ bez novely č. 271/2026 Sb.).
 
 ## Spouštěče eskalace (Krok 3)
 

@@ -27,9 +27,9 @@
 **Poznámka:**
 
 - **Spor se sousedem o kameru ÚOOÚ nerozhoduje** a obydlí nekontroluje (Q&A „Kamerové systémy“); odstranění nebo přesměrování kamery a zadostiučinění se domáhá u soudu, prokazatelné zneužití či zveřejnění záznamů lze oznámit i ÚOOÚ.
-- **Sledované změny:** sněmovní tisk **69/10** (zákon o digitální ekonomice, k 24. 12. 2026 u prezidenta) zrušuje zák. č. 480/2004 Sb. a obchodní sdělení upravuje nově (návrh § 9; podle důvodové zprávy kontakt zákazníka nejdéle 2 roky od poslední zprávy, účinnost patnáctým dnem po vyhlášení). Před odpovědí o reklamě ověř vyhlášení, konečné znění a účinnost (`reserse_souvisejici` `"480/2004 §7"`, `druh: "legislativni_proces"`).
+- **Sledované změny:** sněmovní tisk **69/10** (zákon o digitální ekonomice; 22. 12. 2026 doručen k vyhlášení, v datech Sbírky k 1. 1. 2027 ještě nevyhlášen) zrušuje zák. č. 480/2004 Sb. a obchodní sdělení upravuje nově (návrh § 9; podle důvodové zprávy kontakt zákazníka nejdéle 2 roky od poslední zprávy, účinnost patnáctým dnem po vyhlášení – **může nastat už v lednu 2027**). Před odpovědí o reklamě ověř vyhlášení, konečné znění a účinnost (`reserse_souvisejici` `"480/2004 §7"`, `druh: "legislativni_proces"`).
 
-**Ověřeno:** 24. 12. 2026 (celý soubor podle znění)
+**Ověřeno:** 1. 1. 2027 (celý soubor podle znění)
 
 ## Spouštěče eskalace (Krok 3)
 

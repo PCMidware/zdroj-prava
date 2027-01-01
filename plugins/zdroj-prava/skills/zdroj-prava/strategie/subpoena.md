@@ -21,7 +21,7 @@
 
 **Poznámka:** U žádosti orgánu činného v trestním řízení vždy doporuč advokáta. Chystané změny: tisk 162/10 (zneužívající žaloby, mění mj. § 53 a 202 OSŘ) a 286/10 (ochrana obchodního tajemství, nové § 44–44e OSŘ).
 
-**Ověřeno:** 24. 12. 2026 – celý soubor podle znění
+**Ověřeno:** 1. 1. 2027 – celý soubor podle znění
 
 ## Zvláštní pravidla
 
@@ -33,7 +33,7 @@
 - **Výzva k vyjádření k žalobě podle § 114b:** lhůtu určuje usnesení; kdo se včas nevyjádří, za podmínek paragrafu **uznává nárok** a soud vydá rozsudek pro uznání (§ 153a odst. 3).
 - **Jednání:** nejdřív zjisti z předvolání, zda jde o jednání, nebo **přípravné jednání** (**§ 114c**, přečti odst. 6: neúčast bez včasné omluvy má za následek uznání nároku). Při neomluvené neúčasti žalovaného u prvního jednání hrozí **rozsudek pro zmeškání** (§ 153b: podmínky, návrh na zrušení jen do právní moci); zároveň zvaž odvolání.
 - **Odvolání:** rozsudek **15 dnů** od doručení (§ 204 OSŘ); u malých peněžitých částek a některých rozhodnutí není přípustné (§ 202, má výjimky). Správní rozhodnutí 15 dnů od oznámení, nestanoví-li zvláštní zákon jinak (§ 83 správního řádu); rozhodnutí správce daně 30 dnů (§ 109 daňového řádu, odkladný účinek tamtéž).
-- **Příkaz o pokutě za přestupek:** **odpor do 8 dnů** od oznámení u úřadu, který ho vydal (§ 150 odst. 3 správního řádu); účinky a možnost přísnějšího trestu § 90 zák. č. 250/2016 Sb. Příkaz na místě (bloková pokuta) § 91 a 92: odpor není.
+- **Příkaz o pokutě za přestupek:** **odpor do 8 dnů** od oznámení u úřadu, který ho vydal (§ 150 odst. 3 správního řádu); odporem se příkaz ruší a řízení pokračuje; přísnější trest pak uložit nelze, ledaže se změní právní kvalifikace skutku (§ 90 odst. 3 zák. č. 250/2016 Sb.). Příkaz na místě (bloková pokuta) § 91 a 92: odpor není.
 - **Trestní příkaz:** odpor také do **8 dnů** od doručení; soud potom není trestem z příkazu vázán (§ 314g trestního řádu).
 
 **Svědek** musí přijít a mluvit pravdu; odmítnout výpověď může jen v zákonných případech, které se podle řízení liší. Přečti paragraf podle řízení:
